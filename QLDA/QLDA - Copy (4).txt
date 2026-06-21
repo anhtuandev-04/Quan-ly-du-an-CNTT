@@ -1,0 +1,522 @@
+1
+Lĩnh vực kiến thức nào chịu trách nhiệm chính trong việc đảm bảo tất cả các thành phần, quy trình và lĩnh vực chuyên môn của dự án kết nối, liên kết chặt chẽ với nhau trong suốt vòng đời dự án?
+
+✗ Sai
+A.
+Quản lý Phạm vi dự án.
+Bạn chọn
+B.
+Quản lý Tích hợp dự án.
+Đáp án đúng
+C.
+Quản lý Chất lượng dự án.
+D.
+Quản lý Truyền thông dự án.
+2
+Quản lý tích hợp dự án (Project Integration Management) bao gồm bao nhiêu tiến trình chính theo tiêu chuẩn PMBOK?
+
+✗ Sai
+A.
+5 tiến trình.
+Bạn chọn
+B.
+6 tiến trình.
+C.
+7 tiến trình.
+Đáp án đúng
+D.
+10 tiến trình.
+3
+Tiến trình nào thuộc nhóm quy trình Khởi động (Initiating) của Quản lý tích hợp dự án?
+
+✓ Đúng
+A.
+Phát triển Kế hoạch Quản lý dự án.
+B.
+Phát triển Điều lệ dự án (Project Charter).
+Đáp án đúng
+C.
+Chỉ đạo và Quản lý Công việc dự án.
+D.
+Quản lý Tri thức dự án.
+4
+Tại sao việc xây dựng Điều lệ dự án (Project Charter) lại là bước đi tiên quyết và quan trọng nhất trong quản lý tích hợp?
+
+✓ Đúng
+A.
+Vì nó chính thức công nhận sự tồn tại của dự án và cấp thẩm quyền hợp pháp cho PM để sử dụng nguồn lực tổ chức.
+Đáp án đúng
+B.
+Vì nó chứa toàn bộ mã nguồn kiểm thử và kiến trúc cơ sở dữ liệu chi tiết.
+C.
+Vì nó phân rã toàn bộ công việc dự án thành các gói công việc nhỏ nhất (WBS).
+D.
+Vì nó loại bỏ hoàn toàn khả năng xảy ra rủi ro hoặc thay đổi trong tương lai.
+5
+Quy trình "Theo dõi và Kiểm soát Công việc dự án" (Monitor and Control Project Work) nhằm mục đích chính là gì?
+
+✓ Đúng
+A.
+Tiến hành viết các đoạn code mẫu và thiết kế giao diện phần mềm.
+B.
+Thu thập, đo lường và phổ biến thông tin hiệu suất nhằm so sánh thực tế với kế hoạch và đưa ra các hành động khắc phục, phòng ngừa.
+Đáp án đúng
+C.
+Ký biên bản nghiệm thu sản phẩm cuối cùng để giải tán đội ngũ dự án.
+D.
+Thay đổi ngẫu nhiên lịch trình cơ sở theo ý muốn cá nhân của PM.
+6
+Tiến trình nào chịu trách nhiệm rà soát tất cả các yêu cầu thay đổi, phê duyệt hoặc bác bỏ chúng và quản lý việc triển khai các thay đổi đó?
+
+— Bỏ qua
+A.
+Quản lý Tri thức dự án (Manage Project Knowledge).
+B.
+Giám sát và Kiểm soát Công việc dự án.
+C.
+Thực hiện Kiểm soát Thay đổi Tích hợp (Perform Integrated Change Control).
+Đáp án đúng
+D.
+Đóng dự án hoặc Giai đoạn (Close Project or Phase).
+7
+Điểm tương đồng lớn nhất giữa "Quản lý tích hợp dự án" và "Tích hợp phần mềm" (Software Integration) là gì?
+
+— Bỏ qua
+A.
+Cả hai đều tập trung vào việc kết nối, phối hợp và làm cho các thành phần riêng lẻ hoạt động hài hòa như một hệ thống thống nhất.
+Đáp án đúng
+B.
+Cả hai đều bắt buộc PM phải tự mình ngồi viết mã nguồn kiểm thử hệ thống.
+C.
+Cả hai đều chỉ diễn ra một lần duy nhất vào ngày bàn giao dự án.
+D.
+Cả hai đều không chịu bất kỳ tác động nào từ bộ ba ràng buộc.
+8
+Điểm KHÁC BIỆT cốt lõi giữa Quản lý tích hợp dự án và Tích hợp phần mềm là gì?
+
+— Bỏ qua
+A.
+Tích hợp phần mềm xử lý con người; tích hợp dự án chỉ xử lý phần cứng.
+B.
+Tích hợp dự án tập trung vào quản lý con người, quy trình và các lĩnh vực kiến thức; Tích hợp phần mềm tập trung vào kỹ thuật, kết nối mã nguồn và hệ thống dữ liệu.
+Đáp án đúng
+C.
+Tích hợp dự án có thời gian ngắn hơn rất nhiều so với tích hợp phần mềm.
+D.
+Tích hợp dự án do khách hàng thực hiện; tích hợp phần mềm do nhà tài trợ làm.
+9
+Yếu tố nào sau đây được phân loại vào "Yếu tố môi trường doanh nghiệp" (EEFs) có thể ảnh hưởng lớn đến quản lý tích hợp dự án?
+
+— Bỏ qua
+A.
+Quy trình xử lý yêu cầu thay đổi đã được chuẩn hóa của công ty.
+B.
+Các biểu mẫu báo cáo trạng thái cũ từ dự án trước.
+C.
+Văn hóa tổ chức, hạ tầng kỹ thuật, tiêu chuẩn ngành và điều kiện thị trường.
+Đáp án đúng
+D.
+Cơ sở dữ liệu bài học kinh nghiệm được lưu trữ trong thư mục dùng chung.
+10
+Tài liệu nào dưới đây là dữ liệu đầu vào (Input) quan trọng để xây dựng Điều lệ dự án?
+
+— Bỏ qua
+A.
+Bảng mô tả công việc dự án (SOW/Project Statement of Work) hoặc Luận chứng kinh doanh (Business Case).
+Đáp án đúng
+B.
+Kế hoạch quản lý chi tiết phạm vi dự án.
+C.
+Cấu trúc phân rã công việc (WBS).
+D.
+Biên bản kiểm thử chấp nhận sản phẩm (UAT Sign-off).
+11
+Việc điều phối tất cả các lĩnh vực kiến thức (Phạm vi, Thời gian, Chi phí, Chất lượng...) trong quản lý tích hợp có tầm quan trọng như thế nào?
+
+— Bỏ qua
+A.
+Giúp PM loại bỏ được vai trò của Hội đồng kiểm soát thay đổi (CCB).
+B.
+Giúp đảm bảo các quyết định ở một lĩnh vực (ví dụ: cắt giảm chi phí) không vô tình phá hỏng mục tiêu ở lĩnh vực khác (ví dụ: làm giảm chất lượng hoặc trễ tiến độ).
+Đáp án đúng
+C.
+Giúp lập trình viên viết code nhanh hơn gấp đôi mà không cần tester kiểm lỗi.
+D.
+Làm tăng số lượng kênh truyền thông trong dự án lên mức tối đa.
+12
+Để thực thi kế hoạch dự án hiệu quả, PM cần áp dụng kỹ năng lãnh đạo (Leadership) như thế nào vào thực tế?
+
+— Bỏ qua
+A.
+Quản lý vi mô, kiểm tra và kiểm soát từng hành động nhỏ của lập trình viên.
+B.
+Truyền cảm hứng, làm rõ tầm nhìn, tạo động lực cho đội ngũ và hỗ trợ giải quyết các rào cản công việc cho thành viên.
+Đáp án đúng
+C.
+Đơn phương đưa ra mọi quyết định kỹ thuật mà không cần tham khảo ý kiến chuyên gia.
+D.
+Hạn chế tối đa việc giao tiếp với khách hàng và nhà tài trợ.
+13
+Tài liệu nào được coi là "chất keo kết dính", định hình cách thức dự án được thực hiện, giám sát, kiểm soát và đóng lại?
+
+— Bỏ qua
+A.
+Điều lệ dự án (Project Charter).
+B.
+Kế hoạch Quản lý Dự án (Project Management Plan).
+Đáp án đúng
+C.
+Nhật ký rủi ro (Risk Register).
+D.
+Báo cáo trạng thái công việc hàng tuần.
+14
+Kết quả đầu ra (Output) cốt lõi của tiến trình "Chỉ đạo và Quản lý Công việc dự án" (Direct and Manage Project Work) là gì?
+
+— Bỏ qua
+A.
+Điều lệ dự án đã được phê duyệt.
+B.
+Bản đăng ký các bên liên quan.
+C.
+Sản phẩm bàn giao (Deliverables) và Dữ liệu hiệu suất công việc (Work Performance Data).
+Đáp án đúng
+D.
+Biên bản đóng hợp đồng mua sắm.
+15
+Vai trò của "Báo cáo Hiệu suất Công việc" (Work Performance Reports) trong quản lý tích hợp là gì?
+
+— Bỏ qua
+A.
+Chuyển hóa dữ liệu thô thành thông tin hữu ích giúp các bên liên quan dễ dàng rà soát, đưa ra quyết định hoặc phê duyệt các yêu cầu thay đổi.
+Đáp án đúng
+B.
+Dùng để thay thế cho toàn bộ mã nguồn của hệ thống phần mềm.
+C.
+Làm tài liệu hướng dẫn kỹ thuật cho các kỹ sư mạng cài đặt máy chủ.
+D.
+Để PM chứng minh mình không có bất kỳ lỗi sai nào khi dự án bị trễ hạn.
+16
+Quy trình lập kế hoạch quản lý dự án có thể bị ảnh hưởng tiêu cực bởi yếu tố nào từ phía khách hàng?
+
+— Bỏ qua
+A.
+Việc khách hàng thanh toán tiền đầy đủ và đúng hạn theo hợp đồng.
+B.
+Sự mơ hồ, không rõ ràng trong yêu cầu tính năng và việc thay đổi ý định liên tục mà không có căn cứ.
+Đáp án đúng
+C.
+Việc đại diện khách hàng chủ động tham gia vào các buổi họp làm rõ yêu cầu.
+D.
+Sự tin tưởng hoàn toàn của khách hàng vào năng lực công nghệ của đội ngũ phát triển.
+17
+Mối quan hệ giữa Bảng mô tả công việc dự án (SOW) và quy trình quản lý tích hợp dự án là gì?
+
+— Bỏ qua
+A.
+SOW được viết ra sau khi kế hoạch quản lý dự án đã hoàn thành 100%.
+B.
+SOW cung cấp mô tả cấp cao về sản phẩm/dịch vụ cần bàn giao, làm cơ sở đầu vào để PM bắt đầu tiến trình tích hợp đầu tiên: Phát triển Điều lệ dự án.
+Đáp án đúng
+C.
+SOW là tài liệu kỹ thuật chi tiết dùng để hướng dẫn lập trình viên viết code.
+D.
+SOW hoàn toàn độc lập và không có bất kỳ mối liên hệ nào với quản lý tích hợp.
+18
+So với tiến trình "Phát triển kế hoạch" và "Thực thi kế hoạch", tiến trình "Kiểm soát thay đổi tích hợp" có đặc điểm khác biệt gì về mặt thời gian?
+
+— Bỏ qua
+A.
+Nó chỉ diễn ra ở giai đoạn khởi động dự án.
+B.
+Nó chỉ diễn ra sau khi sản phẩm đã được đóng gói và bàn giao thành công.
+C.
+Nó diễn ra liên tục, lặp đi lặp lại từ lúc bắt đầu cho đến ngày kết thúc dự án bất cứ khi nào có yêu cầu thay đổi phát sinh.
+Đáp án đúng
+D.
+Nó chiếm thời gian ngắn nhất và không tốn bất kỳ nguồn lực nào của dự án.
+19
+Việc cập nhật tài liệu dự án (Project Documents Updates) trong quản lý tích hợp có ý nghĩa gì đối với tổ chức?
+
+— Bỏ qua
+A.
+Đảm bảo thông tin dự án luôn chính xác, phản ánh đúng trạng thái hiện tại và làm cơ sở dữ liệu đáng tin cậy cho việc ra quyết định.
+Đáp án đúng
+B.
+Giúp tự động tăng ngân sách chi phí dự án lên mà không cần phê duyệt.
+C.
+Để tạo thêm các công việc giấy tờ hành chính cho nhân viên dự án.
+D.
+Giúp PM miễn trừ trách nhiệm giải trình trước ban giám đốc.
+20
+Bản chất của việc Điều lệ dự án được xây dựng từ Luận chứng kinh doanh (Business Case) là gì?
+
+— Bỏ qua
+A.
+Để chứng minh phần mềm sẽ có giao diện đẹp mắt nhất thị trường.
+B.
+Để đảm bảo dự án có giá trị đầu tư, mang lại lợi ích kinh tế hoặc giải quyết đúng bài toán chiến lược của doanh nghiệp.
+Đáp án đúng
+C.
+Nhằm mục đích sa thải bớt nhân sự của các phòng ban chức năng.
+D.
+Giúp lập trình viên có thêm thời gian để nghiên cứu công nghệ mới.
+21
+Khi có một yêu cầu thay đổi (Change Request) được gửi đến, bước đầu tiên PM cần thực hiện trong tiến trình kiểm soát thay đổi tích hợp là gì?
+
+— Bỏ qua
+A.
+Từ chối ngay lập tức để bảo vệ đường cơ sở của dự án.
+B.
+Đồng ý và yêu cầu đội ngũ lập trình triển khai viết code ngay lập tức.
+C.
+Phân tích và đánh giá tác động toàn diện của thay đổi đó đối với tất cả các ràng buộc (Phạm vi, Thời gian, Chi phí, Chất lượng, Rủi ro).
+Đáp án đúng
+D.
+Gửi ngay yêu cầu đó cho nhà tài trợ và yêu cầu nhà tài trợ tự giải quyết.
+22
+Ai là người chịu trách nhiệm chính trong việc "chỉ đạo và quản lý" hoạt động thực thi hàng ngày của dự án?
+
+— Bỏ qua
+A.
+Nhà tài trợ dự án (Sponsor).
+B.
+Đại diện người dùng cuối của khách hàng.
+C.
+Giám đốc dự án (Project Manager).
+Đáp án đúng
+D.
+Trưởng phòng nhân sự của doanh nghiệp.
+23
+"Tài sản quy trình tổ chức" (OPAs) nào sau đây là đầu vào quan trọng cho việc phát triển kế hoạch quản lý dự án?
+
+— Bỏ qua
+A.
+Xu hướng biến động giá cả phần cứng trên thị trường toàn cầu.
+B.
+Các biểu mẫu lập kế hoạch, quy trình kiểm soát thay đổi chuẩn và cơ sở dữ liệu bài học kinh nghiệm từ các dự án trước.
+Đáp án đúng
+C.
+Quy định pháp luật về an toàn thông tin mạng của nhà nước.
+D.
+Hệ thống thông tin quản lý dự án (PMIS) đang sử dụng.
+24
+Điểm khác biệt lớn nhất giữa Điều lệ dự án (Project Charter) và Kế hoạch Quản lý dự án (Project Management Plan) là gì?
+
+— Bỏ qua
+A.
+Điều lệ dự án là tài liệu cấp cao xác nhận sự tồn tại của dự án; Kế hoạch quản lý dự án là tài liệu chi tiết mô tả cách thức thực hiện và kiểm soát dự án.
+Đáp án đúng
+B.
+Điều lệ dự án do lập trình viên viết; Kế hoạch quản lý dự án do khách hàng viết.
+C.
+Điều lệ dự án có thể thay đổi hàng ngày; Kế hoạch quản lý dự án không bao giờ được thay đổi.
+D.
+Kế hoạch quản lý dự án được ký duyệt trước khi Điều lệ dự án ra đời.
+25
+Công cụ "Hệ thống thông tin quản lý dự án" (PMIS) hỗ trợ quản lý tích hợp như thế nào?
+
+— Bỏ qua
+A.
+Nó tự động viết code thay cho lập trình viên dựa trên yêu cầu của khách hàng.
+B.
+Cung cấp các công cụ phần mềm (như lịch trình, quản lý cấu hình, hệ thống thu thập dữ liệu) giúp PM thu thập, tích hợp và truyền thông tin hiệu quả.
+Đáp án đúng
+C.
+Nó tự động phê duyệt mọi yêu cầu thay đổi phạm vi mà không cần qua hội đồng CCB.
+D.
+Nó thay thế hoàn toàn cho năng lực lãnh đạo và giao tiếp của Giám đốc dự án.
+26
+Hoạt động "Quản lý Tri thức Dự án" (Manage Project Knowledge) tập trung vào khía cạnh nào dưới đây?
+
+— Bỏ qua
+A.
+Việc ép buộc nhân viên phải học thuộc lòng toàn bộ tài liệu hướng dẫn sử dụng phần mềm.
+B.
+Việc sử dụng tri thức sẵn có và tạo ra tri thức mới (ẩn và hiện) để đạt được mục tiêu dự án và đóng góp cho tài sản của tổ chức.
+Đáp án đúng
+C.
+Việc bảo mật tuyệt đối không cho bất kỳ ai trong nhóm chia sẻ kinh nghiệm với nhau.
+D.
+Việc kiểm tra bằng cấp chuyên môn của các kỹ sư phần mềm định kỳ hàng tháng.
+27
+Nếu một hành động khắc phục (Corrective Action) được phê duyệt trong tiến trình kiểm soát thay đổi tích hợp, mục đích của nó là gì?
+
+— Bỏ qua
+A.
+Thay đổi hoàn toàn mục tiêu chiến lược ban đầu của nhà tài trợ.
+B.
+Đưa hiệu suất tương lai của công việc dự án trở lại phù hợp với kế hoạch quản lý dự án ban đầu.
+Đáp án đúng
+C.
+Phạt tiền các thành viên nhóm làm việc không đạt tiến độ.
+D.
+Tăng thêm thời gian nghỉ phép cho nhân viên quản lý dự án.
+28
+"Đường cơ sở chi phí" (Cost Baseline) sau khi đã được tích hợp và phê duyệt trong kế hoạch quản lý dự án thì có đặc điểm gì?
+
+— Bỏ qua
+A.
+Nhân viên kế toán có thể tự ý thay đổi số liệu hàng ngày mà không cần báo cáo.
+B.
+Chỉ có thể thay đổi thông qua quy trình Kiểm soát thay đổi chính thức và được phê duyệt bởi cấp có thẩm quyền.
+Đáp án đúng
+C.
+Nó bao gồm cả quỹ dự phòng quản lý (Management Reserve) của nhà tài trợ.
+D.
+Nó tự động giảm xuống 50% khi dự án bước vào giai đoạn kiểm thử.
+29
+Hoạt động nào dưới đây là bắt buộc phải thực hiện trong tiến trình "Đóng dự án hoặc Giai đoạn"?
+
+— Bỏ qua
+A.
+Đo lường sự hài lòng của khách hàng, lưu trữ hồ sơ, cập nhật bài học kinh nghiệm và chính thức giải phóng nguồn lực dự án.
+Đáp án đúng
+B.
+Tiến hành viết lại toàn bộ Điều lệ dự án để nộp cho ban giám đốc.
+C.
+Yêu cầu đội ngũ phát triển tiếp tục thêm các tính năng mới miễn phí cho khách hàng.
+D.
+Tổ chức tuyển dụng nhân sự mới cho các dự án của năm sau.
+30
+Việc tích hợp quản lý rủi ro vào kế hoạch quản lý dự án tổng thể giúp ích gì cho PM?
+
+— Bỏ qua
+A.
+Đảm bảo dự án sẽ 100% không bao giờ gặp phải bất kỳ sự cố nào.
+B.
+Giúp chủ động chuẩn bị các phương án phản ứng rủi ro, phân bổ ngân sách dự phòng hợp lý và giảm thiểu tính bất định khi thực thi.
+Đáp án đúng
+C.
+Giúp PM có lý do chính đáng để kéo dài thời gian dự án vô thời hạn.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình kiểm soát chất lượng sản phẩm.
+31
+Khi một dự án hoàn thành bàn giao sản phẩm thành công, kết quả đầu ra quan trọng nhất bàn giao cho khách hàng là gì?
+
+— Bỏ qua
+A.
+Nhật ký rủi ro (Risk Register) đã đóng.
+B.
+Báo cáo hiệu suất công việc của các lập trình viên.
+C.
+Sản phẩm, dịch vụ hoặc kết quả cuối cùng đã được nghiệm thu (Final Product, Service, or Result Transition).
+Đáp án đúng
+D.
+Các biên bản cuộc họp hằng ngày của nhóm phát triển.
+32
+Công cụ "Đánh giá của Chuyên gia" (Expert Judgment) đóng vai trò gì trong suốt tiến trình quản lý tích hợp dự án?
+
+— Bỏ qua
+A.
+Thay thế hoàn toàn cho mọi quyết định phê duyệt của nhà tài trợ.
+B.
+Cung cấp ý kiến chuyên môn từ các cá nhân hoặc nhóm có đào tạo chuyên sâu để dẫn dắt việc lập kế hoạch, thực thi và kiểm soát thay đổi.
+Đáp án đúng
+C.
+Dùng để phỏng vấn tuyển dụng các lập trình viên mới cho dự án.
+D.
+Làm căn cứ pháp lý để khởi kiện khách hàng khi có tranh chấp hợp đồng.
+33
+Yêu cầu thay đổi (Change Request) có thể bao gồm những loại hành động nào dưới đây?
+
+— Bỏ qua
+A.
+Chỉ bao gồm yêu cầu tăng thêm ngân sách tài chính.
+B.
+Chỉ bao gồm yêu cầu sa thải nhân sự của dự án.
+C.
+Hành động khắc phục (Corrective action), hành động phòng ngừa (Preventive action), sửa chữa lỗi (Defect repair) hoặc cập nhật đường cơ sở.
+Đáp án đúng
+D.
+Chỉ bao gồm yêu cầu thay đổi ngôn ngữ lập trình của phần mềm.
+34
+Tại sao bối cảnh văn hóa của doanh nghiệp lại ảnh hưởng đến cách thức PM thực hiện quản lý tích hợp?
+
+— Bỏ qua
+A.
+Vì văn hóa doanh nghiệp định hình cơ chế giao tiếp, mức độ chấp nhận rủi ro và quy trình ra quyết định của các bên liên quan.
+Đáp án đúng
+B.
+Vì nó quy định mức lương tối thiểu của các lập trình viên trong ngành IT.
+C.
+Vì nó quyết định phần mềm sẽ được viết bằng ngôn ngữ Java hay Python.
+D.
+Vì văn hóa doanh nghiệp bắt buộc mọi dự án đều phải sử dụng mô hình Waterfall.
+35
+Một Kế hoạch quản lý dự án được coi là có tính "tích hợp" cao khi nào?
+
+— Bỏ qua
+A.
+Khi nó được viết bởi một mình Giám đốc dự án mà không cần ai tham gia đóng góp.
+B.
+Khi nó chỉ tập trung tối đa vào việc quản lý chi phí tài chính và bỏ qua tiến độ.
+C.
+Khi tất cả các kế hoạch thành phần phối hợp nhịp nhàng, thông tin nhất quán và các đường cơ sở liên kết chặt chẽ với nhau.
+Đáp án đúng
+D.
+Khi nó dài trên 1000 trang giấy và chứa đầy đủ tất cả các thuật ngữ kỹ thuật phức tạp.
+36
+Điều gì sẽ xảy ra nếu một thay đổi lớn về phạm vi được phê duyệt nhưng PM quên không thực hiện tích hợp để điều chỉnh lịch trình và chi phí?
+
+— Bỏ qua
+A.
+Dự án sẽ tự động hoàn thành sớm hơn dự kiến mà không tốn thêm tiền.
+B.
+Lịch trình và ngân sách thực tế sẽ bị sai lệch hoàn toàn so với đường cơ sở, dẫn đến khủng hoảng thiếu hụt nguồn lực và nguy cơ vỡ trận.
+Đáp án đúng
+C.
+Tinh thần làm việc của các lập trình viên sẽ tăng lên mức cao nhất.
+D.
+Khách hàng sẽ tự động giảm bớt các yêu cầu tính năng khác xuống để bù đắp.
+37
+"Hội đồng Kiểm soát Thay đổi" (CCB - Change Control Board) là tổ chức có vai trò gì?
+
+— Bỏ qua
+A.
+Là nhóm các kỹ sư chuyên đi viết code sửa lỗi cho hệ thống phần mềm.
+B.
+Là nhóm các bên liên quan chính thức chịu trách nhiệm rà soát, đánh giá, phê duyệt hoặc bác bỏ các yêu cầu thay đổi đối với đường cơ sở dự án.
+Đáp án đúng
+C.
+Là phòng ban chuyên đi kiểm toán tài chính và tính lương cho nhân viên công ty.
+D.
+Là nhóm đại diện người dùng cuối tham gia vào khâu chạy thử nghiệm phần mềm.
+38
+Tiến trình "Quản lý Tri thức Dự án" tạo ra kết quả đầu ra quan trọng nào cho tài sản của tổ chức trong tương lai?
+
+— Bỏ qua
+A.
+Bản cập nhật Điều lệ dự án.
+B.
+Nhật ký bài học kinh nghiệm (Lessons Learned Register).
+Đáp án đúng
+C.
+Báo cáo trạng thái dự án hàng tuần.
+D.
+Biên bản bàn giao thiết bị phần cứng vật lý.
+39
+Khi thực hiện đóng một giai đoạn của dự án để chuyển sang giai đoạn tiếp theo, mục đích cốt lõi của việc rà soát tích hợp là gì?
+
+— Bỏ qua
+A.
+Để tìm cách sa thải bớt các nhân sự có mức lương cao trong nhóm.
+B.
+Để đảm bảo tất cả các sản phẩm bàn giao của giai đoạn đó đã được nghiệm thu đầy đủ và dự án đủ điều kiện an toàn để đi tiếp.
+Đáp án đúng
+C.
+Để yêu cầu khách hàng thanh toán 100% chi phí của toàn bộ dự án ngay lập tức.
+D.
+Để thay đổi hoàn toàn ngôn ngữ lập trình và kiến trúc hệ thống phần mềm.
+40
+Tư duy cốt lõi của một nhà quản lý dự án khi thực hiện Quản lý tích hợp dự án là gì?
+
+— Bỏ qua
+A.
+Chỉ tập trung bảo vệ lợi ích cá nhân của mình và phớt lờ khách hàng.
+B.
+Giao toàn quyền quyết định điều phối tài nguyên cho các lập trình viên tự xử lý.
+C.
+Luôn nhìn dự án dưới một góc nhìn tổng thể (Big Picture), liên tục điều phối và cân bằng các mối quan hệ tác động qua lại giữa các thành phần của dự án.
+Đáp án đúng
+D.
+Tuân thủ tuyệt đối 100% kế hoạch ban đầu kể cả khi bối cảnh thực tế đã thay đổi hoàn toàn.

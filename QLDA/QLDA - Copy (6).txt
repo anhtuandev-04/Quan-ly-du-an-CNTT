@@ -1,0 +1,652 @@
+1
+Quy trình quản lý thời gian dự án (Project Schedule Management) bao gồm bao nhiêu bước chính theo tiêu chuẩn PMBOK?
+
+✗ Sai
+A.
+4 bước.
+Bạn chọn
+B.
+5 bước.
+C.
+6 bước.
+Đáp án đúng
+D.
+10 bước.
+2
+Tại sao quy trình "Xác định các hoạt động" (Define Activities) bắt buộc phải là bước đi đầu tiên trong quản lý thời gian?
+
+✓ Đúng
+A.
+Để lập tức phân chia lương thưởng cho các lập trình viên.
+B.
+Vì cần xác định rõ các hành động cụ thể cần thực hiện để tạo ra sản phẩm bàn giao, làm cơ sở để lập lịch trình và ước tính nguồn lực.
+Đáp án đúng
+C.
+Nhằm mục đích ký kết biên bản bàn giao cuối cùng với nhà tài trợ.
+D.
+Để thay thế hoàn toàn cho tài liệu Điều lệ dự án (Project Charter).
+3
+Loại phụ thuộc tác vụ nào phản ánh một mối quan hệ ràng buộc không thể thay đổi do bản chất vật lý hoặc kỹ thuật của công việc (ví dụ: phải viết code xong mới có thể chạy thử nghiệm)?
+
+✓ Đúng
+A.
+Phụ thuộc tùy chọn (Discretionary Dependency).
+B.
+Phụ thuộc bên ngoài (External Dependency).
+C.
+Phụ thuộc bắt buộc (Mandatory Dependency / Hard Logic).
+Đáp án đúng
+D.
+Phụ thuộc nội bộ ngẫu nhiên.
+4
+Mối quan hệ phụ thuộc nào xảy ra khi dự án cần chờ một sự kiện ngoài tầm kiểm soát của đội ngũ dự án hoàn thành (ví dụ: chờ Apple phê duyệt ứng dụng lên App Store)?
+
+✗ Sai
+A.
+Phụ thuộc bên ngoài (External Dependency).
+Đáp án đúng
+B.
+Phụ thuộc bắt buộc nội bộ.
+Bạn chọn
+C.
+Phụ thuộc tùy chọn (Soft Logic).
+D.
+Phụ thuộc kết thúc - kết thúc (Finish-to-Finish).
+5
+Phương pháp sơ đồ ưu tiên (PDM - Precedence Diagramming Method) là kỹ thuật được sử dụng để làm gì?
+
+✓ Đúng
+A.
+Phân chia cấu trúc công việc từ lớn đến nhỏ thành sơ đồ cây WBS.
+B.
+Tính toán tổng ngân sách tài chính của dự án phần mềm.
+C.
+Xây dựng sơ đồ mạng tiến độ (Schedule Network Diagram) để thể hiện các mối quan hệ tuần tự giữa các hoạt động.
+Đáp án đúng
+D.
+Đo lường chỉ số hiệu suất chi phí CPI của dự án.
+6
+Trong phương pháp PDM, mối quan hệ phụ thuộc phổ biến nhất, chiếm hơn 95% các tác vụ trong thực tế dự án CNTT là gì?
+
+✓ Đúng
+A.
+Kết thúc - để - Bắt đầu (Finish-to-Start - FS).
+Đáp án đúng
+B.
+Bắt đầu - để - Bắt đầu (Start-to-Start - SS).
+C.
+Kết thúc - để - Kết thúc (Finish-to-Finish - FF).
+D.
+Bắt đầu - để - Kết thúc (Start-to-Finish - SF).
+7
+Làm thế nào để xử lý một nhiệm vụ có mối quan hệ phụ thuộc Finish-to-Start (FS) trong thực tế?
+
+— Bỏ qua
+A.
+Hoạt động sau có thể bắt đầu bất cứ lúc nào mà không cần quan tâm hoạt động trước.
+B.
+Hoạt động sau (Successor) chỉ được phép bắt đầu khi hoạt động trước (Predecessor) đã kết thúc hoàn toàn.
+Đáp án đúng
+C.
+Cả hai hoạt động bắt buộc phải kết thúc vào cùng một thời điểm lịch trình.
+D.
+Hoạt động trước chỉ được phép bắt đầu sau khi hoạt động sau đã hoàn thành.
+8
+Thuật ngữ "Thời gian tiêu tốn" (Duration) và "Nỗ lực" (Effort) khác nhau như thế nào trong quản lý thời gian?
+
+— Bỏ qua
+A.
+Duration là tổng thời gian lịch để hoàn thành một việc; Effort là số giờ làm việc thực tế của nhân sự cần thiết để hoàn thành việc đó.
+Đáp án đúng
+B.
+Duration đo bằng tiền, Effort đo bằng số lượng dòng code viết được.
+C.
+Effort luôn luôn dài hơn Duration trong mọi tình huống thực tế.
+D.
+Hai khái niệm này hoàn toàn đồng nghĩa và có thể thay thế cho nhau.
+9
+Ý nghĩa cốt lõi của việc sử dụng Sơ đồ Gantt (Gantt Chart) trong quản lý dự án là gì?
+
+— Bỏ qua
+A.
+Để tìm ra nguyên nhân gốc rễ gây ra các lỗi kỹ thuật nghiêm trọng.
+B.
+Hiển thị lịch trình dự án một cách trực quan dưới dạng các thanh ngang theo dòng thời gian, giúp dễ dàng theo dõi tiến độ công việc.
+Đáp án đúng
+C.
+Xác định ma trận phân công trách nhiệm RACI cho đội ngũ.
+D.
+Thay thế hoàn toàn cho tài liệu tuyên bố phạm vi dự án.
+10
+Điểm khác biệt lớn giữa sơ đồ Gantt thông thường và biểu đồ Tracking Gantt là gì?
+
+— Bỏ qua
+A.
+Sơ đồ Gantt thông thường dùng để lập lịch ban đầu; Tracking Gantt hiển thị đồng thời cả tiến độ kế hoạch cơ sở (Baseline) và tiến độ thực tế để đối sánh.
+Đáp án đúng
+B.
+Tracking Gantt chỉ dành cho nhà tài trợ xem, sơ đồ Gantt thông thường dành cho khách hàng.
+C.
+Sơ đồ Gantt thông thường tốn nhiều chi phí bản quyền phần mềm hơn Tracking Gantt.
+D.
+Tracking Gantt chỉ hiển thị chi phí tài chính mà không hiển thị thời gian.
+11
+Kỹ thuật PERT (Program Evaluation and Review Technique) áp dụng phương pháp ước lượng nào để tăng tính chính xác cho lịch trình?
+
+— Bỏ qua
+A.
+Ước lượng ngẫu nhiên dựa trên cảm tính của Giám đốc dự án.
+B.
+Ước lượng 3 điểm (Three-point estimating) dựa trên 3 kịch bản: Lạc quan, Khả thi nhất, và Bi quan.
+Đáp án đúng
+C.
+Ước lượng từ trên xuống dựa trên dữ liệu của một công ty đối thủ.
+D.
+Ước lượng tham số dựa trên số lượng dòng code dự kiến.
+12
+Công thức chuẩn để tính thời gian kỳ vọng (Te) trong kỹ thuật PERT (Phân phối Beta) là gì?
+
+— Bỏ qua
+A.
+$Te = \frac{O + M + P}{3}$
+B.
+$Te = \frac{O + 4M + P}{6}$
+Đáp án đúng
+C.
+$Te = O + M + P$
+D.
+$Te = \frac{O + 2M + P}{4}$
+13
+Trong quản lý thời gian, tài liệu "Lịch tài nguyên" (Resource Calendars) cung cấp thông tin đầu vào quan trọng nào?
+
+— Bỏ qua
+A.
+Mức lương thưởng chi tiết hằng tháng của từng lập trình viên.
+B.
+Khoảng thời gian cụ thể mà một tài nguyên (con người hoặc thiết bị) sẵn sàng và có thể tham gia vào dự án.
+Đáp án đúng
+C.
+Danh mục các rủi ro kỹ thuật có khả năng xảy ra trong giai đoạn kiểm thử.
+D.
+Tiêu chí nghiệm thu sản phẩm cuối cùng của phía khách hàng.
+14
+"Đường găng" (Critical Path) trong một sơ đồ mạng dự án được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Là chuỗi các hoạt động có tổng thời gian dài nhất, quyết định thời gian ngắn nhất để hoàn thành toàn bộ dự án.
+Đáp án đúng
+B.
+Là chuỗi các hoạt động chứa các công việc dễ thực hiện nhất của lập trình viên.
+C.
+Là con đường tiêu tốn nhiều chi phí tài chính nhất của nhà tài trợ.
+D.
+Là nhánh công việc do một mình Giám đốc dự án tự thực hiện.
+15
+Các hoạt động nằm trên đường găng (Critical Path) có đặc điểm gì về thời gian dự phòng (Float / Slack)?
+
+— Bỏ qua
+A.
+Có thời gian dự phòng bằng chính thời gian tiêu tốn (Duration) của nó.
+B.
+Có thời gian dự phòng ở mức vô hạn.
+C.
+Có thời gian dự phòng bằng không (Float = 0).
+Đáp án đúng
+D.
+Có thời gian dự phòng lớn hơn tất cả các nhiệm vụ khác.
+16
+Điều gì sẽ xảy ra nếu một hoạt động nằm trên đường găng bị chậm tiến độ 2 ngày?
+
+— Bỏ qua
+A.
+Toàn bộ ngày kết thúc của dự án sẽ bị kéo trễ hạn thêm đúng 2 ngày.
+Đáp án đúng
+B.
+Dự án sẽ tự động chuyển đổi từ cơ cấu ma trận sang cơ cấu chức năng.
+C.
+Ngân sách chi phí của dự án sẽ tự động giảm xuống để bù đắp.
+D.
+Các hoạt động không nằm trên đường găng khác sẽ hoàn thành sớm hơn.
+17
+Ưu điểm lớn nhất của sơ đồ mạng (Network Diagram) so với biểu đồ Gantt trong quản lý thời gian là gì?
+
+— Bỏ qua
+A.
+Sơ đồ mạng hiển thị giao diện đồ họa đẹp mắt và dễ hiểu hơn đối với khách hàng.
+B.
+Thể hiện rõ ràng các mối quan hệ phụ thuộc logic phức tạp giữa các hoạt động và giúp xác định chính xác đường găng.
+Đáp án đúng
+C.
+Giúp lập trình viên không cần viết tài liệu đặc tả kỹ thuật SRS.
+D.
+Tiết kiệm tối đa chi phí mua sắm các thiết bị phần cứng vật lý.
+18
+Hoạt động "Đánh giá của Chuyên gia" (Expert Judgment) có ý nghĩa gì trong việc ước lượng thời gian?
+
+— Bỏ qua
+A.
+Cho phép chuyên gia tự ý thay đổi phạm vi dự án mà không cần phê duyệt.
+B.
+Sử dụng kinh nghiệm, tri thức lịch sử từ các chuyên gia lâu năm để đưa ra các ước tính thời gian sát với thực tế, giảm thiểu sai số.
+Đáp án đúng
+C.
+Ép buộc đội ngũ phát triển phải tuân theo lịch trình do chuyên gia ấn định ngẫu nhiên.
+D.
+Giúp doanh nghiệp không cần phải lập kế hoạch quản lý rủi ro lịch biểu.
+19
+Kỹ thuật "Phân tích va chạm" (Crashing) trong quản lý tiến độ được hiểu là gì?
+
+— Bỏ qua
+A.
+Kỹ thuật hủy bỏ một số công việc trên đường găng để về đích sớm.
+B.
+Việc đẩy nhanh tiến độ lịch trình bằng cách bổ sung thêm nguồn lực/nhân sự vào các hoạt động thuộc đường găng (Lưu ý: Làm tăng chi phí).
+Đáp án đúng
+C.
+Việc cho phép các hoạt động diễn ra gối đầu, song song với nhau thay vì tuần tự.
+D.
+Việc sa thải bớt nhân sự để giảm thiểu chi phí quản lý vận hành.
+20
+Sự khác biệt cốt lõi giữa kỹ thuật Crashing và kỹ thuật Fast Tracking (Theo dõi nhanh) là gì?
+
+— Bỏ qua
+A.
+Crashing thêm tài nguyên và làm tăng chi phí; Fast Tracking cho các công việc chạy song song và làm tăng rủi ro phải làm lại (Rework).
+Đáp án đúng
+B.
+Crashing chỉ áp dụng cho dự án nhỏ, Fast Tracking áp dụng cho dự án lớn.
+C.
+Fast Tracking làm tăng chi phí tài chính nhiều hơn rất nhiều so với Crashing.
+D.
+Crashing do khách hàng thực hiện, Fast Tracking do nhà tài trợ tự làm.
+21
+Yếu tố nào sau đây thuộc về "Nhật ký rủi ro" (Risk Register) có thể tác động trực tiếp đến việc phát triển lịch trình?
+
+— Bỏ qua
+A.
+Mức lương tối thiểu của các lập trình viên trên thị trường.
+B.
+Khả năng chậm trễ bàn giao thiết bị của nhà cung cấp hoặc nguy cơ nhân sự chủ chốt nghỉ việc.
+Đáp án đúng
+C.
+Số lượng trang giấy in ấn tài liệu hướng dẫn sử dụng phần mềm.
+D.
+Địa chỉ văn phòng làm việc của công ty đối tác kinh doanh.
+22
+"Đường lịch trình cơ sở" (Schedule Baseline) sau khi được phê duyệt sẽ được sử dụng nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Làm tài liệu để quảng cáo sản phẩm ra thị trường bên ngoài.
+B.
+Làm thước đo chuẩn để so sánh, đối chiếu với tiến độ thực tế nhằm kiểm soát và điều chỉnh lịch trình khi có lệch lạc.
+Đáp án đúng
+C.
+Cho phép nhân viên tự ý thay đổi ngày hoàn thành công việc hằng ngày.
+D.
+Thay thế hoàn toàn cho quy trình kiểm soát chất lượng sản phẩm bàn giao.
+23
+Mốc sự kiện quan trọng (Milestone) trong quản lý thời gian dự án có thời gian thực hiện (Duration) bằng bao nhiêu?
+
+— Bỏ qua
+A.
+Kéo dài chính xác 1 ngày làm việc.
+B.
+Kéo dài bằng trung bình cộng thời gian của toàn bộ dự án.
+C.
+Có thời gian thực hiện bằng không (Duration = 0).
+Đáp án đúng
+D.
+Bắt buộc phải kéo dài ít nhất 8 giờ làm việc.
+24
+Việc quản lý phạm vi dự án ảnh hưởng như thế nào đến việc quản lý thời gian dự án?
+
+— Bỏ qua
+A.
+Phạm vi quyết định khối lượng công việc; phạm vi không rõ ràng hoặc bùng phát phạm vi sẽ kéo theo lịch trình bị kéo dài và vỡ trận tiến độ.
+Đáp án đúng
+B.
+Quản lý phạm vi tốt giúp loại bỏ hoàn toàn nhu cầu phải tính toán đường găng.
+C.
+Phạm vi càng rộng thì thời gian thực hiện dự án sẽ tự động ngắn lại.
+D.
+Hai lĩnh vực này hoàn toàn độc lập và không có bất kỳ mối liên hệ tác động qua lại nào.
+25
+Tại sao việc xây dựng mô hình lịch biểu và phân tích lại quan trọng đối với sự thành công của một dự án CNTT?
+
+— Bỏ qua
+A.
+Vì nó giúp phần mềm tự động sửa toàn bộ các lỗi bảo mật phát sinh.
+B.
+Giúp mô phỏng các kịch bản tiến độ khác nhau (What-if analysis), tối ưu hóa nguồn lực và chủ động đưa ra phương án ứng phó trước biến động.
+Đáp án đúng
+C.
+Nhằm mục đích hạn chế tối đa việc giao tiếp giữa PM và khách hàng.
+D.
+Giúp doanh nghiệp tiết kiệm 100% chi phí quản lý rủi ro tài chính.
+26
+Hoạt động nào dưới đây được phân loại vào nhóm quy trình "Kiểm soát Lịch trình" (Control Schedule)?
+
+— Bỏ qua
+A.
+Tiến hành phân rã cấu trúc công việc WBS cùng với đội ngũ phát triển.
+B.
+Đo lường biến động tiến độ (SV, SPI) và thực hiện các hành động khắc phục để đưa dự án về đúng tiến độ cơ sở.
+Đáp án đúng
+C.
+Viết Điều lệ dự án để trình nhà tài trợ phê duyệt quyền lực cho PM.
+D.
+Tổ chức tiệc mừng công sau khi dự án đã hoàn thành bàn giao suôn sẻ.
+27
+Khi lập lịch trình, việc áp dụng "Thời gian trễ" (Lag) giữa hai công việc được hiểu là gì?
+
+— Bỏ qua
+A.
+Khoảng thời gian một hoạt động có thể bị chậm trễ mà không làm trễ dự án.
+B.
+Khoảng thời gian chờ đợi bắt buộc phải có trước khi hoạt động sau có thể bắt đầu (ví dụ: Chờ 2 ngày để hệ thống chạy kiểm định tự động).
+Đáp án đúng
+C.
+Sự gối đầu, thực hiện sớm một phần công việc của hoạt động sau.
+D.
+Tổng số ngày nghỉ phép hằng năm của các kỹ sư phần mềm.
+28
+"Thời gian dẫn trước" (Lead) trong mối quan hệ giữa hai tác vụ có ý nghĩa gì?
+
+— Bỏ qua
+A.
+Việc đẩy sớm thời gian bắt đầu của hoạt động sau trước khi hoạt động trước kết thúc hoàn toàn (Thực hiện gối đầu).
+Đáp án đúng
+B.
+Khoảng thời gian dự phòng quản lý do nhà tài trợ nắm giữ độc quyền.
+C.
+Việc bổ sung thêm tài nguyên nhân sự vào đường găng để tăng tốc tiến độ.
+D.
+Thời gian trễ hạn tối đa mà khách hàng chấp nhận bồi thường thiệt hại.
+29
+Vai trò của Đại diện khách hàng trong việc xác định thời gian thực hiện dự án là gì?
+
+— Bỏ qua
+A.
+Trực tiếp ngồi tính toán thời gian thực hiện cho từng gói công việc nhỏ.
+B.
+Đưa ra các ràng buộc về thời hạn hoàn thành tối cao (Deadlines) dựa trên nhu cầu thị trường hoặc mục tiêu kinh doanh của họ.
+Đáp án đúng
+C.
+Phân bổ lịch trình làm việc hằng ngày cho từng lập trình viên phía công ty phần mềm.
+D.
+Ký duyệt bảng phân bổ lương thưởng hằng tháng của đội ngũ dự án.
+30
+Kỹ thuật "San bằng tài nguyên" (Resource Leveling) thường dẫn đến hệ quả gì đối với lịch trình dự án?
+
+— Bỏ qua
+A.
+Giúp dự án luôn luôn hoàn thành sớm hơn lịch trình kế hoạch ban đầu.
+B.
+Có thể làm kéo dài ngày kết thúc của dự án do điều chỉnh lịch trình dựa trên các giới hạn về nguồn lực khan hiếm.
+Đáp án đúng
+C.
+Làm giảm toàn bộ chi phí tài chính tiêu tốn của dự án xuống mức tối thiểu.
+D.
+Thay thế hoàn toàn cho việc xây dựng cấu trúc phân rã công việc WBS.
+31
+Điểm khác biệt giữa "San bằng tài nguyên" (Resource Leveling) và "Mịn hóa tài nguyên" (Resource Smoothing) là gì?
+
+— Bỏ qua
+A.
+Resource Leveling có thể làm thay đổi đường găng và ngày kết thúc; Resource Smoothing chỉ điều chỉnh công việc trong phạm vi thời gian dự phòng và không làm trễ dự án.
+Đáp án đúng
+B.
+Resource Smoothing làm kéo dài thời gian dự án nhiều hơn Resource Leveling.
+C.
+Resource Leveling chỉ áp dụng cho tài nguyên con người, Resource Smoothing chỉ áp dụng cho máy móc.
+D.
+Hai kỹ thuật này hoàn toàn giống nhau về mặt hệ quả đối với tiến độ tổng thể.
+32
+Ý nghĩa của kỹ thuật "Ước tính tương tự" (Analogous Estimating) trong quản lý thời gian là gì?
+
+— Bỏ qua
+A.
+Sử dụng thuật toán toán học phức tạp để tính toán thời gian dựa trên các tham số hệ thống.
+B.
+Sử dụng thời gian thực tế của một dự án tương tự trong quá khứ để ước tính thời gian cho dự án hiện tại (Ước lượng từ trên xuống, nhanh nhưng độ chính xác thấp).
+Đáp án đúng
+C.
+Chia nhỏ công việc đến mức thấp nhất rồi cộng tổng thời gian từ dưới lên.
+D.
+Lấy trung bình cộng từ bảng khảo sát ý kiến khách hàng một cách ngẫu nhiên.
+33
+Khi nào nhà quản lý dự án nên ưu tiên áp dụng kỹ thuật "Ước tính từ dưới lên" (Bottom-up Estimating)?
+
+— Bỏ qua
+A.
+Khi dự án mới ở giai đoạn khởi động sơ khai và chưa có thông tin chi tiết.
+B.
+Khi đã có cấu trúc WBS chi tiết và dự án đòi hỏi độ chính xác cực kỳ cao về mặt lịch trình, ngân sách.
+Đáp án đúng
+C.
+Khi muốn tiết kiệm tối đa thời gian và công sức lập kế hoạch của nhóm.
+D.
+Khi khách hàng yêu cầu đưa ra con số ước tính ngay lập tức trong vòng 5 phút.
+34
+Thành phần nào sau đây KHÔNG phải là một đầu vào (Input) của quy trình "Phát triển Lịch trình" (Develop Schedule)?
+
+— Bỏ qua
+A.
+Sơ đồ mạng tiến độ dự án (Project Schedule Network Diagrams).
+B.
+Ước tính thời gian hoạt động (Activity Duration Estimates).
+C.
+Lịch tài nguyên (Resource Calendars).
+D.
+Biên bản thanh lý hợp đồng kinh tế và giải tán đội ngũ dự án.
+Đáp án đúng
+35
+Để quản lý hiệu quả danh mục các mốc sự kiện quan trọng (Milestone List), PM cần làm gì?
+
+— Bỏ qua
+A.
+Thay đổi ngày diễn ra mốc sự kiện liên tục hằng tuần theo tâm trạng của nhóm.
+B.
+Theo dõi chặt chẽ tiến độ của các hoạt động dẫn đến mốc đó, vì trễ mốc sự kiện thường kéo theo trễ hạn các cột mốc thanh toán tài chính.
+Đáp án đúng
+C.
+Phân bổ ít nhất 3 lập trình viên chuyên trách ngồi trực tại mỗi mốc sự kiện.
+D.
+Xóa bỏ hoàn toàn các mốc sự kiện để giảm thiểu áp lực tâm lý cho nhân viên.
+36
+Mối liên hệ biện chứng giữa các bước trong quản lý thời gian và các bước quản lý phạm vi thể hiện ở điểm nào?
+
+— Bỏ qua
+A.
+Đầu ra của quản lý phạm vi (Đường cơ sở phạm vi - WBS) chính là đầu vào bắt buộc để bắt đầu quy trình quản lý thời gian (Xác định các hoạt động).
+Đáp án đúng
+B.
+Quản lý thời gian được thực hiện hoàn toàn độc lập trước khi quản lý phạm vi bắt đầu.
+C.
+Quản lý phạm vi chỉ là một nhánh nhỏ nằm trong quy trình phát triển lịch trình.
+D.
+Hai lĩnh vực này sử dụng chung một đường cơ sở duy nhất gọi là Điều lệ dự án.
+37
+Thuật ngữ "Total Float" (Tổng thời gian dự phòng) được hiểu là gì?
+
+— Bỏ qua
+A.
+Khoảng thời gian một hoạt động có thể bị chậm trễ mà không làm ảnh hưởng đến hoạt động kế sau nó.
+B.
+Khoảng thời gian một hoạt động có thể bị chậm trễ so với ngày bắt đầu sớm nhất của nó mà không làm trễ hạn ngày kết thúc của toàn bộ dự án.
+Đáp án đúng
+C.
+Tổng thời gian lập trình viên được phép nghỉ ngơi trong suốt vòng đời dự án.
+D.
+Thời gian trễ tối đa do nhà tài trợ dự án đơn phương quy định trong hợp đồng.
+38
+Sự khác biệt giữa "Total Float" và "Free Float" (Thời gian dự phòng tự do) là gì?
+
+— Bỏ qua
+A.
+Total Float không làm trễ ngày kết thúc dự án; Free Float là khoảng thời gian một hoạt động có thể bị trễ mà không làm trễ ngày bắt đầu sớm nhất của bất kỳ hoạt động kế sau nào.
+Đáp án đúng
+B.
+Free Float luôn luôn có giá trị lớn hơn hoặc bằng Total Float.
+C.
+Free Float do nhà tài trợ quản lý, Total Float do lập trình viên tự quản lý.
+D.
+Hai khái niệm này hoàn toàn giống nhau về mặt định nghĩa và cách tính toán.
+39
+Công cụ "Hệ thống thông tin quản lý dự án" (PMIS - như MS Project, Jira) hỗ trợ khâu phát triển lịch trình như thế nào?
+
+— Bỏ qua
+A.
+Nó tự động viết code sửa lỗi phần mềm thay cho các lập trình viên.
+B.
+Tự động tính toán đường găng, các khoảng thời gian dự phòng (Float) và vẽ sơ đồ Gantt dựa trên các dữ liệu đầu vào được cung cấp.
+Đáp án đúng
+C.
+Nó tự động ký biên bản nghiệm thu sản phẩm mà không cần sự đồng ý của khách hàng.
+D.
+Nó thay thế hoàn toàn cho mọi quyết định phê duyệt thay đổi của Hội đồng CCB.
+40
+Khi lập kế hoạch tiến độ, việc đưa vào "Quỹ dự phòng khẩn cấp" (Contingency Reserve) nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Để PM có thêm kinh phí tổ chức các buổi tiệc cá nhân cho đội ngũ.
+B.
+Để dự phòng thời gian cho các rủi ro đã được nhận diện ("Known-unknowns") có thể xảy ra làm chậm tiến độ dự án.
+Đáp án đúng
+C.
+Dùng để chi trả lương làm thêm giờ cho các nhân sự thuộc phòng ban chức năng khác.
+D.
+Để tự động kéo dài ngày kết thúc dự án lên gấp đôi so với cam kết ban đầu.
+41
+"Dự phòng quản lý" (Management Reserve) trong quản lý lịch trình là lượng thời gian được sử dụng cho đối tượng nào?
+
+— Bỏ qua
+A.
+Dành riêng cho các hoạt động nằm trên đường găng bị trễ hạn do lỗi của lập trình viên.
+B.
+Dành cho các rủi ro chưa thể nhận diện trước ("Unknown-unknowns") và nằm ngoài đường cơ sở tiến độ, do nhà tài trợ kiểm soát.
+Đáp án đúng
+C.
+Dùng để bù đắp thời gian nghỉ phép của Giám đốc dự án.
+D.
+Dành riêng cho khách hàng tự ý kéo dài thời gian rà soát yêu cầu.
+42
+Trong sơ đồ mạng, hoạt động "Hội tụ mạng" (Path Convergence) xảy ra khi nào và cần lưu ý gì về mặt rủi ro?
+
+— Bỏ qua
+A.
+Khi có nhiều nhánh hoạt động cùng đổ dồn vào một hoạt động kế sau; hoạt động này có rủi ro trễ hạn cao vì phải chờ tất cả các nhánh trước hoàn thành.
+Đáp án đúng
+B.
+Khi một hoạt động được chia tách thành nhiều nhánh độc lập diễn ra song song.
+C.
+Khi đường găng của dự án tự động biến mất do san bằng tài nguyên.
+D.
+Khi chi phí thực tế tiêu tốn của dự án vượt quá ngân sách kế hoạch ban đầu.
+43
+Bản chất của kỹ thuật "Ước tính tham số" (Parametric Estimating) trong quản lý thời gian là gì?
+
+— Bỏ qua
+A.
+Lấy ý kiến ước tính ngẫu nhiên từ các thành viên mới gia nhập đội ngũ dự án.
+B.
+Dựa hoàn toàn vào kinh nghiệm chủ quan của một mình Giám đốc dự án.
+C.
+Sử dụng mối quan hệ thống kê giữa dữ liệu lịch sử và các biến số khác để tính toán ước tính (ví dụ: Lập trình 1 Module mất 5 ngày, suy ra 10 Module mất 50 ngày).
+Đáp án đúng
+D.
+Lấy thời gian thực tế của một dự án giống hệt trong quá khứ áp đặt vào dự án hiện tại.
+44
+Ai là người có vai trò định hình và rà soát tối cao đối với các dự báo lịch biểu (Schedule Forecasts) được đưa ra từ quy trình kiểm soát tiến độ?
+
+— Bỏ qua
+A.
+Toàn bộ đội ngũ nhân viên kiểm thử phần mềm.
+B.
+Giám đốc dự án (PM) rà soát và báo cáo cho Nhà tài trợ cùng các bên liên quan cốt lõi.
+Đáp án đúng
+C.
+Nhân viên kế toán phụ trách việc tính toán dòng tiền của doanh nghiệp.
+D.
+Đại diện nhà cung cấp thiết bị phần cứng hạ tầng mạng.
+45
+Kỹ thuật "Phân tích theo kịch bản" (What-If Scenario Analysis) giúp ích gì cho PM khi kiểm soát lịch trình?
+
+— Bỏ qua
+A.
+Đánh giá khả năng xảy ra của các tình huống bất lợi (ví dụ: Nhân sự chủ chốt nghỉ việc 1 tuần) để chuẩn bị trước kế hoạch phòng ngừa, giảm thiểu tác động trễ hạn.
+Đáp án đúng
+B.
+Tự động phê duyệt các yêu cầu thay đổi phạm vi mà không cần qua quy trình CCB.
+C.
+Giúp lập trình viên viết code nhanh hơn mà không cần chạy kiểm thử hệ thống.
+D.
+Giúp loại bỏ hoàn toàn vai trò giám sát của nhà tài trợ dự án.
+46
+Khi một nhiệm vụ có thời gian dự phòng tự do (Free Float) bằng 3 ngày, điều này có ý nghĩa gì?
+
+— Bỏ qua
+A.
+Nhiệm vụ đó có thể làm trễ ngày kết thúc của toàn bộ dự án tối đa 3 ngày.
+B.
+Nhiệm vụ đó có thể bị trễ tối đa 3 ngày mà không làm ảnh hưởng đến ngày bắt đầu sớm nhất của bất kỳ công việc kế sau nào.
+Đáp án đúng
+C.
+Lập trình viên thực hiện nhiệm vụ đó được phép nghỉ ngơi hưởng nguyên lương 3 ngày.
+D.
+Nhiệm vụ đó bắt buộc phải được thực hiện song song với một nhiệm vụ thuộc đường găng.
+47
+Tại sao việc quản lý thời gian dự án CNTT lại phải tích hợp chặt chẽ với quản lý chất lượng (Quality Management)?
+
+— Bỏ qua
+A.
+Vì nếu tiến độ chạy quá nhanh thì phần mềm sẽ tự động không có lỗi bảo mật nào.
+B.
+Vì việc ép tiến độ quá mức (ép lịch trình ngắn lại) thường dẫn đến việc đội ngũ cắt xén quy trình kiểm thử, làm giảm sút nghiêm trọng chất lượng sản phẩm.
+Đáp án đúng
+C.
+Vì quy trình quản lý chất lượng do chính nhân viên quản lý lịch trình thực hiện 100%.
+D.
+Hai lĩnh vực này sử dụng chung một công thức tính toán chỉ số SPI giống hệt nhau.
+48
+Tài liệu "Từ điển WBS" (WBS Dictionary) hỗ trợ gì cho quy trình Xác định các hoạt động (Define Activities)?
+
+— Bỏ qua
+A.
+Cung cấp mã nguồn mẫu cho các lập trình viên tham khảo.
+B.
+Cung cấp mô tả chi tiết về sản phẩm bàn giao ở mức gói công việc, giúp đội ngũ hiểu rõ ngữ cảnh để liệt kê chính xác các hoạt động cần thiết.
+Đáp án đúng
+C.
+Tra cứu các định nghĩa tiếng Anh chuyên ngành quản lý thời gian.
+D.
+Lưu trữ danh sách thông tin liên lạc của các nhà cung cấp thiết bị phần cứng.
+49
+Trong quản lý tiến độ, việc cập nhật "Nhật ký các vấn đề" (Issue Log) khi có sự chậm trễ lịch trình nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Ghi nhận chính thức vấn đề chậm trễ, phân công người chịu trách nhiệm xử lý và theo dõi trạng thái giải quyết cho đến khi tiến độ được phục hồi.
+Đáp án đúng
+B.
+Để PM có căn cứ sa thải ngay lập tức nhân viên làm việc không đạt hiệu suất.
+C.
+Giúp tự động tăng ngân sách chi phí dự án lên tương ứng với số ngày bị trễ.
+D.
+Để chứng minh dự án không chịu bất kỳ tác động nào từ rủi ro môi trường doanh nghiệp.
+50
+Tư duy đúng đắn nhất của một nhà quản lý dự án hiệu quả khi thực hiện Quản lý thời gian dự án là gì?
+
+— Bỏ qua
+A.
+Ép lịch trình thật ngắn bằng mọi giá để làm hài lòng khách hàng bất chấp năng lực thực tế của nhóm.
+B.
+Để mặc cho đội ngũ kỹ thuật tự do làm việc theo tiến độ riêng và không cần giám sát.
+C.
+Xây dựng một lịch trình thực tế, có dự phòng hợp lý, liên tục theo dõi đường găng và chủ động kiểm soát các thay đổi thông qua quy trình chính thức.
+Đáp án đúng
+D.
+Chỉ tập trung vào việc vẽ sơ đồ Gantt thật đẹp mắt để báo cáo cấp trên và phớt lờ thực tế triển khai.

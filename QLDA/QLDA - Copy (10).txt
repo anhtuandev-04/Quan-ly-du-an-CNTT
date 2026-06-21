@@ -1,0 +1,521 @@
+1
+Nhiều nghiên cứu thực tế chỉ ra rằng yếu tố nào dưới đây là một trong những mối đe dọa lớn nhất và là nguyên nhân hàng đầu dẫn đến sự thất bại của dự án CNTT?
+
+✓ Đúng
+A.
+Sự thiếu hụt các công cụ phần mềm kiểm thử tự động hóa đắt tiền.
+B.
+Việc giá của các linh kiện máy tính văn phòng biến động nhẹ.
+C.
+Sự sụp đổ hoặc yếu kém trong hệ thống truyền thông và giao tiếp (Poor Communication).
+Đáp án đúng
+D.
+Việc nhà tài trợ yêu cầu PM phải viết báo cáo trạng thái hằng tuần.
+2
+Kỹ năng giao tiếp nào được đánh giá là quan trọng nhất đối với các chuyên gia CNTT (IT Professionals) muốn thăng tiến lên các vị trí quản lý cao hơn?
+
+✓ Đúng
+A.
+Khả năng lắng nghe thấu cảm và dịch thuật thuật ngữ kỹ thuật phức tạp thành ngôn ngữ kinh doanh dễ hiểu cho các bên liên quan không chuyên về IT.
+Đáp án đúng
+B.
+Tốc độ gõ bàn phím và khả năng ghi nhớ toàn bộ các cú pháp câu lệnh code.
+C.
+Việc sử dụng thành thạo các thiết bị phần cứng của nhiều hãng công nghệ khác nhau.
+D.
+Kỹ năng đơn phương áp đặt ý kiến cá nhân trong các cuộc tranh luận kỹ thuật.
+3
+Theo tiêu chuẩn PMBOK, quy trình Quản lý truyền thông dự án (Project Communications Management) bao gồm bao nhiêu tiến trình chính?
+
+✗ Sai
+A.
+2 tiến trình.
+B.
+3 tiến trình.
+Đáp án đúng
+C.
+5 tiến trình.
+Bạn chọn
+D.
+10 tiến trình.
+4
+Trong các tiến trình của quản lý truyền thông, tiến trình nào đóng vai trò nền tảng nhất, cần thực hiện ngay từ đầu dự án để định hình toàn bộ hoạt động giao tiếp?
+
+✓ Đúng
+A.
+Quản lý truyền thông (Manage Communications).
+B.
+Giám sát truyền thông (Monitor Communications).
+C.
+Lập kế hoạch quản lý truyền thông (Plan Communications Management).
+Đáp án đúng
+D.
+Đóng tài liệu truyền thông tích hợp.
+5
+Tài liệu "Báo cáo trạng thái" (Status Report) trong quản lý dự án được định nghĩa là gì?
+
+✓ Đúng
+A.
+Tài liệu mô tả chi tiết các lỗi cú pháp mã nguồn vừa được sửa đổi.
+B.
+Báo cáo định kỳ mô tả dự án hiện tại đang đứng ở đâu so với các đường cơ sở về phạm vi, thời gian, và chi phí.
+Đáp án đúng
+C.
+Biên bản ghi nhớ việc tăng lương hằng năm cho đội ngũ phát triển.
+D.
+Tài liệu hướng dẫn người dùng cuối cách thức đăng nhập vào phần mềm.
+6
+Nội dung cốt lõi của một Bản báo cáo trạng thái dự án tiêu chuẩn bắt buộc phải bao gồm yếu tố nào?
+
+— Bỏ qua
+A.
+Các công việc đã hoàn thành trong kỳ, các công việc dự kiến trong kỳ tới, trạng thái bộ ba ràng buộc và các vấn đề/rủi ro hiện tại.
+Đáp án đúng
+B.
+Toàn bộ lịch sử mã nguồn của hệ thống từ ngày đầu tiên khởi động.
+C.
+Danh sách bảng lương chi tiết của tất cả các lập trình viên trong công ty.
+D.
+Bản sao hợp đồng pháp lý ký kết với các đối tác kinh doanh bên ngoài.
+7
+Phương châm nào dưới đây giúp cải thiện hiệu quả của một cuộc họp (Meeting) trong quản lý dự án rõ rệt nhất?
+
+— Bỏ qua
+A.
+Tổ chức họp kéo dài càng nhiều tiếng càng tốt và không giới hạn người tham gia.
+B.
+Luôn có chương trình nghị sự (Agenda) gửi trước, mời đúng thành viên liên quan, giới hạn thời gian (Timebox) và ghi biên bản họp (Minutes) kèm hành động cụ thể.
+Đáp án đúng
+C.
+Cho phép các thành viên tự do tranh cãi tự phát mà không cần người điều phối cuộc họp.
+D.
+Không cần chuẩn bị bất kỳ tài liệu nào trước khi bước vào phòng họp.
+8
+Ví dụ nào sau đây thể hiện cách áp dụng phương châm cải thiện cuộc họp tốt trong dự án Agile?
+
+— Bỏ qua
+A.
+Tổ chức cuộc họp bất chợt vào cuối ngày để khiển trách nhân viên viết code chậm.
+B.
+Cuộc họp hằng ngày (Daily Stand-up) giới hạn nghiêm khắc trong 15 minutes, mọi người đứng họp và chỉ trả lời đúng 3 câu hỏi trọng tâm.
+Đáp án đúng
+C.
+Mời toàn bộ ban giám đốc công ty vào tham dự buổi họp rà soát mã nguồn của lập trình viên.
+D.
+Hủy bỏ toàn bộ biên bản ghi chép cuộc họp để tiết kiệm thời gian in ấn giấy tờ.
+9
+Kết quả của Kế hoạch quản lý truyền thông trong dự án nên được xem xét và ký phê duyệt chính thức vào thời điểm nào là hợp lý nhất?
+
+— Bỏ qua
+A.
+Vào ngày cuối cùng khi dự án chuẩn bị làm thủ tục thanh lý hợp đồng.
+B.
+Ngay trong giai đoạn lập kế hoạch chi tiết, trước khi dự án tiến hành bước vào giai đoạn thực thi quy mô lớn.
+Đáp án đúng
+C.
+Sau khi phần mềm đã triển khai Go-live thực tế thành công được 3 tháng.
+D.
+Bất cứ khi nào Giám đốc dự án có thời gian rảnh rỗi hằng tuần.
+10
+Tại sao kế hoạch truyền thông bắt buộc phải được phê duyệt sớm trước khi thực thi dự án?
+
+— Bỏ qua
+A.
+Để thống nhất cơ chế chia sẻ thông tin, tránh tình trạng thiếu hụt dữ liệu hoặc quá tải thông tin nhiễu làm ảnh hưởng đến khâu ra quyết định của các bên liên quan.
+Đáp án đúng
+B.
+Để PM có lý do chính đáng đi phạt tiền các nhân viên không tham gia họp.
+C.
+Giúp doanh nghiệp không cần phải xây dựng cấu trúc phân rã công việc WBS.
+D.
+Nhằm tự động loại bỏ hoàn toàn các rủi ro kỹ thuật liên quan đến mã nguồn.
+11
+Kế hoạch truyền thông dự án thường có mối quan hệ liên quan chặt chẽ nhất với yếu tố nào dưới đây?
+
+— Bỏ qua
+A.
+Giá bản quyền của các phần cứng máy tính trên thị trường.
+B.
+Tổng số dòng lệnh code dự kiến của các kỹ sư phần mềm.
+C.
+Bản đăng ký các bên liên quan (Stakeholder Register) và Cơ cấu tổ chức của doanh nghiệp (Org Chart).
+Đáp án đúng
+D.
+Chi phí chìm của các dự án đã bị hủy bỏ trong quá khứ.
+12
+"Báo cáo bài học kinh nghiệm" (Lessons Learned Report) đóng vai trò gì đối với tổ chức và dự án tương lai?
+
+— Bỏ qua
+A.
+Dùng làm bằng chứng pháp lý để xử phạt các nhân viên làm sai quy trình.
+B.
+Lưu trữ và chia sẻ những tri thức, kinh nghiệm (thành công lẫn thất bại) nhằm giúp tổ chức cải tiến quy trình và tránh lặp lại sai lầm trong các dự án sau.
+Đáp án đúng
+C.
+Để công khai mức thu nhập và tiền thưởng của Giám đốc dự án.
+D.
+Thay thế hoàn toàn cho tài liệu đặc tả yêu cầu chức năng SRS của hệ thống.
+13
+Quy trình thu thập bài học kinh nghiệm nên được PM thực hiện như thế nào là khoa học nhất?
+
+— Bỏ qua
+A.
+Đợi đến khi toàn bộ dự án kết thúc hoàn toàn sau nhiều năm rồi mới ngồi nhớ lại.
+B.
+Được thực hiện liên tục, định kỳ sau khi kết thúc mỗi mốc sự kiện (Milestone) hoặc sau mỗi giai đoạn/Sprint của dự án.
+Đáp án đúng
+C.
+Giao cho một mình nhân viên kiểm thử phần mềm tự viết theo ý kiến cá nhân.
+D.
+Chỉ thu thập khi dự án xảy ra khủng hoảng nghiêm trọng dẫn đến đền bù thiệt hại.
+14
+Phương thức truyền thông nào mà trong đó thông tin được gửi đi từ một nguồn đến các người nhận mà không có sự phản hồi lập tức (ví dụ: gửi email, bản tin, báo cáo)?
+
+— Bỏ qua
+A.
+Truyền thông tương tác (Interactive Communication).
+B.
+Truyền thông đẩy (Push Communication).
+Đáp án đúng
+C.
+Truyền thông kéo (Pull Communication).
+D.
+Truyền thông đa chiều tự phát.
+15
+Khi PM muốn chia sẻ một khối lượng lớn dữ liệu hoặc tài liệu kỹ thuật cho một nhóm rất đông người đọc tự truy cập khi cần, phương thức truyền thông nào là tối ưu nhất?
+
+— Bỏ qua
+A.
+Gửi email đính kèm cho từng người một một cách thủ công.
+B.
+Tổ chức cuộc họp tập trung bắt buộc toàn bộ công ty đến nghe đọc tài liệu.
+C.
+Truyền thông kéo (Pull Communication - ví dụ: Đăng tải lên trang Wiki nội bộ, Sharepoint hoặc Google Drive dùng chung).
+Đáp án đúng
+D.
+Gọi điện thoại trực tiếp cho từng bên liên quan để thông báo nội dung.
+16
+Để giải quyết một vấn đề phức tạp, nhạy cảm và cần đạt được sự đồng thuận ngay lập tức giữa khách hàng và PM, phương thức truyền thông nào là hiệu quả nhất?
+
+— Bỏ qua
+A.
+Truyền thông tương tác (Interactive Communication - ví dụ: Họp mặt trực tiếp hoặc gọi video call đối thoại trực diện).
+Đáp án đúng
+B.
+Gửi một bản báo cáo PDF dài 100 trang qua hòm thư điện tử email.
+C.
+Đăng thông tin lên bảng tin công cộng của doanh nghiệp để họ tự đọc.
+D.
+Viết một tài liệu hướng dẫn kỹ thuật rồi gửi qua đường bưu điện.
+17
+Trong quản lý truyền thông, các "Công cụ và Kỹ thuật truyền thông" (như công nghệ truyền thông, mô hình truyền thông) đóng vai trò gì?
+
+— Bỏ qua
+A.
+Thay thế hoàn toàn cho năng lực lãnh đạo và đàm phán của con người.
+B.
+Hỗ trợ việc thu thập, lưu trữ, xử lý và phân phối thông tin đến đúng đối tượng một cách nhanh chóng, chính xác.
+Đáp án đúng
+C.
+Tự động kiểm tra và sửa đổi các lỗi cú pháp mã nguồn cho lập trình viên.
+D.
+Giúp doanh nghiệp tiết kiệm 100% chi phí chi trả tiền lương cho nhân sự.
+18
+Trong phương pháp quản lý xung đột truyền thông, kỹ thuật "Làm trơn" (Smoothing / Accommodating) được thực hiện như thế nào?
+
+— Bỏ qua
+A.
+PM dùng quyền lực hành chính ép buộc một bên phải im lặng và chấp nhận thất bại.
+B.
+Nhấn mạnh vào các điểm đồng thuận giữa các bên, giảm bớt mức độ nghiêm trọng của sự bất đồng để xoa dịu căng thẳng tạm thời.
+Đáp án đúng
+C.
+Yêu cầu hai bên tự bỏ tiền túi ra bồi thường thiệt hại tài chính cho nhau.
+D.
+Ngồi phân tích chi tiết dữ liệu để tìm ra nguyên nhân gốc rễ giải quyết triệt để.
+19
+Thành phần nào dưới đây là một bộ phận bắt buộc phải xuất hiện trong Kế hoạch quản lý truyền thông dự án?
+
+— Bỏ qua
+A.
+Mã nguồn chi tiết của các module bảo mật hệ thống.
+B.
+Yêu cầu thông tin của các bên liên quan, tần suất giao tiếp, phương thức truyền thông, người chịu trách nhiệm và quy trình leo thang khi gặp sự cố.
+Đáp án đúng
+C.
+Danh mục bảng giá thiết bị phần cứng của tất cả các nhà cung cấp trên thị trường.
+D.
+Tổng số ngày nghỉ phép hằng năm của các kỹ sư kiểm thử phần mềm.
+20
+Công thức chuẩn theo chuẩn PMI để tính toán số lượng Kênh truyền thông (Communication Channels) trong một dự án với $n$ bên liên quan là gì?
+
+— Bỏ qua
+A.
+$Kênh = n \times (n - 1)$
+B.
+$Kênh = \frac{n \times (n - 1)}{2}$
+Đáp án đúng
+C.
+$Kênh = n^2$
+D.
+$Kênh = \frac{n \times (n + 1)}{2}$
+21
+Nếu một dự án phần mềm tăng số lượng thành viên tham gia từ 5 người lên thành 10 người, số lượng kênh truyền thông sẽ biến động tăng thêm bao nhiêu kênh?
+
+— Bỏ qua
+A.
+Tăng thêm đúng 5 kênh truyền thông.
+B.
+Tăng từ 10 kênh lên thành 20 kênh.
+C.
+Tăng từ 10 kênh lên thành 45 kênh (Tăng thêm 35 kênh).
+Đáp án đúng
+D.
+Số lượng kênh truyền thông hoàn toàn giữ nguyên không thay đổi.
+22
+Ý nghĩa thực tế của việc tính toán số lượng kênh truyền thông đối với một Giám đốc dự án (PM) là gì?
+
+— Bỏ qua
+A.
+Giúp PM nhận thức được độ phức tạp của việc quản lý giao tiếp khi quy mô nhóm tăng lên, từ đó có biện pháp cấu trúc lại luồng thông tin để tránh nhiễu.
+Đáp án đúng
+B.
+Làm căn cứ để phòng kế toán tính toán tiền cước điện thoại hằng tháng cho PM.
+C.
+Giúp tự động cắt giảm 50% thời gian thực hiện của đường găng Critical Path.
+D.
+Để PM có lý do chính đáng từ chối không cho phép thành viên mới gia nhập nhóm.
+23
+Công cụ "Hệ thống thông tin quản lý truyền thông" (như Jira, Slack, Microsoft Teams) hỗ trợ đội ngũ dự án CNTT như thế nào?
+
+— Bỏ qua
+A.
+Tự động viết tài liệu đặc tả yêu cầu SRS thay cho khách hàng.
+B.
+Tạo ra môi trường cộng tác tập trung, lưu trữ lịch sử hội thoại, quản lý trạng thái công việc và cập nhật thông tin theo thời gian thực.
+Đáp án đúng
+C.
+Đảm bảo phần mềm làm ra 100% không bao giờ gặp phải bất kỳ lỗi kỹ thuật nào.
+D.
+Thay thế hoàn toàn cho việc ký kết các hợp đồng kinh tế pháp lý chính thức.
+24
+Luồng truyền thông giữa Giám đốc dự án (PM) và đội ngũ thành viên (Project Team) thuộc dạng luồng truyền thông nào dưới đây?
+
+— Bỏ qua
+A.
+Luồng truyền thông hướng lên cấp quản lý cao cấp (Upward).
+B.
+Luồng truyền thông hướng ra môi trường bên ngoài tổ chức (External).
+C.
+Luồng truyền thông hướng xuống và luồng truyền thông ngang (Downward & Horizontal).
+Đáp án đúng
+D.
+Luồng truyền thông đơn phương một chiều từ dưới lên.
+25
+Để cải thiện chất lượng truyền thông, khi phát hiện có thông tin sai lệch hoặc thiếu sót lan truyền trong dự án, hành động đầu tiên PM cần làm là gì?
+
+— Bỏ qua
+A.
+Lập tức đăng tin đính chính công khai lên các mạng xã hội cá nhân.
+B.
+Kiểm tra nguồn tin, tổ chức cuộc họp làm rõ, cung cấp dữ liệu chính thống bằng văn bản và cập nhật vào nguồn thông tin tập trung của dự án.
+Đáp án đúng
+C.
+Sa thải ngay lập tức thành viên đã vô tình nói ra thông tin sai lệch đó.
+D.
+Phớt lờ và chờ đợi thông tin tự động được đính chính theo thời gian.
+26
+Tại sao việc quản lý tốt mối quan hệ với các bên liên quan (Stakeholder Management) lại có ảnh hưởng trực tiếp đến hiệu quả quản lý truyền thông?
+
+— Bỏ qua
+A.
+Vì hiểu rõ kỳ vọng và tầm ảnh hưởng của họ giúp PM thiết kế nội dung, tần suất và cách thức giao tiếp phù hợp, tránh gây bất mãn hoặc thiếu thông tin.
+Đáp án đúng
+B.
+Vì các bên liên quan là những người trực tiếp ngồi kiểm thử mã nguồn hằng đêm.
+C.
+Nhằm mục đích ép buộc họ không được đưa ra bất kỳ yêu cầu thay đổi phạm vi nào.
+D.
+Giúp doanh nghiệp tiết kiệm 100% ngân sách quỹ dự phòng quản lý.
+27
+Khi lập kế hoạch truyền thông, việc xem xét "Mô hình truyền thông" (Communication Model) cơ bản giúp PM hiểu rõ yếu tố nào có thể phá hủy thông tin?
+
+— Bỏ qua
+A.
+Tổng chi phí tài chính tiêu tốn cho việc in ấn tài liệu.
+B.
+Hiện tượng "Nhiễu" (Noise) - bao gồm rào cản ngôn ngữ, văn hóa, khoảng cách địa lý hoặc định kiến cá nhân có thể làm sai lệch thông điệp gửi đi.
+Đáp án đúng
+C.
+Tốc độ xử lý dữ liệu của các máy chủ đám mây hạ tầng.
+D.
+Số lượng cấp phân rã của cấu trúc công việc WBS.
+28
+Trong mô hình truyền thông, hành động "Mã hóa" (Encoding) được thực hiện bởi đối tượng nào?
+
+— Bỏ qua
+A.
+Người gửi (Sender) chuyển hóa ý nghĩ, thông điệp thành ngôn ngữ, biểu đồ hoặc văn bản trước khi truyền đi.
+Đáp án đúng
+B.
+Người nhận (Receiver) dịch thông điệp nhận được thành ý nghĩ của mình.
+C.
+Hệ thống máy tính tự động bảo mật dữ liệu bằng các thuật toán mã hóa độc quyền.
+D.
+Khách hàng thực hiện khi rà soát nghiệm thu sản phẩm cuối cùng.
+29
+Hành động "Giải mã" (Decoding) trong mô hình giao tiếp được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Việc lập trình viên biên dịch mã nguồn từ ngôn ngữ C++ sang ngôn ngữ máy.
+B.
+Việc Người nhận (Receiver) dịch thông điệp, văn bản, biểu đồ nhận được thành ý nghĩa và sự thấu hiểu của bản thân.
+Đáp án đúng
+C.
+Việc PM gửi email báo cáo trạng thái dự án sang cho ban giám đốc công ty.
+D.
+Quy trình Hội đồng CCB phê duyệt hoặc từ chối một yêu cầu thay đổi phạm vi.
+30
+Việc sử dụng rộng rãi các công cụ truyền thông điện tử (như email, chat apps) mang lại ảnh hưởng tiêu cực nào nếu không được quản lý tốt?
+
+— Bỏ qua
+A.
+Làm tăng chi phí trực tiếp của dự án lên mức vô hạn.
+B.
+Dễ dẫn đến hiểu lầm do thiếu sắc thái biểu cảm trực tiếp, gây quá tải thông tin rác và làm giảm chất lượng tương tác sâu.
+Đáp án đúng
+C.
+Khiến lập trình viên không thể viết code được trên máy tính.
+D.
+Tự động xóa bỏ toàn bộ Nhật ký rủi ro Risk Register của dự án.
+31
+Trong một dự án phần mềm quy mô lớn có sự tham gia của nhiều bên liên quan phức tạp, làm thế nào để đảm bảo tất cả các bên đều nhận được thông tin chính xác và đúng thời gian?
+
+— Bỏ qua
+A.
+Thiết lập một Ma trận truyền thông rõ ràng trong kế hoạch, quy định cụ thể luồng thông tin và sử dụng hệ thống quản lý dữ liệu tập trung (Single Source of Truth).
+Đáp án đúng
+B.
+Yêu cầu PM hằng ngày gọi điện thoại báo cáo riêng cho từng người một.
+C.
+Chỉ tập trung gửi thông tin cho nhà tài trợ và bỏ qua toàn bộ các bên liên quan khác.
+D.
+Ép buộc tất cả các bên liên quan phải chuyển đến ngồi làm việc chung tại một văn phòng.
+32
+Trách nhiệm chính của người nhận (Receiver) trong mô hình truyền thông chuẩn theo PMI là gì?
+
+— Bỏ qua
+A.
+Tự ý thay đổi nội dung thông điệp nhận được theo ý muốn cá nhân.
+B.
+Đảm bảo thông tin được tiếp nhận hoàn toàn, tiến giải mã chính xác và chủ động gửi phản hồi xác nhận (Acknowledgment) cho người gửi.
+Đáp án đúng
+C.
+Chi trả toàn bộ chi phí cước mạng Internet cho người gửi thông điệp.
+D.
+Chuyển tiếp email đó cho toàn bộ tất cả mọi người trong công ty cùng đọc.
+33
+Khi tổ chức một cuộc họp rà soát tiến độ (Progress Review Meeting) trực tuyến với đối tác nước ngoài, yếu tố "Nhiễu văn hóa" (Cultural Noise) thể hiện ở khía cạnh nào?
+
+— Bỏ qua
+A.
+Sự khác biệt về phong cách giao tiếp (trực tiếp vs gián tiếp), rào cản ngôn ngữ và cách thức thấu hiểu các biểu cảm phi ngôn ngữ.
+Đáp án đúng
+B.
+Việc hệ thống mạng Internet bị rớt mạng kết nối giữa chừng do đứt cáp quang.
+C.
+Sự chênh lệch về múi giờ làm việc giữa hai quốc gia tham gia dự án.
+D.
+Việc đối tác sử dụng hệ điều hành máy tính khác với hệ điều hành của công ty.
+34
+Tài liệu nào dưới đây ghi lại các quyết định, hành động và người chịu trách nhiệm sau khi kết thúc một cuộc họp dự án?
+
+— Bỏ qua
+A.
+Cấu trúc phân rã công việc WBS.
+B.
+Biên bản cuộc họp (Minutes of Meeting - MoM) kèm Nhật ký hành động (Action Item Log).
+Đáp án đúng
+C.
+Điều lệ dự án Project Charter.
+D.
+Sơ đồ xương cá Ishikawa.
+35
+Một bản kế hoạch truyền thông dự án cần được cập nhật, điều chỉnh khi nào?
+
+— Bỏ qua
+A.
+Định kỳ sau mỗi giờ làm việc của đội ngũ phát triển phần mềm.
+B.
+Khi có sự thay đổi lớn về cơ cấu tổ chức, có thêm hoặc bớt các bên liên quan cốt lõi, hoặc phương thức giao tiếp cũ kém hiệu quả.
+Đáp án đúng
+C.
+Khi lập trình viên sửa đổi xong một lỗi nhỏ trong mã nguồn.
+D.
+Khi chi phí thực tế tiêu tốn của dự án bằng đúng với ngân sách kế hoạch.
+36
+Hoạt động nào dưới đây được phân loại vào nhóm tiến trình "Giám sát Truyền thông" (Monitor Communications)?
+
+— Bỏ qua
+A.
+Tiến hành viết bản dự thảo Kế hoạch quản lý truyền thông tổng thể.
+B.
+Đánh giá xem thông tin có đến đúng đối tượng và mang lại hiệu quả như mong đợi không, từ đó điều chỉnh luồng truyền thông cho phù hợp.
+Đáp án đúng
+C.
+Tổ chức khóa đào tạo kỹ năng viết email chuẩn chuyên nghiệp cho nhân viên IT.
+D.
+Gửi email hàng loạt báo cáo trạng thái cuối dự án cho nhà tài trợ.
+37
+Việc lạm dụng hình thức truyền thông tương tác (Interactive) như họp hành liên tục suốt ngày trong dự án CNTT sẽ dẫn đến hậu quả gì?
+
+— Bỏ qua
+A.
+Giúp chi phí trực tiếp của dự án giảm về mức tối thiểu.
+B.
+Gây lãng phí thời gian, làm gián đoạn sự tập trung viết code của lập trình viên và làm chậm tiến độ chung.
+Đáp án đúng
+C.
+Phần mềm làm ra chắc chắn sẽ hoàn hảo tuyệt đối không có lỗi nào.
+D.
+Tự động loại bỏ hoàn toàn quyền lực của nhà tài trợ dự án.
+38
+Khi một dự án phần mềm có rủi ro lớn sắp xảy ra có khả năng làm trễ hạn bàn giao hệ thống, PM nên truyền thông đến Nhà tài trợ bằng cách nào?
+
+— Bỏ qua
+A.
+Chủ động báo cáo sớm, trung thực về trạng thái rủi ro kèm theo các phương án giải quyết đề xuất (Báo cáo chủ động).
+Đáp án đúng
+B.
+Giấu kín thông tin rủi ro và chờ đợi xem rủi ro có tự động biến mất hay không.
+C.
+Gửi một tin nhắn ngắn gọn qua ứng dụng chat cá nhân vào ban đêm.
+D.
+Chờ đến ngày trễ hạn thực tế mới thông báo cho nhà tài trợ biết lần đầu tiên.
+39
+Kỹ năng giao tiếp "Phi ngôn ngữ" (Nonverbal Communication) của nhà quản lý dự án bao gồm các yếu tố nào dưới đây?
+
+— Bỏ qua
+A.
+Nội dung chữ viết và các số liệu tài chính trong bản báo cáo PDF.
+B.
+Ngôn ngữ cơ thể, cử chỉ, ánh mắt, điệu bộ và giọng điệu khi đối thoại trực tiếp.
+Đáp án đúng
+C.
+Các câu lệnh code được lập trình viên viết trên phần mềm.
+D.
+Cấu trúc hình cây phân rã các gói công việc trong WBS.
+40
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với lĩnh vực Quản lý truyền thông dự án là gì?
+
+— Bỏ qua
+A.
+Giao tiếp là việc tự phát của mỗi nhân viên, PM chỉ cần quan tâm đến tài liệu kỹ thuật trên giấy tờ.
+B.
+Truyền thông càng nhiều, gửi càng nhiều email cho tất cả mọi người hằng ngày thì càng tốt.
+C.
+Truyền thông phải có kế hoạch, hướng mục tiêu, cung cấp đúng thông tin cho đúng người, đúng thời điểm và bằng phương thức hiệu quả nhất.
+Đáp án đúng
+D.
+Giữ bí mật toàn bộ thông tin dự án và không chia sẻ cho bất kỳ bên liên quan nào biết.

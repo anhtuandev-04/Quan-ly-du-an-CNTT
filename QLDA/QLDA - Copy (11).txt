@@ -1,0 +1,522 @@
+1
+Định nghĩa nào sau đây phản ánh đúng nhất về "Rủi ro dự án" (Project Risk)?
+
+✓ Đúng
+A.
+Là một sự cố kỹ thuật chắc chắn sẽ xảy ra và làm hỏng toàn bộ cơ sở dữ liệu.
+B.
+Là các sai sót phát sinh trong quá trình viết mã nguồn do lập trình viên thiếu kinh nghiệm.
+C.
+Là một sự kiện hoặc điều kiện không chắc chắn, nếu xảy ra sẽ có tác động tích cực hoặc tiêu cực đến ít nhất một mục tiêu của dự án.
+Đáp án đúng
+D.
+Là hiện tượng khách hàng đơn phương từ chối thanh toán chi phí hợp đồng.
+2
+Ba yếu tố cơ bản nào luôn ảnh hưởng và cấu thành nên một sự kiện rủi ro cụ thể?
+
+✓ Đúng
+A.
+Sự kiện rủi ro (Risk event), Xác suất xảy ra (Probability) và Mức độ tác động/thiệt hại (Impact).
+Đáp án đúng
+B.
+Giám đốc dự án, Nhà tài trợ và Khách hàng sử dụng.
+C.
+Ngôn ngữ lập trình, Cơ sở hạ tầng mạng và Hệ điều hành máy tính.
+D.
+Chi phí trực tiếp, Chi phí gián tiếp và Chi phí chìm.
+3
+Quy trình Quản lý rủi ro dự án theo tiêu chuẩn PMBOK bao gồm bao nhiêu tiến trình chính?
+
+✗ Sai
+A.
+4 tiến trình.
+B.
+5 tiến trình.
+C.
+7 tiến trình.
+Đáp án đúng
+D.
+10 tiến trình.
+Bạn chọn
+4
+Quy trình nào liên quan trực tiếp đến việc sắp xếp và ưu tiên các rủi ro dựa trên việc đánh giá, kết hợp các giá trị Xác suất và Tác động của chúng?
+
+✗ Sai
+A.
+Phân tích rủi ro định lượng (Quantitative Risk Analysis).
+B.
+Phân tích rủi ro định tính (Qualitative Risk Analysis).
+Đáp án đúng
+C.
+Nhận diện rủi ro (Identify Risks).
+D.
+Lập kế hoạch phản ứng rủi ro (Plan Risk Responses).
+Bạn chọn
+5
+Bản chất cốt lõi của "Kỹ thuật Delphi" (Delphi Technique) trong khâu nhận diện rủi ro là gì?
+
+✓ Đúng
+A.
+Tập hợp mọi người lại một phòng để tranh luận công khai cho đến khi tìm ra chân lý.
+B.
+Thu thập ý kiến từ các chuyên gia một cách ẩn danh (Anonymous) qua nhiều vòng khảo sát nhằm đạt đồng thuận khách quan, tránh tâm lý đám đông.
+Đáp án đúng
+C.
+Sử dụng thuật toán máy tính để quét toàn bộ mã nguồn và phát hiện lỗ hổng bảo mật.
+D.
+Ép buộc đội ngũ phát triển phải tuân theo danh mục rủi ro của công ty đối thủ.
+6
+Khi áp dụng kỹ thuật Delphi, tại sao tính chất "ẩn danh" của các chuyên gia lại cực kỳ quan trọng?
+
+— Bỏ qua
+A.
+Để ngăn chặn hiện tượng một vài cá nhân có tầm ảnh hưởng lớn hoặc chức vụ cao chi phối ý kiến của toàn bộ nhóm chuyên gia.
+Đáp án đúng
+B.
+Giúp doanh nghiệp không phải chi trả tiền thù lao tư vấn cho chuyên gia.
+C.
+Nhằm bảo mật thông tin tài chính tối cao của nhà tài trợ dự án.
+D.
+Để thay thế hoàn toàn cho việc xây dựng kế hoạch quản lý chi phí.
+7
+"Ma trận Xác suất và Tác động" (Probability and Impact Matrix) được sử dụng nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Tính toán số lượng giờ công làm thêm giờ tối đa của nhân viên hằng tuần.
+B.
+Phân loại, xếp hạng rủi ro thành các mức độ: Cao, Trung bình, Thấp để PM biết tập trung ưu tiên nguồn lực vào đâu.
+Đáp án đúng
+C.
+Phân rã cấu trúc công việc dự án thành các gói công việc nhỏ nhất (WBS).
+D.
+Đo lường chỉ số hiệu suất tiến độ SPI của giai đoạn thực thi.
+8
+Một rủi ro được xếp vào vùng màu đỏ (High Risk) trên Ma trận Xác suất/Tác động khi nào?
+
+— Bỏ qua
+A.
+Khi nó có xác suất xảy ra rất cao và nếu xảy ra sẽ gây thiệt hại cực kỳ nặng nề cho các mục tiêu dự án.
+Đáp án đúng
+B.
+Khi rủi ro đó chỉ mang lại các tác động tích cực (Cơ hội) cho khách hàng.
+C.
+Khi rủi ro đó nằm ngoài tầm kiểm soát của Giám đốc dự án và nhà tài trợ.
+D.
+Khi nó có xác suất xảy ra bằng không nhưng tác động ở mức vô hạn.
+9
+Kỹ thuật "Mô phỏng Monte Carlo" đóng vai trò gì trong khâu Phân tích rủi ro định lượng?
+
+— Bỏ qua
+A.
+Vẽ ra sơ đồ xương cá thể hiện các nguyên nhân gây lỗi code.
+B.
+Sử dụng mô hình máy tính để chạy hàng ngàn kịch bản ngẫu nhiên, từ đó tính toán phân phối xác suất về chi phí và thời gian hoàn thành dự án.
+Đáp án đúng
+C.
+Giúp lập trình viên tự động viết các đoạn script kiểm thử hệ thống.
+D.
+Thay thế hoàn toàn cho năng lực đàm phán và giao tiếp của Giám đốc dự án.
+10
+Ưu điểm lớn nhất của kỹ thuật mô phỏng Monte Carlo so với phân tích rủi ro định tính là gì?
+
+— Bỏ qua
+A.
+Cung cấp các số liệu định lượng cụ thể, có tính toán thống kê (ví dụ: dự án có 85% khả năng hoàn thành trong ngân sách 1 tỷ đồng).
+Đáp án đúng
+B.
+Tốc độ thực hiện nhanh chóng bằng tay mà không cần sử dụng đến máy tính.
+C.
+Không yêu cầu bất kỳ dữ liệu đầu vào nào từ các đường cơ sở cũ.
+D.
+Khách hàng có thể tự thực hiện 100% mà không cần đến đội ngũ kỹ thuật.
+11
+"Giảm thiểu rủi ro" (Risk Mitigation) là một chiến lược phản ứng rủi ro hướng tới mục tiêu nào?
+
+— Bỏ qua
+A.
+Loại bỏ hoàn toàn 100% xác suất xảy ra của rủi ro bằng cách thay đổi kế hoạch.
+B.
+Thực hiện các biện pháp chủ động sớm nhằm làm giảm xác suất hoặc tác động của rủi ro xuống một mức chấp nhận được.
+Đáp án đúng
+C.
+Thuê một bên thứ ba gánh chịu toàn bộ hậu quả tài chính nếu rủi ro xảy ra.
+D.
+Chấp nhận đối mặt với rủi ro và không chuẩn bị bất kỳ quỹ dự phòng nào.
+12
+Biện pháp nào dưới đây là ví dụ cụ thể của chiến lược "Giảm thiểu rủi ro" trong dự án phần mềm?
+
+— Bỏ qua
+A.
+Hủy bỏ hoàn toàn tính năng thanh toán trực tuyến vì sợ bị hacker tấn công.
+B.
+Cho đội ngũ lập trình viết code chạy thử nghiệm trước (Prototype) và tổ chức kiểm thử sớm để giảm thiểu số lượng bug nghiêm trọng.
+Đáp án đúng
+C.
+Mua bảo hiểm trách nhiệm dân sự cho toàn bộ hệ thống máy chủ mạng.
+D.
+Không thực hiện bất kỳ hành động nào và chờ đợi rủi ro tự biến mất.
+13
+Chiến lược đối phó rủi ro tiêu cực nào được áp dụng khi nhóm dự án thay đổi hoàn toàn kế hoạch quản lý để loại bỏ triệt để mối đe dọa (Xác suất xảy ra về bằng 0)?
+
+— Bỏ qua
+A.
+Tránh né rủi ro (Risk Avoidance).
+Đáp án đúng
+B.
+Chuyển giao rủi ro (Risk Transfer).
+C.
+Chấp nhận rủi ro (Risk Acceptance).
+D.
+Giảm thiểu rủi ro (Risk Mitigation).
+14
+Khi một công ty quyết định KHÔNG tham gia đấu thầu một dự án phần mềm vì nhận thấy công nghệ yêu cầu quá mới và sợ không thể hoàn thành đúng hạn, đây là ví dụ của chiến lược nào?
+
+— Bỏ qua
+A.
+Chuyển giao rủi ro.
+B.
+Giảm thiểu rủi ro.
+C.
+Tránh né rủi ro.
+Đáp án đúng
+D.
+Chấp nhận rủi ro.
+15
+Hệ thống Quản lý giá trị thu được (EVM) hỗ trợ khâu Giám sát rủi ro dự án thông qua cơ chế nào dưới đây?
+
+— Bỏ qua
+A.
+Cung cấp các chỉ số CPI, SPI để cảnh báo sớm các độ lệch tiến độ và chi phí, giúp PM nhận diện các rủi ro tài chính đang thành hiện thực.
+Đáp án đúng
+B.
+Tự động sửa lỗi mã nguồn phần mềm khi chi phí thực tế AC vượt quá giá trị EV.
+C.
+Thay thế cho việc xây dựng bản đăng ký rủi ro (Risk Register) của nhóm.
+D.
+Giúp tự động phê duyệt mọi yêu cầu thay đổi phạm vi từ phía khách hàng.
+16
+Loại rủi ro tài chính nào thường gặp nhất trong các dự án CNTT sử dụng phần cứng hoặc thuê dịch vụ từ nhà cung cấp nước ngoài?
+
+— Bỏ qua
+A.
+Rủi ro về mức lương tối thiểu của lập trình viên nội bộ tăng nhẹ.
+B.
+Rủi ro về biến động tỷ giá hối đoái ngoại tệ và rủi ro lạm phát làm tăng chi phí mua sắm vượt ngân sách.
+Đáp án đúng
+C.
+Việc khách hàng thanh toán tiền đầy đủ bằng tiền mặt nội tệ đúng hạn.
+D.
+Chi phí chìm của các dự án cũ đã được quyết toán hoàn tất.
+17
+Để đối phó với rủi ro tài chính do biến động tỷ giá khi mua bản quyền phần mềm nước ngoài, biện pháp nào là hợp lý?
+
+— Bỏ qua
+A.
+Ký hợp đồng chốt giá cố định bằng nội tệ với nhà phân phối hoặc trích lập Quỹ dự phòng khẩn cấp phù hợp trong ngân sách baseline.
+Đáp án đúng
+B.
+Yêu cầu lập trình viên tự bỏ tiền túi ra chi trả trước cho công ty.
+C.
+Dừng ngay lập tức việc triển khai dự án mà không báo cáo cho nhà tài trợ.
+D.
+Ép buộc nhà cung cấp nước ngoài phải chuyển văn phòng về Việt Nam.
+18
+Để bảo vệ sự thành công của dự án, Giám đốc dự án (PM) nên ưu tiên sắp xếp danh mục rủi ro dựa trên tiêu chí cốt lõi nào?
+
+— Bỏ qua
+A.
+Thứ tự bảng chữ cái tên của các sự kiện rủi ro phát sinh.
+B.
+Mức độ quen thuộc cá nhân của PM đối với loại rủi ro đó.
+C.
+Điểm số rủi ro (Risk Score = Xác suất $\times$ Tác động) cùng với mức độ khẩn cấp (Urgency) của sự kiện.
+Đáp án đúng
+D.
+Ý kiến chủ quan ngẫu nhiên của nhân viên kế toán công ty.
+19
+Việc một nhà cung cấp thiết bị phần cứng giao hàng không đúng hạn (Trễ lịch trình) thuộc loại rủi ro liên quan đến tài nguyên nào?
+
+— Bỏ qua
+A.
+Rủi ro tài nguyên con người nội bộ.
+B.
+Rủi ro nguồn lực đầu vào bên ngoài (Procurement/Resource Risk).
+Đáp án đúng
+C.
+Rủi ro về mặt sở hữu trí tuệ của sản phẩm.
+D.
+Rủi ro về cơ cấu tổ chức của doanh nghiệp chức năng.
+20
+Bản chất của "Rủi ro kỹ thuật" (Technical Risk) trong dự án CNTT được hiểu là gì?
+
+— Bỏ qua
+A.
+Các rủi ro liên quan đến tính phức tạp của công nghệ mới, sự không tương thích hệ thống, lỗi kiến trúc phần mềm hoặc hiệu năng hệ thống không đạt yêu cầu.
+Đáp án đúng
+B.
+Việc máy in văn phòng của đội dự án bị hết mực giữa chừng.
+C.
+Nhân viên quản lý lịch trình xin nghỉ phép năm theo đúng quy định.
+D.
+Khách hàng yêu cầu thay đổi màu sắc logo hiển thị trên trang chủ.
+21
+Tình huống nào dưới đây đại diện cho một "Rủi ro kỹ thuật" cụ thể khi triển khai phần mềm?
+
+— Bỏ qua
+A.
+Nhà tài trợ quyết định cắt giảm ngân sách đầu tư do suy thoái kinh doanh.
+B.
+Khách hàng và PM xảy ra tranh cãi nảy lửa trong cuộc họp về điều khoản thanh toán.
+C.
+Hệ thống cơ sở dữ liệu mới không thể chịu tải được khi số lượng người dùng truy cập đồng thời vượt quá 10.000 người (Sập hệ thống).
+Đáp án đúng
+D.
+Văn phòng làm việc của đội dự án bị mất điện lưới trong vòng 10 phút.
+22
+Trước khi bắt tay vào xây dựng "Kế hoạch phản ứng rủi ro" (Risk Response Plan), nhóm dự án bắt buộc phải hoàn thành các bước nào?
+
+— Bỏ qua
+A.
+Nhận diện rủi ro, ghi nhận vào Nhật ký rủi ro, và tiến hành phân tích rủi ro (định tính, định lượng) để biết rõ trạng thái từng rủi ro.
+Đáp án đúng
+B.
+Sa thải các nhân sự làm việc kém hiệu quả và giải tán toàn bộ đội tester.
+C.
+Ép khách hàng ký biên bản thanh lý hợp đồng tài chính cuối cùng.
+D.
+Tự viết xong 100% mã nguồn cho sản phẩm phần mềm mẫu.
+23
+Khi phân tích khả năng xảy ra của rủi ro, phương pháp nào thường được sử dụng trong khâu phân tích định tính để thu thập dữ liệu sơ bộ từ nhóm?
+
+— Bỏ qua
+A.
+Chạy các thuật toán máy tính mô phỏng kịch bản What-if.
+B.
+Sử dụng bảng câu hỏi, rà soát thông tin lịch sử và lấy ý kiến chuyên gia (Expert Judgment) để ước lượng mức độ (Ví dụ: Rất cao, Cao, Trung bình, Thấp).
+Đáp án đúng
+C.
+Đếm số lượng dòng code viết được của lập trình viên hằng ngày.
+D.
+Tính toán chỉ số hiệu suất chi phí CPI của dự án.
+24
+"Chiến lược chuyển giao rủi ro" (Risk Transfer) được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Thay đổi phạm vi dự án để mối đe dọa không còn cơ hội xảy ra.
+B.
+Chấp nhận gánh chịu toàn bộ thiệt hại và tự bỏ tiền túi ra sửa chữa.
+C.
+Chuyển dịch trách nhiệm quản lý và hậu quả tài chính của rủi ro sang cho bên thứ ba (ví dụ: mua bảo hiểm, ký hợp đồng thuê ngoài Outsource).
+Đáp án đúng
+D.
+Tìm cách đổ hoàn toàn lỗi lầm sang cho nhân viên kiểm thử phần mềm.
+25
+Tình huống nào dưới đây dự án nên áp dụng chiến lược Chuyển giao rủi ro?
+
+— Bỏ qua
+A.
+Dự án cần triển khai một module bảo mật chuyên sâu vượt quá năng lực của team nội bộ $\rightarrow$ Quyết định thuê một công ty chuyên về Security thực hiện.
+Đáp án đúng
+B.
+Khách hàng muốn thêm một tính năng nhỏ vào giao diện ứng dụng di động.
+C.
+Lập trình viên muốn nghỉ làm việc vào ngày cuối tuần để giải trí cá nhân.
+D.
+Nhà tài trợ muốn ký duyệt sớm bản Điều lệ dự án Project Charter.
+26
+Ngoài các chiến lược Tránh né, Chuyển giao, Giảm thiểu, chiến lược "Chấp nhận rủi ro" (Risk Acceptance) được áp dụng khi nào?
+
+— Bỏ qua
+A.
+Khi PM không có bất kỳ kiến thức nào về quy trình quản lý rủi ro.
+B.
+Khi không thể tìm ra chiến lược nào khác khả thi, hoặc chi phí để ứng phó cao hơn mức thiệt hại mà rủi ro đó gây ra (Chấp nhận thụ động hoặc chủ động lập quỹ dự phòng).
+Đáp án đúng
+C.
+Khi rủi ro chắc chắn 100% sẽ xảy ra và phá hủy hoàn toàn dự án.
+D.
+Khi khách hàng ép buộc PM phải ký biên bản cam kết không có lỗi.
+27
+Để phản ứng với rủi ro một cách chủ động theo chiến lược Chấp nhận rủi ro, PM thường lập ra công cụ tài chính nào?
+
+— Bỏ qua
+A.
+Bảng lương thưởng chi tiết của các lập trình viên xuất sắc.
+B.
+Quỹ dự phòng khẩn cấp (Contingency Reserve) về cả thời gian lẫn chi phí nằm trong đường cơ sở.
+Đáp án đúng
+C.
+Báo cáo bài học kinh nghiệm cũ của các dự án đã thất bại.
+D.
+Hợp đồng kinh tế ký kết với đối tác phân phối thiết bị hạ tầng.
+28
+"Nhật ký rủi ro" (Risk Register) là tài liệu được hình thành từ tiến trình nào và chứa thông tin gì ở giai đoạn đầu?
+
+— Bỏ qua
+A.
+Hình thành từ tiến trình Nhận diện rủi ro (Identify Risks); chứa danh sách các rủi ro đã phát hiện và các nguyên nhân tiềm ẩn.
+Đáp án đúng
+B.
+Hình thành từ tiến trình Đóng dự án; chứa thông tin quyết toán dòng tiền tài chính.
+C.
+Hình thành từ khâu viết code; chứa danh sách các lỗi cú pháp phần mềm.
+D.
+Do khách hàng tự viết và giữ bí mật không cho Giám đốc dự án biết.
+29
+"Rủi ro thứ cấp" (Secondary Risk) được hiểu là gì trong quản lý rủi ro?
+
+— Bỏ qua
+A.
+Các rủi ro có mức độ thiệt hại tài chính thấp nhất dưới đáy ma trận.
+B.
+Rủi ro mới xuất hiện như là kết quả trực tiếp của việc triển khai một phương án phản ứng rủi ro trước đó.
+Đáp án đúng
+C.
+Rủi ro phát sinh từ lỗi cá nhân của nhân viên kiểm thử phần mềm.
+D.
+Rủi ro tự động biến mất khi dự án bước vào giai đoạn kiểm thử hệ thống.
+30
+Ví dụ nào sau đây thể hiện một "Rủi ro thứ cấp" trong thực tế dự án CNTT?
+
+— Bỏ qua
+A.
+Hệ thống bị sập do mất điện lưới diện rộng tại tòa nhà văn phòng.
+B.
+Để tránh né rủi ro thiếu nhân lực, PM quyết định thuê ngoài (Outsource) $\rightarrow$ Phát sinh rủi ro thứ cấp là nhà cung cấp làm lộ bí mật thông tin dữ liệu của dự án.
+Đáp án đúng
+C.
+Khách hàng yêu cầu thay đổi thời hạn bàn giao cột mốc thanh toán sớm hơn 1 tháng.
+D.
+Lập trình viên viết code bị sai cú pháp khiến phần mềm không thể biên dịch.
+31
+Khái niệm "Rủi ro tồn dư" (Residual Risk) được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Lượng rủi ro còn sót lại sau khi nhóm dự án đã thực hiện các biện pháp phản ứng rủi ro (như giảm thiểu hoặc chuyển giao).
+Đáp án đúng
+B.
+Toàn bộ quỹ dự phòng tài chính còn dư thừa sau khi dự án đóng lại suôn sẻ.
+C.
+Các lỗi kỹ thuật nhỏ lọt lưới khâu kiểm thử hệ thống sang khâu UAT.
+D.
+Rủi ro liên quan đến việc sa thải nhân sự ở cuối vòng đời dự án.
+32
+Ai là người được phân công chịu trách nhiệm theo dõi một rủi ro cụ thể và kích hoạt kế hoạch ứng phó khi rủi ro đó xảy ra?
+
+— Bỏ qua
+A.
+Nhà tài trợ tối cao của dự án.
+B.
+Toàn bộ tất cả mọi thành viên trong công ty cùng làm chung.
+C.
+Chủ sở hữu rủi ro (Risk Owner).
+Đáp án đúng
+D.
+Đại diện người dùng cuối phía khách hàng.
+33
+Yếu tố "Risk Appetite" (Mức độ chấp nhận rủi ro) của tổ chức ảnh hưởng thế nào đến khâu lập kế hoạch rủi ro?
+
+— Bỏ qua
+A.
+Định hình ranh giới và thái độ của doanh nghiệp: Tổ chức ngại rủi ro (Risk-averse) sẽ chi nhiều tiền để né tránh/giảm thiểu; Tổ chức thích rủi ro (Risk-seeking) sẽ chấp nhận nhiều rủi ro hơn để đổi lấy lợi nhuận lớn.
+Đáp án đúng
+B.
+Quy định mức lương cao nhất mà PM có thể chi trả cho lập trình viên.
+C.
+Quyết định xem phần mềm bắt buộc phải viết bằng ngôn ngữ Java hay Python.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình kiểm soát chất lượng sản phẩm.
+34
+Kỹ thuật "Phân tích cây quyết định" (Decision Tree Analysis) giúp ích gì cho PM khi phân tích định lượng rủi ro?
+
+— Bỏ qua
+A.
+Phân rã cấu trúc các module tính năng phần mềm thành sơ đồ hình cây.
+B.
+Đánh giá các phương án lựa chọn khác nhau bằng cách tính toán Giá trị tiền tệ kỳ vọng (EMV) của từng nhánh kịch bản rủi ro để đưa ra lựa chọn tối ưu.
+Đáp án đúng
+C.
+Đếm số lượng kênh truyền thông phức tạp giữa các bên liên quan.
+D.
+Giúp tự động tăng ngân sách tài chính của dự án lên mức tối đa.
+35
+Công thức tính Giá trị tiền tệ kỳ vọng (EMV) của một sự kiện rủi ro là gì?
+
+— Bỏ qua
+A.
+$EMV = Xác\ suất\ (Probability) \times Tác\ động\ bằng\ tiền\ (Impact)$.
+Đáp án đúng
+B.
+$EMV = Xác\ suất + Tác\ động$.
+C.
+$EMV = \frac{Xác\ suất}{Tác\ động}$.
+D.
+$EMV = Earned\ Value - Actual\ Cost$.
+36
+Giả sử dự án có một rủi ro kỹ thuật có xác suất xảy ra là 20% và nếu xảy ra sẽ gây thiệt hại chi phí làm lại là $50.000\ USD$. Hãy tính giá trị EMV của rủi ro này?
+
+— Bỏ qua
+A.
+$2.500\ USD$
+B.
+$-10.000\ USD$ (Giá trị thiệt hại kỳ vọng)
+Đáp án đúng
+C.
+$10.000\ USD$
+D.
+$-1.000\ USD$
+37
+Hoạt động "Rà soát rủi ro" (Risk Audits) thuộc nhóm quy trình Giám sát nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Phạt tiền các chủ sở hữu rủi ro khi họ không làm giảm được rủi ro xuống mức 0.
+B.
+Đánh giá hiệu quả của các quy trình quản lý rủi ro và kiểm tra năng lực thực tế của các chiến lược phản ứng rủi ro đã triển khai.
+Đáp án đúng
+C.
+Quyết toán toàn bộ ngân sách dòng tiền tài chính với phòng kế toán công ty.
+D.
+Thay thế hoàn toàn cho khâu kiểm thử chấp nhận sản phẩm phần mềm UAT.
+38
+"Chiến lược phản ứng rủi ro tích cực" (Chiến lược quản lý Cơ hội - Opportunities) bao gồm các chiến lược nào dưới đây?
+
+— Bỏ qua
+A.
+Khai thác (Exploit), Chia sẻ (Share), Nâng cao (Enhance), Chấp nhận (Accept).
+Đáp án đúng
+B.
+Tránh né (Avoid), Chuyển giao (Transfer), Giảm thiểu (Mitigate), Chấp nhận (Accept).
+C.
+Sửa lỗi (Fix), Kiểm thử (Test), Bàn giao (Deliver), Đóng (Close).
+D.
+Sa thải (Fire), Tuyển dụng (Hire), Đào tạo (Train), Giữ lại (Retain).
+39
+Khi một rủi ro đã nhận diện chính thức xảy ra và biến thành một "Vấn đề" (Issue) thực tế, PM cần ghi nhận nó vào tài liệu nào đầu tiên?
+
+— Bỏ qua
+A.
+Điều lệ dự án Project Charter.
+B.
+Cấu trúc phân rã công việc WBS.
+C.
+Nhật ký các vấn đề (Issue Log).
+Đáp án đúng
+D.
+Biên bản thanh lý hợp đồng kinh tế.
+40
+Tư duy đúng đắn nhất của một nhà quản lý dự án chuyên nghiệp đối với lĩnh vực Quản lý rủi ro dự án là gì?
+
+— Bỏ qua
+A.
+Rủi ro là điều xui xẻo ngẫu nhiên, không thể đoán trước nên không cần lập kế hoạch làm gì cho tốn thời gian.
+B.
+Chỉ lập kế hoạch rủi ro một lần duy nhất lúc khởi động rồi cất vào tủ kính, không cần xem lại.
+C.
+Quản lý rủi ro phải được thực hiện chủ động, liên tục, xuyên suốt vòng đời dự án và là trách nhiệm của toàn bộ các bên liên quan.
+Đáp án đúng
+D.
+Tìm cách đổ toàn bộ trách nhiệm theo dõi rủi ro sang cho khách hàng tự gánh chịu.

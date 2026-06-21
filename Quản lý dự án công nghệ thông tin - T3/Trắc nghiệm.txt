@@ -1,0 +1,289 @@
+Chào bạn, đây là 40 câu hỏi trắc nghiệm được soạn dựa trên nội dung ôn tập Chương 4 và Chương 5 của bạn. Tôi đã định dạng theo chuẩn để bạn có thể dễ dàng copy vào Azota hoặc các nền tảng tạo đề thi khác.
+
+---
+
+### CHƯƠNG 4: QUẢN LÝ TÍCH HỢP DỰ ÁN
+
+**Câu 1: Vai trò chính của quản lý tích hợp dự án là gì?**
+A. Chỉ tập trung vào việc lập trình phần mềm.
+B. Đảm bảo sự liên kết và nhất quán giữa các mảng kiến thức trong suốt vòng đời dự án.
+C. Chỉ quản lý chi phí dự án.
+D. Thay thế vai trò của các nhà đầu tư.
+**Đáp án: B**
+
+**Câu 2: Quy trình nào là bước đầu tiên trong quản lý tích hợp dự án?**
+A. Lập kế hoạch quản lý dự án.
+B. Thực thi kế hoạch dự án.
+C. Xây dựng điều lệ dự án (Project Charter).
+D. Kiểm soát thay đổi tích hợp.
+**Đáp án: C**
+
+**Câu 3: Tại sao xây dựng điều lệ dự án lại quan trọng?**
+A. Để vẽ biểu đồ Gantt chi tiết.
+B. Để xác nhận sự tồn tại chính thức của dự án và trao quyền cho Giám đốc dự án.
+C. Để thuê tất cả nhân viên dự án ngay lập tức.
+D. Để thay thế hợp đồng kinh tế.
+**Đáp án: B**
+
+**Câu 4: Quy trình "Theo dõi và kiểm soát công việc dự án" cần thiết vì lý do gì?**
+A. Để báo cáo sai lệch cho khách hàng mỗi giờ.
+B. Để thu thập, đo lường và phổ biến thông tin hiệu suất nhằm đảm bảo dự án đi đúng hướng.
+C. Để phạt các thành viên làm việc chậm tiến độ.
+D. Để kết thúc dự án sớm hơn dự kiến.
+**Đáp án: B**
+
+**Câu 5: Vai trò của "Kiểm soát thay đổi tích hợp" là gì?**
+A. Ngăn chặn mọi yêu cầu thay đổi từ khách hàng.
+B. Đảm bảo mọi thay đổi được xem xét, phê duyệt và đánh giá tác động đến toàn bộ dự án.
+C. Tự động cập nhật thay đổi mà không cần thông báo.
+D. Chỉ áp dụng cho các dự án bị chậm tiến độ.
+**Đáp án: B**
+
+**Câu 6: Điểm khác biệt lớn nhất giữa Quản lý tích hợp dự án và Tích hợp phần mềm là gì?**
+A. Không có sự khác biệt.
+B. Quản lý tích hợp tập trung vào con người, quy trình; Tích hợp phần mềm tập trung vào kỹ thuật kết nối code.
+C. Quản lý tích hợp chỉ làm ở giai đoạn cuối.
+D. Tích hợp phần mềm không cần kế hoạch.
+**Đáp án: B**
+
+**Câu 7: Yếu tố nào sau đây thuộc "Môi trường doanh nghiệp" ảnh hưởng đến tích hợp dự án?**
+A. Cấu trúc tổ chức và văn hóa công ty.
+B. Số lượng dòng code của phần mềm.
+C. Màu sắc logo của dự án.
+D. Ý kiến cá nhân của lập trình viên.
+**Đáp án: A**
+
+**Câu 8: Dữ liệu đầu vào chính để xây dựng Điều lệ dự án là gì?**
+A. Biểu đồ WBS chi tiết.
+B. Tài liệu mô tả công việc (SOW) và trường hợp kinh doanh (Business Case).
+C. Danh sách các lỗi phần mềm.
+D. Báo cáo tiến độ hàng tuần.
+**Đáp án: B**
+
+**Câu 9: Tại sao PM cần điều phối tất cả các lĩnh vực kiến thức trong quản lý tích hợp?**
+A. Để làm thay công việc của các chuyên gia.
+B. Để đảm bảo một thay đổi ở mảng này (ví dụ: thời gian) được xử lý tương ứng ở mảng khác (ví dụ: chi phí).
+C. Để giảm bớt số lượng nhân viên.
+D. Để không phải báo cáo cho nhà tài trợ.
+**Đáp án: B**
+
+**Câu 10: Kỹ năng nào quan trọng nhất để thực thi kế hoạch dự án hiệu quả?**
+A. Chỉ cần kỹ năng viết code.
+B. Kỹ năng lãnh đạo, giao tiếp và quản lý xung đột.
+C. Kỹ năng thiết kế đồ họa.
+D. Kỹ năng sử dụng máy in.
+**Đáp án: B**
+
+**Câu 11: Tài liệu nào được coi là "chất kết dính" các thành phần của dự án?**
+A. Bản danh sách nhân viên.
+B. Kế hoạch quản lý dự án (Project Management Plan).
+C. Hóa đơn mua hàng.
+D. Sơ đồ văn phòng.
+**Đáp án: B**
+
+**Câu 12: Kết quả đầu ra chính của quy trình "Thực thi kế hoạch dự án" là gì?**
+A. Bản điều lệ dự án.
+B. Các sản phẩm bàn giao (Deliverables) và dữ liệu hiệu suất công việc.
+C. Danh sách rủi ro đã đóng.
+D. Hợp đồng đã ký với nhà cung cấp.
+**Đáp án: B**
+
+**Câu 13: Quy trình nào hỗ trợ rà soát và phê duyệt các thay đổi trong dự án?**
+A. Quản lý phạm vi.
+B. Thực hiện kiểm soát thay đổi tích hợp (Perform Integrated Change Control).
+C. Quản lý truyền thông.
+D. Lập kế hoạch chi phí.
+**Đáp án: B**
+
+**Câu 14: Vai trò của báo cáo hiệu suất công việc là gì?**
+A. Để làm đẹp hồ sơ dự án.
+B. Cung cấp tình trạng hiện tại của dự án so với kế hoạch cơ sở (Baseline).
+C. Để gửi cho đối thủ cạnh tranh.
+D. Để thay thế cuộc họp hàng ngày.
+**Đáp án: B**
+
+**Câu 15: Quy trình lập kế hoạch quản lý dự án bị ảnh hưởng bởi yếu tố nào?**
+A. Chỉ ảnh hưởng bởi thời tiết.
+B. Quy trình tổ chức, các bài học kinh nghiệm và các yếu tố môi trường.
+C. Sở thích cá nhân của người bảo vệ.
+D. Không bị ảnh hưởng bởi yếu tố nào.
+**Đáp án: B**
+
+**Câu 16: Mối quan hệ giữa Bảng mô tả công việc (SOW) và Quản lý tích hợp là gì?**
+A. SOW là kết quả đầu ra của quản lý tích hợp.
+B. SOW là dữ liệu đầu vào quan trọng để hình thành Điều lệ dự án.
+C. SOW không liên quan đến quản lý tích hợp.
+D. SOW chỉ dùng để tuyển dụng nhân sự.
+**Đáp án: B**
+
+**Câu 17: Quy trình nào tập trung vào việc quản lý các yêu cầu thay đổi?**
+A. Phát triển kế hoạch.
+B. Điều khiển thay đổi (Change Control).
+C. Thực thi kế hoạch.
+D. Kết thúc dự án.
+**Đáp án: B**
+
+**Câu 18: Ý nghĩa của việc cập nhật tài liệu dự án trong quản lý tích hợp?**
+A. Để làm tốn thời gian của PM.
+B. Đảm bảo thông tin dự án luôn phản ánh đúng thực tế sau các thay đổi hoặc quyết định mới.
+C. Để tăng dung lượng lưu trữ trên máy tính.
+D. Chỉ để đối phó với kiểm toán.
+**Đáp án: B**
+
+**Câu 19: Điều lệ dự án (Charter) tác động thế nào đến các bước tiếp theo?**
+A. Nó không có tác động gì.
+B. Nó cung cấp định hướng, mục tiêu và phạm vi cấp cao để lập kế hoạch chi tiết.
+C. Nó bắt buộc dự án phải kết thúc trong 1 tháng.
+D. Nó làm cho dự án không bao giờ bị thay đổi.
+**Đáp án: B**
+
+**Câu 20: Yếu tố môi trường doanh nghiệp đóng vai trò gì trong thực thi kế hoạch?**
+A. Là những ràng buộc hoặc điều kiện mà dự án phải tuân thủ (quy định, hạ tầng...).
+B. Chỉ là những yếu tố phụ không đáng kể.
+C. Chỉ ảnh hưởng đến chi phí ăn uống.
+D. Chỉ áp dụng cho các dự án nhà nước.
+**Đáp án: A**
+
+---
+
+### CHƯƠNG 5: QUẢN LÝ PHẠM VI DỰ ÁN
+
+**Câu 21: Ý nghĩa chính của Tuyên bố phạm vi dự án (Scope Statement) là gì?**
+A. Để liệt kê tên tất cả nhân viên.
+B. Xác định rõ những gì dự án sẽ làm và những gì KHÔNG làm để tránh hiểu lầm.
+C. Để ghi lại các cuộc họp.
+D. Để thay thế cho kế hoạch tài chính.
+**Đáp án: B**
+
+**Câu 22: Tại sao biểu đồ Gantt thường không xuất hiện trong bản tuyên bố phạm vi?**
+A. Vì biểu đồ Gantt quá khó vẽ.
+B. Vì tuyên bố phạm vi tập trung vào "cái gì" sẽ được bàn giao, còn Gantt tập trung vào "khi nào" (lịch trình).
+C. Vì giáo viên không yêu cầu.
+D. Vì Gantt chỉ dành cho quản lý chi phí.
+**Đáp án: B**
+
+**Câu 23: Bước đầu tiên để đảm bảo phạm vi dự án được xác định chính xác là gì?**
+A. Thuê lập trình viên ngay.
+B. Lập kế hoạch quản lý phạm vi và thu thập yêu cầu từ các bên liên quan.
+C. Mua sắm thiết bị.
+D. Vẽ sơ đồ kiến trúc phần mềm.
+**Đáp án: B**
+
+**Câu 24: Cấu trúc phân rã công việc (WBS) là gì?**
+A. Là danh sách các lỗi phần mềm cần sửa.
+B. Là sự phân chia dự án thành các phần việc nhỏ hơn, dễ quản lý hơn theo dạng phân cấp.
+C. Là sơ đồ tổ chức công ty.
+D. Là danh sách các yêu cầu phần cứng.
+**Đáp án: B**
+
+**Câu 25: Ưu điểm của phương pháp Mind-Mapping khi lập WBS là gì?**
+A. Giúp kích thích tư duy sáng tạo và đảm bảo không bỏ sót các mảng công việc lớn.
+B. Luôn nhanh hơn các phương pháp khác.
+C. Không cần sử dụng máy tính.
+D. Chỉ dành cho người giỏi vẽ.
+**Đáp án: A**
+
+**Câu 26: Bước "Xác định phạm vi" hỗ trợ mục tiêu dự án như thế nào?**
+A. Giúp tăng thêm nhiều việc ngoài dự kiến.
+B. Giúp tập trung nguồn lực vào đúng các công việc cần thiết để hoàn thành sản phẩm.
+C. Giúp kéo dài thời gian dự án.
+D. Để PM có nhiều quyền lực hơn.
+**Đáp án: B**
+
+**Câu 27: Kết quả chuyển giao (Deliverables) có vai trò gì?**
+A. Là các mốc để đo lường tiến độ và đảm bảo sản phẩm đáp ứng mong đợi của khách hàng.
+B. Chỉ dùng để trưng bày.
+C. Không liên quan đến chất lượng.
+D. Là các món quà tặng cho khách hàng.
+**Đáp án: A**
+
+**Câu 28: Khi nào một yêu cầu thay đổi phạm vi được coi là hợp lý?**
+A. Bất cứ khi nào khách hàng muốn.
+B. Khi nó được phân tích tác động và được phê duyệt bởi Ban kiểm soát thay đổi.
+C. Khi nó không làm tốn thêm tiền.
+D. Khi PM cảm thấy thích.
+**Đáp án: B**
+
+**Câu 29: Ràng buộc nào cần lưu ý nhất khi định nghĩa phạm vi?**
+A. Ngân sách, thời gian và nguồn lực sẵn có.
+B. Thời tiết và khí hậu.
+C. Sở thích âm nhạc của nhóm.
+D. Loại bàn ghế trong văn phòng.
+**Đáp án: A**
+
+**Câu 30: Nguyên lý "Quy tắc 100%" trong WBS có nghĩa là gì?**
+A. Dự án phải thành công 100%.
+B. Tổng các công việc con phải đại diện đúng và đủ 100% công việc của mục cha.
+C. Nhân viên phải làm việc 100% công suất.
+D. Chi phí phải được giải ngân 100%.
+**Đáp án: B**
+
+**Câu 31: Dữ liệu đầu vào quan trọng nhất để lập kế hoạch phạm vi là gì?**
+A. Điều lệ dự án (Project Charter).
+B. Mã nguồn phần mềm.
+C. Ảnh chụp văn phòng.
+D. Danh sách các món ăn trưa.
+**Đáp án: A**
+
+**Câu 32: Trong quy trình quản lý phạm vi, bước nào thường được coi là nền tảng nhất?**
+A. Thu thập yêu cầu (Collect Requirements).
+B. Kiểm soát phạm vi.
+C. Nghiệm thu phạm vi.
+D. Đóng dự án.
+**Đáp án: A**
+
+**Câu 33: Phương pháp chia nhỏ công việc (Decomposition) nhằm mục đích gì?**
+A. Để làm cho dự án trông có vẻ phức tạp hơn.
+B. Để chia dự án thành các gói công việc (Work Packages) đủ nhỏ để dễ ước lượng và quản lý.
+C. Để chia nhỏ lương của nhân viên.
+D. Để loại bỏ các thành viên yếu kém.
+**Đáp án: B**
+
+**Câu 34: Lập kế hoạch phạm vi hỗ trợ việc ra quyết định sau này như thế nào?**
+A. Cung cấp cơ sở để đánh giá xem các yêu cầu mới có nằm trong dự án hay không.
+B. Nó không hỗ trợ gì.
+C. Giúp quyết định ai sẽ bị đuổi việc.
+D. Giúp chọn màu sắc cho giao diện app.
+**Đáp án: A**
+
+**Câu 35: Xác định đúng phạm vi mang lại lợi ích gì cho chi phí dự án?**
+A. Làm chi phí tăng lên không giới hạn.
+B. Giúp ước tính ngân sách chính xác và tránh lãng phí vào các việc không cần thiết (Scope Creep).
+C. Không có lợi ích gì cho chi phí.
+D. Giúp giấu bớt các khoản chi tiêu.
+**Đáp án: B**
+
+**Câu 36: Scope Statement được dùng để kiểm soát dự án như thế nào?**
+A. Làm tài liệu đối chiếu để kiểm tra xem sản phẩm cuối cùng có đủ các tính năng đã cam kết không.
+B. Để dọa các thành viên làm việc lười biếng.
+C. Dùng làm cẩm nang hướng dẫn code.
+D. Dùng để thay thế báo cáo tài chính.
+**Đáp án: A**
+
+**Câu 37: Công cụ nào thường được dùng để tạo WBS?**
+A. Microsoft Project, MindManager hoặc sơ đồ hình cây.
+B. Microsoft Word chỉ để viết văn bản.
+C. Máy tính bỏ túi.
+D. Photoshop.
+**Đáp án: A**
+
+**Câu 38: Thành phần nào KHÔNG thuộc nội dung của Tuyên bố phạm vi dự án?**
+A. Mô tả phạm vi sản phẩm.
+B. Tiêu chí chấp nhận (Acceptance Criteria).
+C. Danh sách chi tiết lương của từng lập trình viên.
+D. Các loại trừ của dự án (Project Exclusions).
+**Đáp án: C**
+
+**Câu 39: Sự khác biệt giữa Tài liệu yêu cầu và Tuyên bố phạm vi?**
+A. Không có sự khác biệt.
+B. Tài liệu yêu cầu ghi lại những gì khách hàng cần; Tuyên bố phạm vi ghi lại những gì dự án sẽ thực hiện để đáp ứng cái cần đó.
+C. Tuyên bố phạm vi có trước tài liệu yêu cầu.
+D. Tài liệu yêu cầu chỉ dành cho sếp đọc.
+**Đáp án: B**
+
+**Câu 40: Vai trò của Kiểm soát phạm vi (Scope Control) là gì?**
+A. Để thay đổi phạm vi mỗi ngày.
+B. Để giám sát tình trạng phạm vi và quản lý các thay đổi so với kế hoạch cơ sở.
+C. Để cấm khách hàng nói chuyện với lập trình viên.
+D. Để tự ý cắt giảm các tính năng khó.
+**Đáp án: B**

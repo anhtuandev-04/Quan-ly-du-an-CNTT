@@ -1,0 +1,651 @@
+1
+Ý nào sau đây mô tả chính xác nhất vai trò của việc quản lý dự án hiệu quả?
+
+✓ Đúng
+A.
+Đảm bảo dự án không bao giờ gặp phải bất kỳ rủi ro nào phát sinh.
+B.
+Giúp đạt được mục tiêu dự án trong phạm vi, thời gian và ngân sách cho phép.
+Đáp án đúng
+C.
+Tăng số lượng nhân sự tham gia vào dự án để đẩy nhanh tiến độ tối đa.
+D.
+Thay thế hoàn toàn vai trò quyết định của nhà tài trợ và khách hàng.
+2
+Đặc điểm nào dưới đây phân biệt rõ nhất giữa "Dự án" và "Hoạt động vận hành"?
+
+✓ Đúng
+A.
+Hoạt động vận hành luôn có ngân sách lớn hơn hoạt động dự án.
+B.
+Dự án có tính lặp đi lặp lại thường xuyên, vận hành có tính chất đổi mới.
+C.
+Dự án sử dụng nhân sự nội bộ, vận hành chỉ sử dụng nhân sự thuê ngoài.
+D.
+Dự án mang tính tạm thời và duy nhất, vận hành mang tính liên tục và lặp lại.
+Đáp án đúng
+3
+Việc một dự án có ngày bắt đầu và ngày kết thúc rõ ràng thể hiện thuộc tính cơ bản nào?
+
+✗ Sai
+A.
+Tính tạm thời (Temporariness).
+Đáp án đúng
+B.
+Tính duy nhất (Uniqueness).
+Bạn chọn
+C.
+Tính tài trợ độc lập (Sponsorship).
+D.
+Tính mơ hồ về mục tiêu (Ambiguity).
+4
+Tại sao "tính duy nhất" (Uniqueness) là một thuộc tính quan trọng của dự án phần mềm?
+
+✓ Đúng
+A.
+Vì nó đảm bảo mã nguồn của phần mềm không bao giờ bị trùng lặp.
+B.
+Vì nó giúp PM không cần phải lập kế hoạch quản lý rủi ro cho dự án.
+C.
+Vì mỗi dự án đều có những điểm khác biệt về yêu cầu, bối cảnh, con người hoặc công nghệ.
+Đáp án đúng
+D.
+Vì nó quy định mỗi công ty chỉ được thực hiện một dự án tại một thời điểm.
+5
+Yếu tố nào sau đây là cốt lõi trong khái niệm "quản lý dự án"?
+
+✓ Đúng
+A.
+Việc áp dụng các công cụ lập trình tự động hóa thay thế con người.
+B.
+Việc tối đa hóa lợi nhuận bằng mọi giá bất chấp phạm vi dự án.
+C.
+Việc áp dụng kiến thức, kỹ năng, công cụ và kỹ thuật vào các hoạt động dự án nhằm đáp ứng yêu cầu dự án.
+Đáp án đúng
+D.
+Việc tuân thủ tuyệt đối kế hoạch ban đầu và không chấp nhận bất kỳ sự thay đổi nào.
+6
+Tập hợp các dự án, chương trình, dự án phụ và các hoạt động vận hành được quản lý như một nhóm để đạt được các mục tiêu chiến lược được gọi là gì?
+
+— Bỏ qua
+A.
+Quản lý dự án (Project Management).
+B.
+Quản lý chương trình (Program Management).
+C.
+Quản lý danh mục dự án (Portfolio Management).
+Đáp án đúng
+D.
+Quản lý vòng đời (Lifecycle Management).
+7
+Điểm khác biệt lớn nhất giữa "Quản lý chương trình" và "Quản lý danh mục dự án" là gì?
+
+— Bỏ qua
+A.
+Quản lý chương trình tập trung vào các dự án có liên quan chặt chẽ với nhau; Quản lý danh mục tập trung vào việc đạt được mục tiêu chiến lược tối cao của tổ chức.
+Đáp án đúng
+B.
+Quản lý chương trình chỉ quản lý chi phí, còn Quản lý danh mục quản lý thời gian.
+C.
+Quản lý danh mục có thời gian ngắn hơn so với quản lý chương trình.
+D.
+Quản lý chương trình không bao gồm các hoạt động vận hành thường ngày.
+8
+Đặc điểm nào sau đây là đặc thù và gây khó khăn lớn nhất của một dự án Công nghệ thông tin (CNTT)?
+
+— Bỏ qua
+A.
+Các dự án CNTT luôn có chi phí thấp hơn các dự án xây dựng truyền thống.
+B.
+Sản phẩm có tính vô hình (Invisible), tốc độ thay đổi công nghệ nhanh và độ phức tạp cao.
+Đáp án đúng
+C.
+Dự án CNTT không chịu sự ràng buộc về mặt thời gian hoàn thành.
+D.
+Nhân sự dự án CNTT không cần các kỹ năng giao tiếp hay làm việc nhóm.
+9
+Hoạt động nào sau đây KHÔNG được coi là một dự án CNTT?
+
+— Bỏ qua
+A.
+Nâng cấp hệ thống máy chủ mạng Core Banking cho một ngân hàng thương mại.
+B.
+Hoạt động tiếp nhận và xử lý sự cố máy tính hàng ngày của phòng IT Helpdesk.
+Đáp án đúng
+C.
+Xây dựng ứng dụng di động mới phục vụ mua sắm trực tuyến cho doanh nghiệp.
+D.
+Triển khai phần mềm quản trị nguồn lực doanh nghiệp (ERP) cho nhà máy.
+10
+Tại sao việc xây dựng hệ thống cầu đường giao thông không được phân loại vào dự án CNTT?
+
+— Bỏ qua
+A.
+Vì dự án này có ngân sách quá lớn so với các dự án CNTT.
+B.
+Vì dự án này không tạo ra sản phẩm duy nhất cho chủ đầu tư.
+C.
+Vì cốt lõi công việc dựa trên kỹ thuật dân dụng/xây dựng cơ sở hạ tầng vật lý, không tập trung vào phần mềm hay hệ thống thông tin.
+Đáp án đúng
+D.
+Vì dự án này không có tính tạm thời như dự án CNTT.
+11
+Loại hình dự án phần mềm nào tập trung vào việc chỉnh sửa, tích hợp phần mềm có sẵn của bên thứ ba vào hệ thống của doanh nghiệp?
+
+— Bỏ qua
+A.
+Dự án phát triển mới hoàn toàn từ đầu (Greenfield Project).
+B.
+Dự án nghiên cứu và phát triển công nghệ lõi (R&D).
+C.
+Dự án triển khai gói phần mềm thương mại (COTS - Commercial Off-The-Shelf).
+Đáp án đúng
+D.
+Dự án bảo trì và sửa lỗi hệ thống cũ (Legacy Maintenance).
+12
+Trong cơ cấu tổ chức nào, Giám đốc dự án (PM) có quyền lực tối cao và toàn quyền quyết định đối với nguồn lực của dự án?
+
+— Bỏ qua
+A.
+Cơ cấu tổ chức theo chức năng (Functional).
+B.
+Cơ cấu tổ chức ma trận yếu (Weak Matrix).
+C.
+Cơ cấu tổ chức ma trận cân bằng (Balanced Matrix).
+D.
+Cơ cấu tổ chức hướng dự án (Projectized).
+Đáp án đúng
+13
+Nhược điểm lớn nhất của cơ cấu tổ chức theo chức năng (Functional) khi triển khai dự án là gì?
+
+— Bỏ qua
+A.
+PM có rất ít hoặc không có quyền lực, thiếu sự tập trung chuyên nhất vào mục tiêu dự án.
+Đáp án đúng
+B.
+Nhân sự dễ rơi vào trạng thái "vô gia cư" sau khi dự án kết thúc.
+C.
+Chi phí vận hành tổ chức bị đẩy lên quá cao do trùng lặp nguồn lực.
+D.
+Gây ra xung đột nghiêm trọng vì nhân sự phải báo cáo cho hai sếp cùng lúc.
+14
+Tại sao cơ cấu tổ chức theo chức năng lại là loại hình phổ biến nhất trong các doanh nghiệp truyền thống?
+
+— Bỏ qua
+A.
+Vì nó tối ưu hóa quyền lực của người quản lý dự án trong mọi tình huống.
+B.
+Vì nó giúp loại bỏ hoàn toàn các rào cản giao tiếp giữa các phòng ban.
+C.
+Vì nó thúc đẩy sự chuyên môn hóa sâu, nhân sự ổn định và có lộ trình phát triển nghề nghiệp rõ ràng theo phòng ban.
+Đáp án đúng
+D.
+Vì nó được thiết kế chuyên biệt để chạy các dự án phần mềm quy mô lớn.
+15
+Đặc trưng cốt lõi của cấu trúc tổ chức theo ma trận (Matrix Organization) là gì?
+
+— Bỏ qua
+A.
+PM nắm toàn quyền sinh sát và nhân sự chỉ nghe lệnh PM.
+B.
+Nhân sự dự án thuộc các phòng ban chức năng khác nhau và chịu sự quản lý kép (PM và Trưởng phòng chức năng).
+Đáp án đúng
+C.
+Tổ chức được chia nhỏ thành các nhóm dự án độc lập không liên quan đến nhau.
+D.
+Không tồn tại các phòng ban chuyên môn như Tài chính, Nhân sự hay Kỹ thuật.
+16
+Loại cơ cấu ma trận nào mà trong đó vai trò của PM giống như một người điều phối hoặc điều phối viên dự án (Project Coordinator/Expediter)?
+
+— Bỏ qua
+A.
+Ma trận yếu (Weak Matrix).
+Đáp án đúng
+B.
+Ma trận mạnh (Strong Matrix).
+C.
+Ma trận cân bằng (Balanced Matrix).
+D.
+Ma trận phức hợp (Complex Matrix).
+17
+Việc xây dựng Cấu trúc phân rã công việc (WBS) đóng vai trò quan trọng nhất trong việc quản lý yếu tố nào?
+
+— Bỏ qua
+A.
+Quản lý chi phí vốn của doanh nghiệp.
+B.
+Quản lý và kiểm soát toàn bộ phạm vi (Scope) của dự án.
+Đáp án đúng
+C.
+Quản lý xung đột nội bộ giữa các lập trình viên.
+D.
+Quản lý chất lượng mã nguồn bằng kiểm thử tự động.
+18
+Để quản lý hiệu quả một dự án cơ sở hạ tầng CNTT (như lắp đặt trung tâm dữ liệu), yếu tố nào cần được chú trọng đặc biệt so với dự án phần mềm thuần túy?
+
+— Bỏ qua
+A.
+Quản lý chuỗi cung ứng thiết bị phần cứng, tiến độ bàn giao mặt bằng và các ràng buộc vật lý.
+Đáp án đúng
+B.
+Quy trình kiểm thử đơn vị (Unit Test) cho các đoạn mã nguồn.
+C.
+Việc lựa chọn mô hình Agile Scrum hay Kanban để phát triển.
+D.
+Kiến trúc Microservices và các mẫu thiết kế phần mềm (Design Patterns).
+19
+"Bộ ba ràng buộc" (Triple Constraints) cổ điển trong quản lý dự án bao gồm các yếu tố nào?
+
+— Bỏ qua
+A.
+Con người, Công nghệ, Quy trình.
+B.
+Nhà tài trợ, Khách hàng, Đội ngũ phát triển.
+C.
+Phạm vi, Thời gian, Chi phí.
+Đáp án đúng
+D.
+Rủi ro, Chất lượng, Truyền thông.
+20
+Nếu khách hàng yêu cầu mở rộng thêm tính năng (tăng Phạm vi) nhưng giữ nguyên Thời gian hoàn thành, dự án nhiều khả năng sẽ bị ảnh hưởng thế nào?
+
+— Bỏ qua
+A.
+Chi phí dự án sẽ tự động giảm xuống để bù đắp.
+B.
+Chất lượng sản phẩm tăng lên mà không tốn thêm nguồn lực.
+C.
+Chi phí dự án sẽ tăng lên (do tăng ca, thuê thêm người) hoặc Chất lượng sẽ bị giảm sút.
+Đáp án đúng
+D.
+Bộ ba ràng buộc sẽ không có sự thay đổi hay tác động qua lại nào.
+21
+Tài nguyên phi con người nào sau đây thường xuyên được sử dụng và cần quản lý trong các dự án CNTT?
+
+— Bỏ qua
+A.
+Ma trận phân công trách nhiệm (RACI chart).
+B.
+Môi trường điện toán đám mây (AWS/Azure), bản quyền phần mềm (Licenses), máy chủ kiểm thử.
+Đáp án đúng
+C.
+Kỹ năng lập trình ngôn ngữ Java của các kỹ sư.
+D.
+Thời gian làm thêm giờ của nhân viên quản lý dự án.
+22
+Sự khác biệt cơ bản giữa "Dự án đào tạo nguồn nhân lực IT" và "Dự án xây dựng cơ sở hạ tầng IT" là gì?
+
+— Bỏ qua
+A.
+Dự án đào tạo có thời gian kéo dài vĩnh viễn, dự án hạ tầng có tính tạm thời.
+B.
+Dự án đào tạo hướng tới nâng cao năng lực (vô hình), dự án hạ tầng hướng tới lắp đặt hệ thống vật lý (hữu hình).
+Đáp án đúng
+C.
+Dự án hạ tầng không cần quan tâm đến ngân sách và chi phí thực tế.
+D.
+Dự án đào tạo sử dụng mô hình Waterfall, dự án hạ tầng bắt buộc dùng Agile.
+23
+Ý nghĩa thực tế của "Tính tạm thời" trong một dự án phần mềm là gì?
+
+— Bỏ qua
+A.
+Phần mềm được tạo ra chỉ có thể sử dụng được trong một thời gian ngắn rồi bỏ.
+B.
+Đội ngũ dự án sẽ được giải tán hoặc chuyển sang công việc khác khi dự án kết thúc thành công hoặc bị hủy bỏ.
+Đáp án đúng
+C.
+Kế hoạch dự án có thể thay đổi liên tục hàng giờ mà không cần kiểm soát.
+D.
+PM chỉ làm việc bán thời gian và không chịu trách nhiệm về kết quả cuối cùng.
+24
+Thuật ngữ "Phạm vi dự án" (Project Scope) được hiểu là gì?
+
+— Bỏ qua
+A.
+Tổng số tiền mà nhà tài trợ sẵn sàng chi trả cho dự án phần mềm.
+B.
+Toàn bộ các công việc cần phải thực hiện để bàn giao sản phẩm hoặc dịch vụ với các tính năng yêu cầu.
+Đáp án đúng
+C.
+Khoảng thời gian từ lúc khởi động đến khi bàn giao sản phẩm cho khách hàng.
+D.
+Vùng địa lý mà hệ thống phần mềm sẽ được triển khai và sử dụng.
+25
+Tại sao việc xác định rõ ràng phạm vi dự án ngay từ đầu lại cực kỳ quan trọng?
+
+— Bỏ qua
+A.
+Để ngăn chặn hoàn toàn mọi yêu cầu thay đổi từ phía khách hàng trong tương lai.
+B.
+Nhằm tránh hiện tượng bùng phát phạm vi (Scope Creep), làm cơ sở ước tính thời gian và chi phí chính xác.
+Đáp án đúng
+C.
+Để giúp lập trình viên viết code nhanh hơn mà không cần chạy kiểm thử hệ thống.
+D.
+Nhằm loại bỏ vai trò giám sát của Giám đốc dự án (PM) trong giai đoạn thực thi.
+26
+Quy trình quản lý dự án CNTT theo chuẩn PMBOK thường được chia làm bao nhiêu nhóm quy trình chính?
+
+— Bỏ qua
+A.
+3 nhóm quy trình.
+B.
+4 nhóm quy trình.
+C.
+5 nhóm quy trình.
+Đáp án đúng
+D.
+10 nhóm quy trình.
+27
+Thứ tự đúng của 5 nhóm quy trình quản lý dự án là gì?
+
+— Bỏ qua
+A.
+Khởi động -> Thực thi -> Lập kế hoạch -> Giám sát & Kiểm soát -> Kết thúc.
+B.
+Khởi động -> Lập kế hoạch -> Thực thi -> Giám sát & Kiểm soát -> Kết thúc.
+Đáp án đúng
+C.
+Lập kế hoạch -> Khởi động -> Thực thi -> Giám sát & Kiểm soát -> Kết thúc.
+D.
+Khởi động -> Lập kế hoạch -> Giám sát & Kiểm soát -> Thực thi -> Kết thúc.
+28
+Kỹ năng nào thuộc nhóm "Kỹ năng mềm" (Soft Skills) quan trọng nhất đối với một PM để giải quyết xung đột nội bộ nhóm?
+
+— Bỏ qua
+A.
+Kỹ năng ước tính chi phí bằng mô hình tham số.
+B.
+Kỹ năng sử dụng phần mềm Microsoft Project hoặc Jira.
+C.
+Kỹ năng giao tiếp, lắng nghe thấu cảm và đàm phán thương lượng.
+Đáp án đúng
+D.
+Kỹ năng cấu hình hệ thống mạng và kiểm thử bảo mật.
+29
+Mục tiêu tối cao của việc quản lý dự án thành công mang lại lợi ích gì cho tổ chức?
+
+— Bỏ qua
+A.
+Giúp tổ chức không bao giờ phải thực hiện các hoạt động vận hành thường ngày nữa.
+B.
+Tăng số lượng lỗi (bugs) tìm thấy trong giai đoạn vận hành để tạo việc làm cho tester.
+C.
+Tạo ra giá trị kinh doanh (Business Value), đạt mục tiêu chiến lược và làm hài lòng các bên liên quan.
+Đáp án đúng
+D.
+Cho phép PM tự ý tăng lương cho tất cả các thành viên trong đội ngũ phát triển.
+30
+Rủi ro nào sau đây thường gặp nhất và có sức tàn phá lớn nhất đối với một dự án phần mềm?
+
+— Bỏ qua
+A.
+Thay đổi yêu cầu liên tục từ khách hàng nhưng không kiểm soát được phạm vi và thời gian.
+Đáp án đúng
+B.
+Giá của các thiết bị phần cứng máy tính văn phòng tăng nhẹ trên thị trường.
+C.
+Nhân viên quản lý dự án nghỉ phép năm theo đúng quy định của Luật lao động.
+D.
+Khách hàng thanh toán tiền đầy đủ và đúng hạn theo từng cột mốc dự án.
+31
+Tài liệu đặc tả yêu cầu chức năng (SRS - Software Requirements Specification) đóng vai trò gì trong giai đoạn thiết kế và phát triển?
+
+— Bỏ qua
+A.
+Là biên bản nghiệm thu cuối cùng để thanh lý hợp đồng mua sắm với nhà cung cấp.
+B.
+Là tài liệu hướng dẫn cài đặt hệ thống dành riêng cho người dùng cuối (End-user).
+C.
+Là kim chỉ nam, làm căn cứ kỹ thuật để đội ngũ kiến trúc sư thiết kế hệ thống và lập trình viên viết mã nguồn.
+Đáp án đúng
+D.
+Là bản báo cáo tài chính chi tiết về chi phí lao động của các kỹ sư phần mềm.
+32
+Để đảm bảo các công việc của dự án được bao quát đầy đủ, không bị bỏ sót, nhà quản lý dự án bắt buộc phải làm gì?
+
+— Bỏ qua
+A.
+Yêu cầu lập trình viên làm việc 24/7 trong suốt giai đoạn thực thi dự án.
+B.
+Phối hợp với team tạo ra một Cấu trúc phân rã công việc (WBS) toàn diện đến mức gói công việc.
+Đáp án đúng
+C.
+Chỉ tập trung lắng nghe ý kiến của nhà tài trợ và bỏ qua ý kiến của khách hàng.
+D.
+Viết mã nguồn thay cho các lập trình viên khi tiến độ bị chậm.
+33
+Điểm khác biệt cốt lõi giữa "Kế hoạch quản lý dự án ban đầu" (Project Management Plan) và "Kế hoạch triển khai" (Deployment Plan) là gì?
+
+— Bỏ qua
+A.
+Kế hoạch ban đầu do khách hàng viết, kế hoạch triển khai do nhà tài trợ viết.
+B.
+Kế hoạch ban đầu chỉ có lịch trình, kế hoạch triển khai chỉ chứa thông tin chi phí.
+C.
+Kế hoạch ban đầu bao quát toàn bộ vòng đời dự án (từ khởi động đến kết thúc); Kế hoạch triển khai tập trung cụ thể vào các bước đưa sản phẩm lên môi trường thực tế (Go-live).
+Đáp án đúng
+D.
+Hai kế hoạch này hoàn toàn giống nhau về mặt nội dung và thời điểm áp dụng.
+34
+Giai đoạn "Xác định yêu cầu" (Requirements Definition) và giai đoạn "Thiết kế" (Design) khác nhau như thế nào?
+
+— Bỏ qua
+A.
+Xác định yêu cầu tập trung vào việc "Hệ thống cần làm gì" (What); Thiết kế tập trung vào việc "Hệ thống sẽ làm điều đó như thế nào" (How).
+Đáp án đúng
+B.
+Xác định yêu cầu do tester làm, thiết kế do khách hàng tự thực hiện 100%.
+C.
+Giai đoạn thiết kế luôn diễn ra trước giai đoạn xác định yêu cầu trong mô hình Waterfall.
+D.
+Xác định yêu cầu chỉ bàn về chi phí, thiết kế chỉ bàn về tiến độ thời gian.
+35
+Kỹ năng ra quyết định (Decision Making) của PM đóng vai trò quan trọng nhất trong tình huống nào?
+
+— Bỏ qua
+A.
+Khi mọi công việc dự án đang diễn ra hoàn hảo đúng theo kế hoạch ban đầu.
+B.
+Khi dự án đối mặt với khủng hoảng, xung đột lợi ích giữa các bên hoặc cần lựa chọn phương án phản ứng rủi ro khẩn cấp.
+Đáp án đúng
+C.
+Khi viết các đoạn mã nguồn kiểm thử đơn vị cho hệ thống phần mềm.
+D.
+Khi phê duyệt phiếu đăng ký gửi xe định kỳ hàng tháng cho nhân viên dự án.
+36
+Tại sao việc xác định và phân biệt rõ ràng giữa "Khách hàng" (Customer) và "Nhà tài trợ" (Sponsor) lại cực kỳ quan trọng đối với PM?
+
+— Bỏ qua
+A.
+Vì khách hàng là người trả lương trực tiếp hàng tháng cho PM, còn nhà tài trợ thì không.
+B.
+Vì nhà tài trợ chỉ quan tâm đến giao diện phần mềm, khách hàng chỉ quan tâm đến code.
+C.
+Vì họ có vai trò và kỳ vọng khác nhau: Nhà tài trợ cung cấp tài chính và quyền lực; Khách hàng sử dụng và nghiệm thu sản phẩm.
+Đáp án đúng
+D.
+Nhằm giúp PM biết cách ưu tiên tuyệt đối 100% ý kiến của khách hàng và phớt lờ nhà tài trợ.
+37
+Yếu tố nào sau đây KHÔNG cần thiết phải xuất hiện trong một Kế hoạch quản lý rủi ro (Risk Management Plan)?
+
+— Bỏ qua
+A.
+Phương pháp nhận diện và phân tích rủi ro định tính, định lượng.
+B.
+Định nghĩa về các mức độ xác suất và tác động của rủi ro.
+C.
+Ngân sách dự phòng rủi ro và phân công trách nhiệm xử lý.
+D.
+Danh sách chi tiết mã nguồn và thuật toán xử lý lỗi của phần mềm.
+Đáp án đúng
+38
+Mối quan hệ tối ưu hóa giữa Phạm vi, Thời gian và Chi phí nhằm đạt được mục tiêu nào sau đây?
+
+— Bỏ qua
+A.
+Hoàn thành dự án với thời gian dài nhất có thể để lấy thêm tiền từ nhà tài trợ.
+B.
+Loại bỏ hoàn toàn quy trình quản lý chất lượng để giảm thiểu chi phí lao động.
+C.
+Đạt được sự cân bằng tối ưu để đem lại sản phẩm chất lượng cao nhất trong điều kiện ràng buộc cho phép.
+Đáp án đúng
+D.
+Tự động tăng phạm vi dự án lên gấp đôi mà không cần thông qua kiểm soát thay đổi.
+39
+Khi một công việc điều hành thường ngày bị biến thành công việc dự án, điều gì sẽ xảy ra?
+
+— Bỏ qua
+A.
+Công việc đó sẽ không bao giờ có ngày kết thúc.
+B.
+Nó sẽ tiêu tốn tài nguyên riêng biệt, có mục tiêu cụ thể và được quản lý theo vòng đời dự án.
+Đáp án đúng
+C.
+Chi phí thực hiện công việc đó sẽ giảm về mức bằng không.
+D.
+Nhân sự thực hiện không cần báo cáo kết quả cho bất kỳ quản lý nào.
+40
+Khái niệm "Gói công việc" (Work Package) trong WBS được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Một thùng chứa các thiết bị phần cứng được nhà cung cấp giao đến dự án.
+B.
+Cấp độ thấp nhất của một nhánh trong WBS, tại đó chi phí và thời gian có thể ước tính và quản lý một cách đáng tin cậy.
+Đáp án đúng
+C.
+Toàn bộ mã nguồn của phần mềm được đóng gói thành file cài đặt .exe.
+D.
+Biên bản bàn giao sản phẩm trung gian giữa PM và đội ngũ lập trình viên.
+41
+Thuộc tính nào sau đây phản ánh rằng dự án được dẫn dắt bởi một mục tiêu rõ ràng và cụ thể?
+
+— Bỏ qua
+A.
+Tính lặp đi lặp lại (Repetitiveness).
+B.
+Tính vô hạn (Infiniteness).
+C.
+Tính có mục đích rõ ràng (Purpose-driven/Objective).
+Đáp án đúng
+D.
+Tính tự phát (Spontaneity).
+42
+Việc phân chia dự án thành các giai đoạn (Phân tích, Thiết kế, Phát triển, Kiểm thử) nhằm mục đích chính là gì?
+
+— Bỏ qua
+A.
+Để kéo dài thời gian thực hiện dự án nhằm gia tăng lợi nhuận thu về.
+B.
+Giúp tăng cường khả năng kiểm soát quản lý và giảm thiểu các rủi ro lớn của dự án.
+Đáp án đúng
+C.
+Cho phép sa thải bớt nhân sự sau khi kết thúc mỗi giai đoạn nhỏ.
+D.
+Để PM không phải viết báo cáo trạng thái dự án định kỳ hàng tuần.
+43
+Ai là người chịu trách nhiệm chính trong việc phê duyệt và ký ban hành Điều lệ dự án (Project Charter)?
+
+— Bỏ qua
+A.
+Giám đốc dự án (Project Manager).
+B.
+Kỹ sư trưởng/Phó giám đốc kỹ thuật (Technical Lead).
+C.
+Nhà tài trợ dự án hoặc Quản lý cấp cao (Sponsor/Executive).
+Đáp án đúng
+D.
+Đại diện người dùng cuối của phía khách hàng.
+44
+WBS của một dự án phần mềm nên được phân rã đến mức độ nào là hợp lý nhất?
+
+— Bỏ qua
+A.
+Chia nhỏ đến từng dòng code hoặc từng tác vụ kéo dài 5 phút của lập trình viên.
+B.
+Dừng lại ở mức tên dự án tổng thể và không cần chia nhỏ thêm bất kỳ nhánh nào.
+C.
+Chia nhỏ đến mức có thể phân công rõ ràng cho một cá nhân/nhóm chịu trách nhiệm và đo lường được tiến độ (Quy tắc 8/80 giờ).
+Đáp án đúng
+D.
+Phân rã tối thiểu 20 cấp độ bất kể quy mô dự án lớn hay nhỏ.
+45
+Trong mô hình quản lý dự án, nhóm quy trình nào thường tiêu tốn nhiều thời gian, công sức và ngân sách của dự án nhất?
+
+— Bỏ qua
+A.
+Nhóm quy trình Khởi động (Initiating).
+B.
+Nhóm quy trình Lập kế hoạch (Planning).
+C.
+Nhóm quy trình Thực thi (Executing).
+Đáp án đúng
+D.
+Nhóm quy trình Kết thúc (Closing).
+46
+Hoạt động nào dưới đây thuộc về nhóm quy trình "Giám sát và Kiểm soát" (Monitoring and Controlling)?
+
+— Bỏ qua
+A.
+Tổ chức buổi tiệc kick-off chúc mừng dự án được phê duyệt.
+B.
+Đo lường các chỉ số hiệu suất thực tế (EVM) và so sánh với kế hoạch cơ sở (Baseline).
+Đáp án đúng
+C.
+Viết các tài liệu đặc tả yêu cầu người dùng SRS cùng với khách hàng.
+D.
+Bàn giao mã nguồn và tài liệu hướng dẫn vận hành cho đội ngũ IT Operations.
+47
+"Bùng phát phạm vi" (Scope Creep) là hiện tượng gì trong dự án phần mềm?
+
+— Bỏ qua
+A.
+Dự án bị cắt giảm bớt ngân sách chi phí đột ngột từ phía nhà tài trợ.
+B.
+Các lập trình viên tự ý nghỉ việc hàng loạt trong giai đoạn kiểm thử.
+C.
+Việc phạm vi dự án bị mở rộng dần một cách không kiểm soát và không qua quy trình phê duyệt thay đổi chính thức.
+Đáp án đúng
+D.
+Dự án hoàn thành sớm hơn lịch trình kế hoạch ban đầu 2 tuần.
+48
+Công cụ Mind-Mapping giúp ích gì cho nhóm dự án trong giai đoạn đầu?
+
+— Bỏ qua
+A.
+Giúp kích thích tư duy sáng tạo, thu thập yêu cầu và phác thảo nhanh cấu trúc các công việc (WBS) một cách trực quan.
+Đáp án đúng
+B.
+Dùng để tính toán chính xác đường găng (Critical Path) và thời gian dự phòng.
+C.
+Giúp biên dịch tự động mã nguồn từ ngôn ngữ tự nhiên sang mã máy.
+D.
+Thay thế hoàn toàn hợp đồng pháp lý ký kết giữa hai công ty.
+49
+Yếu tố nào sau đây đại diện cho sự thành công về mặt quản lý của một PM sau khi kết thúc dự án?
+
+— Bỏ qua
+A.
+Tạo ra sản phẩm vượt quá 200% phạm vi ban đầu mà không báo cáo.
+B.
+Dự án hoàn thành đúng hạn, trong ngân sách, đạt chất lượng cam kết và team không bị kiệt sức.
+Đáp án đúng
+C.
+Sử dụng hết 100% quỹ rủi ro dự phòng dù không có rủi ro nào xảy ra.
+D.
+Kéo dài thời gian dự án thêm 6 tháng để tối ưu hóa việc sửa lỗi.
+50
+Tài liệu nào được ví như "Giấy khai sinh", chính thức thừa nhận sự tồn tại của một dự án trong tổ chức?
+
+— Bỏ qua
+A.
+Kế hoạch Quản lý Dự án (Project Management Plan).
+B.
+Tài liệu Đặc tả Yêu cầu Hệ thống (SRS).
+C.
+Điều lệ Dự án (Project Charter).
+Đáp án đúng
+D.
+Bản đăng ký các bên liên quan (Stakeholder Register).

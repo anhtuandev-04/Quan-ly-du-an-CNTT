@@ -1,0 +1,650 @@
+1
+Theo tiêu chuẩn quản lý chất lượng hiện đại, "Chất lượng" (Quality) được định nghĩa chính xác nhất là gì?
+
+✓ Đúng
+A.
+Việc sản phẩm có thiết kế phức tạp và đắt tiền nhất thị trường.
+B.
+Việc sản phẩm không có bất kỳ một tính năng mở rộng nào ngoài dự kiến.
+C.
+Mức độ mà một tập hợp các đặc tính vốn có đáp ứng các yêu cầu và sự phù hợp với mục đích sử dụng (Fitness for use).
+Đáp án đúng
+D.
+Khả năng bảo mật thông tin tuyệt đối không thể bị phá vỡ bởi bất kỳ tin tặc nào.
+2
+Mục đích tối cao của quy trình Quản lý chất lượng trong một dự án CNTT là gì?
+
+✓ Đúng
+A.
+Tự động kéo dài thời gian dự án để tăng thêm kinh phí tài trợ.
+B.
+Đảm bảo dự án đáp ứng đúng các nhu cầu và kỳ vọng của các bên liên quan, đặc biệt là khách hàng.
+Đáp án đúng
+C.
+Loại bỏ hoàn toàn sự cần thiết của quy trình quản lý phạm vi và chi phí.
+D.
+Ép buộc các lập trình viên phải làm việc tăng ca liên tục không lương.
+3
+Lợi ích trực tiếp nào dưới đây thể hiện việc quản lý chất lượng dự án CNTT thành công?
+
+✓ Đúng
+A.
+Giảm thiểu chi phí làm lại (Rework), nâng cao sự hài lòng của khách hàng và tối ưu hóa hiệu suất nguồn lực.
+Đáp án đúng
+B.
+Tự động tăng mức lương thưởng cuối năm cho Giám đốc dự án lên gấp đôi.
+C.
+Loại bỏ hoàn toàn vai trò kiểm soát của Hội đồng kiểm soát thay đổi CCB.
+D.
+Giúp dự án tự động hoàn thành sớm hơn lịch trình kế hoạch ban đầu 50%.
+4
+Công cụ nào dưới đây được sử dụng để xác định và hiển thị trực quan mối quan hệ giữa hai biến số (ví dụ: mối quan hệ giữa số giờ đào tạo và số lượng bug phát sinh)?
+
+✓ Đúng
+A.
+Biểu đồ thanh ngang Gantt.
+B.
+Biểu đồ phân tán (Scatter Diagram).
+Đáp án đúng
+C.
+Sơ đồ xương cá Ishikawa.
+D.
+Biểu đồ tiến trình Flowchart.
+5
+Trong quản lý chất lượng, "Biểu đồ kiểm soát" (Control Chart) được sử dụng nhằm mục đích gì?
+
+✓ Đúng
+A.
+Để phân chia cấu trúc công việc từ lớn đến nhỏ thành cấu trúc WBS.
+B.
+Xác định xem một quy trình có vận hành ổn định, có thể dự đoán được hoặc nằm trong tầm kiểm soát hay không.
+Đáp án đúng
+C.
+Lưu trữ thông tin liên lạc và địa chỉ của tất cả các nhà tài trợ dự án.
+D.
+Đo lường chỉ số hiệu suất chi phí CPI của giai đoạn thực thi.
+6
+Khi sử dụng Biểu đồ kiểm soát, quy tắc "Rule of Seven" (Quy tắc số 7) cảnh báo điều gì về quy trình?
+
+— Bỏ qua
+A.
+Khi có 7 điểm dữ liệu liên tiếp nằm về một phía so với đường trung bình, quy trình đang có dấu hiệu mất kiểm soát do nguyên nhân đặc biệt.
+Đáp án đúng
+B.
+Lập trình viên không được phép sửa quá 7 lỗi trong một ngày làm việc.
+C.
+Dự án bắt buộc phải áp dụng ít nhất 7 công cụ quản lý chất lượng cùng lúc.
+D.
+Khách hàng có quyền từ chối nghiệm thu nếu phát hiện quá 7 lỗi hệ thống.
+7
+Trong quá trình phát triển dự án CNTT, thứ tự ưu tiên chuẩn của các loại thử nghiệm (Testing) là gì?
+
+— Bỏ qua
+A.
+System Test -> Unit Test -> Integration Test -> User Acceptance Test (UAT).
+B.
+Unit Test -> Integration Test -> System Test -> User Acceptance Test (UAT).
+Đáp án đúng
+C.
+User Acceptance Test (UAT) -> System Test -> Integration Test -> Unit Test.
+D.
+Integration Test -> Unit Test -> User Acceptance Test (UAT) -> System Test.
+8
+Tại sao quy trình kiểm thử phần mềm bắt buộc phải tuân thủ nghiêm ngặt theo thứ tự từ Unit Test đến UAT?
+
+— Bỏ qua
+A.
+Để phát hiện và sửa lỗi sớm nhất có thể ở mức độ cô lập, tránh việc tích tụ lỗi phức tạp lên các tầng hệ thống cao hơn, gây tốn kém chi phí sửa đổi.
+Đáp án đúng
+B.
+Vì đây là quy định pháp luật bắt buộc của các cơ quan quản lý nhà nước.
+C.
+Để đảm bảo khách hàng phải tham gia viết code cùng với lập trình viên từ đầu.
+D.
+Nhằm mục đích kéo dài thời gian thực hiện dự án để lấy thêm tiền từ nhà tài trợ.
+9
+Biểu đồ nguyên nhân - kết quả (Cause-and-Effect Diagram) còn được gọi là gì?
+
+— Bỏ qua
+A.
+Biểu đồ thanh ngang Gantt.
+B.
+Biểu đồ phân tích Pareto.
+C.
+Sơ đồ xương cá (Fishbone Diagram) hoặc sơ đồ Ishikawa.
+Đáp án đúng
+D.
+Sơ đồ ma trận phân công trách nhiệm RACI.
+10
+Ứng dụng cốt lõi của Sơ đồ xương cá Ishikawa trong quản lý chất lượng là gì?
+
+— Bỏ qua
+A.
+So sánh tiến độ thực tế với tiến độ kế hoạch cơ sở ban đầu.
+B.
+Động não (Brainstorming) để tìm ra nguồn gốc, nguyên nhân gốc rễ (Root causes) của một vấn đề chất lượng cụ thể.
+Đáp án đúng
+C.
+Phân bổ ngân sách chi phí tài chính cho từng hạng mục công việc.
+D.
+Xác định số lượng kênh truyền thông giữa các bên liên quan.
+11
+"Biểu đồ tiến trình" (Flowchart) đóng vai trò gì khi theo dõi và kiểm soát hệ thống?
+
+— Bỏ qua
+A.
+Hiển thị chuỗi các bước và mối quan hệ logic của một quy trình dưới dạng sơ đồ hình ảnh, giúp phát hiện các điểm nghẽn hoặc bước thừa.
+Đáp án đúng
+B.
+Tự động tính toán giá trị thu được EV và chi phí thực tế AC cho PM.
+C.
+Dự báo chính xác ngày kết thúc của đường găng Critical Path.
+D.
+Thay thế hoàn toàn cho tài liệu tuyên bố phạm vi dự án Scope Statement.
+12
+Theo chuẩn PMBOK, quy trình Quản lý chất lượng dự án được chia làm bao nhiêu tiến trình chính?
+
+— Bỏ qua
+A.
+2 tiến trình.
+B.
+3 tiến trình.
+Đáp án đúng
+C.
+5 tiến trình.
+D.
+7 tiến trình.
+13
+Tiến trình "Đảm bảo chất lượng" (Manage Quality / Quality Assurance - QA) tập trung vào đối tượng nào dưới đây?
+
+— Bỏ qua
+A.
+Kiểm tra xem từng sản phẩm bàn giao cuối cùng có chứa lỗi hay không.
+B.
+Rà soát, đánh giá hệ thống và các quy trình (Processes) làm việc để đảm bảo dự án đang áp dụng đúng các tiêu chuẩn chất lượng.
+Đáp án đúng
+C.
+Tính toán biến động chi phí CV của toàn bộ dự án.
+D.
+Phỏng vấn tuyển dụng nhân sự mới cho phòng ban kế toán.
+14
+Sự khác biệt cốt lõi giữa Đảm bảo chất lượng (QA) và Kiểm soát chất lượng (QC) là gì?
+
+— Bỏ qua
+A.
+QA hướng vào quy trình (Process-oriented) để phòng ngừa lỗi; QC hướng vào sản phẩm (Product-oriented) để phát hiện và sửa lỗi.
+Đáp án đúng
+B.
+QA do khách hàng gánh chịu chi phí, QC do nhà tài trợ tự chi trả.
+C.
+QC được thực hiện trước khi dự án bắt đầu lập kế hoạch, QA thực hiện ở cuối dự án.
+D.
+QA chỉ áp dụng cho dự án lớn, QC chỉ áp dụng cho dự án nhỏ.
+15
+Ai là người có quyền lực cao nhất trong việc quyết định các tiêu chí chấp nhận chất lượng (Acceptance Criteria) của sản phẩm cuối cùng?
+
+— Bỏ qua
+A.
+Nhân viên viết mã nguồn phần mềm (Developer).
+B.
+Trưởng phòng nhân sự của công ty phần mềm.
+C.
+Khách hàng hoặc Người sử dụng cuối cùng (Customer / End-user).
+Đáp án đúng
+D.
+Giám đốc dự án (Project Manager).
+16
+Kế hoạch quản lý chất lượng (Quality Management Plan) bắt buộc phải bao gồm thành phần nào dưới đây?
+
+— Bỏ qua
+A.
+Bảng phân phối lương thưởng chi tiết của từng nhân sự.
+B.
+Các tiêu chuẩn chất lượng áp dụng, tiêu chí nghiệm thu, các hoạt động QA, QC và quy trình cải tiến liên tục.
+Đáp án đúng
+C.
+Danh mục lưu trữ tất cả các mật khẩu máy chủ mạng.
+D.
+Sơ đồ mạng tiến độ mô tả đường găng Critical Path.
+17
+Hoạt động đánh giá chất lượng của phần có thể chuyển giao (Deliverable Assessment) có tầm quan trọng như thế nào đối với dự án?
+
+— Bỏ qua
+A.
+Giúp đảm bảo sản phẩm đáp ứng đúng thông số kỹ thuật trước khi đưa sang cho khách hàng rà soát nghiệm thu, giảm rủi ro bị từ chối bàn giao.
+Đáp án đúng
+B.
+Giúp tự động tăng ngân sách chi phí dự án lên mức tối đa mà không cần phê duyệt.
+C.
+Để chứng minh lỗi phát sinh hoàn toàn do lỗi của nhà cung cấp bên ngoài.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình quản lý rủi ro lịch biểu.
+18
+Nguyên nhân chủ quan nào dưới đây thường xuyên gây ra các vấn đề nghiêm trọng về chất lượng trong một dự án phần mềm?
+
+— Bỏ qua
+A.
+Việc nhà tài trợ thanh toán đầy đủ các khoản chi phí đúng hạn.
+B.
+Thu thập yêu cầu hời hợt, kiểm thử sơ sài, và ép tiến độ quá mức dẫn đến việc lập trình viên cắt xén quy trình kỹ thuật.
+Đáp án đúng
+C.
+Việc áp dụng đúng quy trình kiểm soát thay đổi tích hợp của Hội đồng CCB.
+D.
+Sử dụng các công cụ phần mềm quản lý dự án có bản quyền chính thức.
+19
+Mối quan hệ giữa quản lý chất lượng và bộ ba ràng buộc (Phạm vi, Thời gian, Chi phí) thể hiện ở khía cạnh nào?
+
+— Bỏ qua
+A.
+Chất lượng hoàn toàn độc lập và không bị ảnh hưởng bởi ba ràng buộc này.
+B.
+Việc cố tình ép ngắn thời gian hoặc cắt giảm chi phí mà không giảm phạm vi sẽ trực tiếp hủy hoại chất lượng của sản phẩm bàn giao.
+Đáp án đúng
+C.
+Chi phí càng thấp thì chất lượng sản phẩm sẽ tự động tăng lên càng cao.
+D.
+Quản lý chất lượng tốt giúp loại bỏ hoàn toàn các ràng buộc về mặt phạm vi.
+20
+Thành phần nào dưới đây là một dữ liệu đầu vào (Input) quan trọng cho tiến trình "Kiểm soát Chất lượng" (Control Quality)?
+
+— Bỏ qua
+A.
+Biên bản giải tán đội ngũ dự án và lưu trữ hồ sơ lịch sử.
+B.
+Nhật ký bài học kinh nghiệm của dự án năm sau.
+C.
+Các sản phẩm bàn giao (Deliverables) được tạo ra từ tiến trình thực thi và các phép đo lường hiệu suất.
+Đáp án đúng
+D.
+Luận chứng kinh doanh Business Case của nhà tài trợ.
+21
+Phương pháp cải tiến chất lượng "Cải tiến liên tục" (Continuous Improvement / Kaizen) dựa trên triết lý cốt lõi nào?
+
+— Bỏ qua
+A.
+Thực hiện những cải tiến nhỏ, gia tăng, liên tục trong quy trình hằng ngày để mang lại nâng cao chất lượng lâu dài.
+Đáp án đúng
+B.
+Thay đổi toàn bộ bộ máy nhân sự của doanh nghiệp định kỳ hằng tháng.
+C.
+Tập trung đầu tư một khoản tiền khổng lồ một lần duy nhất để mua công nghệ mới.
+D.
+Chỉ cải tiến quy trình khi sản phẩm bị khách hàng trả về do lỗi nghiêm trọng.
+22
+Tiêu chuẩn ISO 9000 hỗ trợ doanh nghiệp CNTT như thế nào về mặt quản lý chất lượng?
+
+— Bỏ qua
+A.
+Nó cung cấp các đoạn mã nguồn viết sẵn để lập trình viên chèn vào phần mềm.
+B.
+Cung cấp một khung quy trình chuẩn hóa quốc tế về hệ thống quản lý chất lượng, giúp tổ chức vận hành ổn định và nâng cao uy tín.
+Đáp án đúng
+C.
+Nó thay thế hoàn toàn cho vai trò điều hành hàng ngày của Giám đốc dự án PM.
+D.
+Nó đảm bảo 100% phần mềm làm ra sẽ không bao giờ phát sinh một lỗi nhỏ nào.
+23
+"Sơ đồ Pareto" (Pareto Chart) được xây dựng dựa trên triết lý hoặc quy tắc kinh nghiệm nào dưới đây?
+
+— Bỏ qua
+A.
+Quy tắc số 7 liên tiếp trong biểu đồ kiểm soát.
+B.
+Kỹ thuật ước lượng 3 điểm của phương pháp PERT.
+C.
+Quy tắc 80-20 (80% vấn đề/lỗi đến từ 20% nguyên nhân cốt lõi).
+Đáp án đúng
+D.
+Định luật bộ ba ràng buộc cổ điển.
+24
+Ứng dụng thực tế lớn nhất của Sơ đồ Pareto trong dự án phần mềm là gì?
+
+— Bỏ qua
+A.
+Giúp sắp xếp các loại lỗi theo tần suất xuất hiện từ cao xuống thấp, từ đó PM biết tập trung ưu tiên nguồn lực xử lý các nguyên nhân lớn trước.
+Đáp án đúng
+B.
+Dùng để tính toán thời gian dự phòng Float của các nhiệm vụ không nằm trên đường găng.
+C.
+Xác định danh sách số điện thoại và email của các nhà cung cấp bên ngoài.
+D.
+Thay thế hoàn toàn cho việc thiết lập đường cơ sở chi phí Cost Baseline.
+25
+"Chi phí chất lượng" (Cost of Quality - COQ) được chia làm hai nhóm lớn nào dưới đây?
+
+— Bỏ qua
+A.
+Chi phí trực tiếp và chi phí chìm của doanh nghiệp.
+B.
+Chi phí phù hợp (Cost of Conformance) và Chi phí không phù hợp (Cost of Non-conformance).
+Đáp án đúng
+C.
+Chi phí cố định và chi phí hỗn hợp hành chính.
+D.
+Chi phí lương và chi phí mua sắm thiết bị phần cứng.
+26
+Loại chi phí nào chi ra nhằm mục đích chủ động phòng ngừa, kiểm tra để sản phẩm không bị lỗi ngay từ đầu (ví dụ: chi phí đào tạo team, chi phí viết tài liệu quy trình)?
+
+— Bỏ qua
+A.
+Chi phí phù hợp (Cost of Conformance).
+Đáp án đúng
+B.
+Chi phí sai sót nội bộ (Internal Failure Cost).
+C.
+Chi phí sai sót bên ngoài (External Failure Cost).
+D.
+Chi phí khắc phục sự cố khủng hoảng truyền thông.
+27
+Hoạt động nào dưới đây thuộc về "Chi phí không phù hợp" (Cost of Non-conformance)?
+
+— Bỏ qua
+A.
+Tổ chức các buổi rà soát chất lượng định kỳ (Quality Audits).
+B.
+Mua sắm các công cụ phần mềm kiểm thử tự động cho đội tester.
+C.
+Chi phí sửa lỗi (Bug fixing) do lập trình viên làm sai, chi phí đền bù hợp đồng cho khách hàng khi hệ thống sập.
+Đáp án đúng
+D.
+Chi phí thuê chuyên gia tư vấn quy trình quản lý ISO.
+28
+"Kết xuất trung gian" (Intermediate Outputs) của quản lý chất lượng bao gồm những thành phần nào dưới đây?
+
+— Bỏ qua
+A.
+Bản Điều lệ dự án đã được ký ban hành bởi nhà tài trợ.
+B.
+Các số đo kiểm soát chất lượng (Quality Control Measurements) và các sản phẩm bàn giao đã qua kiểm tra (Verified Deliverables).
+Đáp án đúng
+C.
+Báo cáo tài chính chi tiết về dòng tiền của doanh nghiệp.
+D.
+Hợp đồng kinh tế ký kết với các đối tác kinh doanh bên ngoài.
+29
+Kỹ thuật "Đánh giá chất lượng" (Quality Audits) là một công cụ thuộc tiến trình nào và mang lại lợi ích gì?
+
+— Bỏ qua
+A.
+Thuộc tiến trình Đảm bảo chất lượng (QA); giúp kiểm tra xem dự án có tuân thủ đúng các chính sách và quy trình tổ chức hay không để cải tiến.
+Đáp án đúng
+B.
+Thuộc tiến trình Kiểm soát chất lượng (QC); giúp tester chạy thử nghiệm tìm lỗi code.
+C.
+Thuộc tiến trình Khởi động dự án; giúp PM xác định danh sách các bên liên quan.
+D.
+Thuộc tiến trình Đóng dự án; giúp kế toán quyết toán toàn bộ ngân sách tài chính.
+30
+Tại sao việc ký kết văn bản nghiệm thu hoàn tất với người sử dụng (User Sign-off) lại là một phần bắt buộc trong kế hoạch quản lý chất lượng?
+
+— Bỏ qua
+A.
+Để PM có căn cứ pháp lý sa thải toàn bộ nhân viên kiểm thử phần mềm.
+B.
+Là bằng chứng pháp lý chính thức xác nhận sản phẩm đã đạt tiêu chuẩn yêu cầu và khách hàng chấp nhận bàn giao, đóng lại dự án/giai đoạn.
+Đáp án đúng
+C.
+Giúp công ty tự động miễn trừ trách nhiệm bảo hành sản phẩm trong tương lai.
+D.
+Để thay thế hoàn toàn cho việc thu thập bài học kinh nghiệm Lessons Learned.
+31
+Khi có sự xung đột giữa "Yêu cầu của người sử dụng" và "Tiêu chuẩn chất lượng nội bộ" của công ty phần mềm, PM nên ưu tiên xử lý thế nào?
+
+— Bỏ qua
+A.
+Phân tích, đàm phán để dung hòa, đảm bảo sản phẩm đáp ứng đúng nhu cầu cốt lõi của người dùng nhưng không vi phạm các tiêu chuẩn an toàn, chất lượng bắt buộc.
+Đáp án đúng
+B.
+Phớt lờ hoàn toàn ý kiến của người sử dụng và làm theo 100% tiêu chuẩn nội bộ.
+C.
+Đáp ứng ngay lập tức mọi ý muốn của người dùng kể cả khi nó phá hỏng hệ thống bảo mật.
+D.
+Yêu cầu nhà tài trợ sa thải đại diện người dùng của phía khách hàng.
+32
+Công cụ chất lượng nào dưới đây hiển thị dữ liệu dưới dạng các cột đứng (biểu đồ tần suất) mô tả sự phân phối của một tập hợp dữ liệu?
+
+— Bỏ qua
+A.
+Biểu đồ tiến trình Flowchart.
+B.
+Biểu đồ phân tán Scatter Diagram.
+C.
+Biểu đồ tổ chức tần suất (Histogram).
+Đáp án đúng
+D.
+Sơ đồ mạng tiến độ dự án.
+33
+Tiến trình "Kiểm soát Chất lượng" (Control Quality) thường được thực hiện vào thời điểm nào trong vòng đời dự án?
+
+— Bỏ qua
+A.
+Chỉ thực hiện duy nhất một lần trước khi dự án bắt đầu lập kế hoạch.
+B.
+Chỉ thực hiện ở cuối giai đoạn thực thi ngay trước ngày bàn giao sản phẩm.
+C.
+Được thực hiện định kỳ, liên tục xuyên suốt giai đoạn phát triển bất cứ khi nào có sản phẩm bàn giao trung gian được tạo ra.
+Đáp án đúng
+D.
+Chỉ thực hiện sau khi phần mềm đã chạy thực tế trên môi trường Go-live được 1 năm.
+34
+Kết quả đầu ra (Output) quan trọng nhất của tiến trình Kiểm soát chất lượng được chuyển giao sang cho tiến trình Xác nhận phạm vi (Validate Scope) rà soát là gì?
+
+— Bỏ qua
+A.
+Các yêu cầu thay đổi phạm vi đã phê duyệt.
+B.
+Các sản phẩm bàn giao đã qua kiểm tra (Verified Deliverables).
+Đáp án đúng
+C.
+Bản đăng ký các bên liên quan cập nhật.
+D.
+Nhật ký bài học kinh nghiệm cũ.
+35
+Kỹ thuật "Thiết kế thí nghiệm" (DOE - Design of Experiments) trong quản lý chất lượng được hiểu là gì?
+
+— Bỏ qua
+A.
+Một phương pháp thống kê giúp xác định các yếu tố nào có ảnh hưởng lớn nhất đến các biến số cụ thể của sản phẩm hoặc quy trình nhằm tối ưu hóa.
+Đáp án đúng
+B.
+Việc lập trình viên viết code thử nghiệm ngẫu nhiên cho đến khi phần mềm chạy được.
+C.
+Quy trình tổ chức các buổi tiệc dùng thử sản phẩm phần mềm mẫu dành cho khách hàng.
+D.
+Kỹ thuật phân rã cấu trúc WBS dựa trên năng lực của chuyên gia hỗ trợ.
+36
+Ai là người chịu trách nhiệm thiết lập và duy trì môi trường làm việc tuân thủ các tiêu chuẩn chất lượng trong đội ngũ dự án hằng ngày?
+
+— Bỏ qua
+A.
+Nhân viên kiểm thử phần mềm cấp thấp nhất.
+B.
+Đại diện nhà cung cấp thiết bị hạ tầng mạng.
+C.
+Giám đốc dự án (Project Manager).
+Đáp án đúng
+D.
+Nhân viên kế toán phụ trách chi tiêu tài chính.
+37
+Việc một dự án phần mềm có tỷ lệ lỗi (Defect density) phát sinh trong khâu kiểm thử hệ thống quá cao phản ánh sự yếu kém ở khâu nào?
+
+— Bỏ qua
+A.
+Khâu tính toán dòng tiền chi tiêu của phòng tài chính doanh nghiệp.
+B.
+Quy trình kiểm soát chất lượng đầu vào yếu, thu thập yêu cầu không rõ ràng và khâu Unit Test của lập trình viên bị bỏ qua.
+Đáp án đúng
+C.
+Việc PM sử dụng ma trận phân công trách nhiệm RACI quá chi tiết.
+D.
+Do nhà tài trợ phê duyệt Điều lệ dự án quá muộn so với kế hoạch.
+38
+Hoạt động "Lấy mẫu thống kê" (Statistical Sampling) được áp dụng trong quản lý chất lượng khi nào?
+
+— Bỏ qua
+A.
+Khi dự án có ngân sách tài chính ở mức vô hạn và không cần kiểm soát.
+B.
+Khi số lượng sản phẩm kiểm tra quá lớn, việc kiểm tra toàn bộ tốn quá nhiều chi phí và thời gian, hoặc việc kiểm tra có tính chất phá hủy sản phẩm.
+Đáp án đúng
+C.
+Khi Giám đốc dự án muốn sa thải bớt nhân sự trong nhóm phát triển.
+D.
+Khi khách hàng yêu cầu viết lại toàn bộ mã nguồn hệ thống phần mềm từ đầu.
+39
+Khi tiến hành kiểm soát chất lượng bằng công cụ biểu đồ kiểm soát, "Đường giới hạn kiểm soát trên" (UCL) và "Đường giới hạn kiểm soát dưới" (LCL) do đối tượng nào xác định?
+
+— Bỏ qua
+A.
+Do khách hàng đơn phương quy định ngẫu nhiên dựa trên sở thích cá nhân.
+B.
+Được tính toán bằng các công thức thống kê dựa trên năng lực và dữ liệu thực tế của quy trình, thường là $\pm 3$ độ lệch chuẩn ($\sigma$).
+Đáp án đúng
+C.
+Do Giám đốc dự án tự nghĩ ra một con số cố định để áp đặt cho nhóm.
+D.
+Do nhà cung cấp thiết bị phần cứng quy định trên hợp đồng kinh tế.
+40
+"Mịn hóa quy trình" nhằm mục đích chuyển tiếp dự án suôn sẻ sang giai đoạn vận hành được thực hiện bằng kỹ thuật nào?
+
+— Bỏ qua
+A.
+Chuyển giao tri thức (Knowledge Transfer), viết tài liệu bàn giao rõ ràng và tổ chức phối hợp chặt chẽ giữa team dự án và team IT Operations.
+Đáp án đúng
+B.
+Cắt giảm toàn bộ quỹ dự phòng quản lý của nhà tài trợ ngay lập tức.
+C.
+Xóa bỏ toàn bộ hồ sơ nhật ký lỗi phát sinh trong quá trình viết code cũ.
+D.
+Yêu cầu lập trình viên tiếp tục bảo trì phần mềm miễn phí vĩnh viễn.
+41
+Nếu một sản phẩm phần mềm có đầy đủ các tính năng yêu cầu nhưng giao diện chạy cực kỳ chậm và thường xuyên bị treo hệ thống, sản phẩm đó đang gặp vấn đề gì?
+
+— Bỏ qua
+A.
+Đạt chất lượng cao nhưng có cấp độ (Grade) thấp.
+B.
+Có cấp độ (Grade) cao nhưng đạt Chất lượng (Quality) thấp.
+Đáp án đúng
+C.
+Đạt cả chất lượng cao lẫn cấp độ cao tuyệt đối.
+D.
+Không liên quan gì đến khái niệm chất lượng và cấp độ trong dự án.
+42
+Khái niệm "Cấp độ" (Grade) trong quản lý chất lượng dự án phản ánh điều gì?
+
+— Bỏ qua
+A.
+Mức độ thường xuyên phát sinh lỗi kỹ thuật của phần mềm.
+B.
+Số lượng nhân sự tham gia vào quy trình phát triển hệ thống.
+C.
+Một danh mục hoặc xếp hạng phân loại cho các sản phẩm/dịch vụ có cùng mục đích sử dụng nhưng khác nhau về đặc tính kỹ thuật (ví dụ: Bản phần mềm Free vs bản Premium).
+Đáp án đúng
+D.
+Mức lương hằng tháng của các kỹ sư phần mềm trong doanh nghiệp.
+43
+Trong các công cụ chất lượng, "Danh sách kiểm tra" (Checksheets / Checklists) có ứng dụng gì trong thực tế?
+
+— Bỏ qua
+A.
+Làm công cụ thu thập dữ liệu một cách cấu trúc hằng ngày, giúp kiểm tra xem các bước bắt buộc trong quy trình đã được thực hiện đầy đủ chưa.
+Đáp án đúng
+B.
+Dùng để tính toán tự động các chỉ số hiệu suất tiến độ SPI của dự án.
+C.
+Thay thế hoàn toàn cho việc vẽ sơ đồ mạng ưu tiên PDM của lịch trình.
+D.
+Dùng để ghi nhận danh sách tên của các bên liên quan có ảnh hưởng tiêu cực.
+44
+Ý nghĩa của việc xác định rõ "Các yếu tố ảnh hưởng đến quyết định chấp nhận chất lượng" ngay từ đầu dự án là gì?
+
+— Bỏ qua
+A.
+Giúp PM tự ý tăng thời gian thực hiện dự án lên mức tối đa.
+B.
+Để thống nhất một bộ tiêu chuẩn đo lường khách quan giữa công ty và khách hàng, tránh tranh chấp, cãi vã khi nghiệm thu bàn giao sản phẩm.
+Đáp án đúng
+C.
+Nhằm mục đích loại bỏ hoàn toàn quy trình lập kế hoạch quản lý rủi ro tài chính.
+D.
+Giúp lập trình viên có lý do từ chối sửa các lỗi phát sinh trong khâu kiểm thử.
+45
+Kỹ thuật "Đối sánh" (Benchmarking) trong quản lý chất lượng được thực hiện bằng cách nào?
+
+— Bỏ qua
+A.
+So sánh mức lương thưởng của các nhân viên trong cùng một dự án với nhau.
+B.
+So sánh các quy trình hoặc sản phẩm của dự án hiện tại với các dự án xuất sắc khác (trong hoặc ngoài tổ chức) để tìm ra ý tưởng cải tiến.
+Đáp án đúng
+C.
+Đếm số lượng dòng code viết được của lập trình viên này so với lập trình viên khác.
+D.
+Đo lường tốc độ gõ bàn phím của các nhân viên kiểm thử phần mềm.
+46
+Khi một yêu cầu sửa chữa lỗi (Defect Repair) được đưa qua tiến trình kiểm soát thay đổi tích hợp và phê duyệt, kết quả đầu ra của khâu kiểm soát chất lượng sẽ là gì?
+
+— Bỏ qua
+A.
+Sản phẩm sau khi sửa lỗi bắt buộc phải được chạy kiểm thử lại (Rework & Retest) để xác nhận lỗi đã được khắc phục hoàn toàn.
+Đáp án đúng
+B.
+Dự án tự động được nghiệm thu bàn giao cho khách hàng mà không cần kiểm tra lại.
+C.
+Ngân sách chi phí của dự án sẽ tự động giảm xuống mức tối thiểu.
+D.
+Team phát triển sẽ được giải tán ngay lập tức để chuyển sang dự án mới.
+47
+Bản chất của triết lý quản lý chất lượng toàn diện (TQM - Total Quality Management) là gì?
+
+— Bỏ qua
+A.
+Giao toàn bộ trách nhiệm chất lượng cho một mình nhân viên quản lý dự án gánh chịu.
+B.
+Tất cả mọi thành viên trong tổ chức, từ cấp quản lý cao nhất đến nhân viên, đều phải tham gia vào việc liên tục cải tiến chất lượng quy trình và sản phẩm.
+Đáp án đúng
+C.
+Chỉ tập trung kiểm tra chất lượng sản phẩm vào đúng ngày nghiệm thu thanh lý hợp đồng.
+D.
+Sử dụng 100% nhân sự thuê ngoài (Outsource) để thực hiện khâu viết mã nguồn phần mềm.
+48
+"Chi phí sai sót nội bộ" (Internal Failure Cost) phát sinh khi nào trong dự án phần mềm?
+
+— Bỏ qua
+A.
+Khi lỗi (bugs) được tìm thấy bởi đội ngũ dự án (lập trình viên hoặc tester nội bộ) TRƯỚC KHI sản phẩm được bàn giao cho khách hàng.
+Đáp án đúng
+B.
+Khi hệ thống phần mềm bị sập sau khi đã bàn giao cho khách hàng sử dụng thực tế.
+C.
+Khi công ty chi tiền mua các thiết bị máy tính văn phòng mới cho nhân viên.
+D.
+Khi Giám đốc dự án quyết định đi học khóa đào tạo về quản lý chất lượng.
+49
+Hoạt động nào dưới đây được coi là một hành động "Phòng ngừa" (Preventive Action) trong quản lý chất lượng?
+
+— Bỏ qua
+A.
+Ngồi chờ lỗi phát sinh trên môi trường thực tế rồi mới đi tìm lập trình viên sửa code.
+B.
+Phạt tiền nhân viên khi họ làm phát sinh lỗi nghiêm trọng trong khâu kiểm thử.
+C.
+Tổ chức khóa đào tạo về chuẩn an toàn bảo mật OWASP cho team lập trình trước khi họ tiến hành viết code cho module thanh toán.
+Đáp án đúng
+D.
+Hủy bỏ hợp đồng kinh tế ký kết với nhà cung cấp thiết bị phần cứng đắt tiền.
+50
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với việc Quản lý chất lượng dự án là gì?
+
+— Bỏ qua
+A.
+Chất lượng là việc của đội tester, PM chỉ cần quan tâm đến việc chạy đúng tiến độ thời gian và tiêu đúng tiền.
+B.
+Tìm cách che giấu các lỗi kỹ thuật nghiêm trọng để lừa khách hàng ký biên bản nghiệm thu suôn sẻ.
+C.
+Chất lượng phải được lập kế hoạch, thiết kế và xây dựng ngay từ đầu chứ không phải chờ đến khâu kiểm tra (Chất lượng được tạo ra từ phòng ngừa, không phải từ kiểm tra).
+Đáp án đúng
+D.
+Để mặc cho đội ngũ kỹ thuật tự do làm việc theo ý muốn và không cần áp dụng bất kỳ tiêu chuẩn chất lượng nào.

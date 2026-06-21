@@ -1,0 +1,523 @@
+1
+Quy trình Quản lý mua sắm dự án (Project Procurement Management) theo chuẩn PMBOK bao gồm bao nhiêu tiến trình chính?
+
+✗ Sai
+A.
+2 tiến trình.
+B.
+3 tiến trình.
+Đáp án đúng
+C.
+5 tiến trình.
+D.
+7 tiến trình.
+Bạn chọn
+2
+Trình tự chuẩn của các tiến trình trong Quản lý mua sắm dự án là gì?
+
+✗ Sai
+A.
+Lập kế hoạch quản lý mua sắm -> Thực hiện mua sắm -> Kiểm soát mua sắm.
+Đáp án đúng
+B.
+Thực hiện mua sắm -> Lập kế hoạch quản lý mua sắm -> Kiểm soát mua sắm.
+C.
+Lập kế hoạch quản lý mua sắm -> Kiểm soát mua sắm -> Hoàn tất hợp đồng.
+Bạn chọn
+D.
+Nghiên cứu thị trường -> Đàm phán hợp đồng -> Phê duyệt ngân sách.
+3
+Tiến trình "Lập kế hoạch quản lý mua sắm" (Plan Procurement Management) đóng vai trò gì trong việc đảm bảo thành công của dự án?
+
+✓ Đúng
+A.
+Trực tiếp ký kết hợp đồng kinh tế và chuyển tiền đặt cọc cho bên bán.
+B.
+Tổ chức hội nghị đấu thầu công khai để chấm điểm các hồ sơ đề xuất.
+C.
+Xác định những nhu cầu nào của dự án có thể đáp ứng tốt nhất bằng cách mua sản phẩm/dịch vụ từ bên ngoài và định hình cách thức mua sắm.
+Đáp án đúng
+D.
+Đánh giá hiệu suất làm việc thực tế của các kỹ sư mạng bên phía đối tác.
+4
+Công cụ nào dưới đây được coi là quan trọng và cốt lõi nhất trong tiến trình lập kế hoạch quản lý mua sắm?
+
+✗ Sai
+A.
+Kỹ thuật ước lượng chi phí 3 điểm của phương pháp PERT.
+Bạn chọn
+B.
+Phân tích Tự làm hay Mua (Make-or-Buy Analysis).
+Đáp án đúng
+C.
+Ma trận phân công trách nhiệm dạng RACI.
+D.
+Sơ đồ mạng tiến độ xác định đường găng Critical Path.
+5
+Trong khâu lập kế hoạch, mục đích chính của việc áp dụng công cụ "Phân tích Tự làm hay Mua" là gì?
+
+✓ Đúng
+A.
+Đánh giá chi phí, năng lực nội bộ và rủi ro để đưa ra quyết định chiến lược: Tổ chức tự sản xuất/phát triển hay đi thuê ngoài/mua từ bên ngoài.
+Đáp án đúng
+B.
+Xác định mức tiền thưởng tối đa cho nhân viên phòng mua sắm của công ty.
+C.
+Tính toán chỉ số hiệu suất chi phí CPI của giai đoạn thực thi dự án.
+D.
+Thay thế hoàn toàn cho việc xây dựng cấu trúc phân rã công việc WBS.
+6
+Tại sao các doanh nghiệp phần mềm thường chọn giải pháp mua gói phần mềm thương mại có sẵn (COTS) hoặc thuê linh kiện từ bên ngoài thay vì tự phát triển từ đầu?
+
+— Bỏ qua
+A.
+Để PM không cần phải thực hiện quy trình kiểm soát chất lượng sản phẩm.
+B.
+Vì mua ngoài luôn luôn không phát sinh bất kỳ rủi ro kỹ thuật nào.
+C.
+Giúp giảm chi phí cố định, rút ngắn thời gian ra mắt thị trường (Time-to-market) và tận dụng công nghệ chuyên sâu của chuyên gia.
+Đáp án đúng
+D.
+Nhằm mục đích sa thải toàn bộ đội ngũ lập trình viên nội bộ của công ty.
+7
+Bản chất của tài liệu "Thuyết minh công việc mua sắm" (SOW - Procurement Statement of Work) là gì?
+
+— Bỏ qua
+A.
+Là bản báo cáo tài chính ghi lại dòng tiền chi tiêu hằng ngày của bên bán.
+B.
+Tài liệu mô tả cực kỳ chi tiết về hạng mục mua sắm, các yêu cầu kỹ thuật và tiêu chí nghiệm thu để bên bán hiểu rõ và báo giá chính xác.
+Đáp án đúng
+C.
+Biên bản ghi nhớ việc tăng lương cho nhân sự thuộc đội ngũ dự án.
+D.
+Tài liệu hướng dẫn cài đặt hệ thống dành riêng cho người dùng cuối.
+8
+Tiêu chí nào dưới đây là bắt buộc phải có khi xây dựng một tài liệu Thuyết minh công việc mua sắm (SOW) tốt?
+
+— Bỏ qua
+A.
+Tính rõ ràng, đầy đủ, không mơ hồ và phải gắn liền với các tiêu chí đo lường, nghiệm thu khách quan.
+Đáp án đúng
+B.
+Phải chứa toàn bộ các đoạn mã nguồn bảo mật của hệ thống nội bộ.
+C.
+Phải được viết bằng ít nhất 5 ngôn ngữ quốc tế khác nhau.
+D.
+Chỉ chứa các thông tin cá nhân của các nhà tài trợ dự án.
+9
+Tiến trình "Thực hiện mua sắm" (Conduct Procurements) tập trung vào các hoạt động cốt lõi nào dưới đây?
+
+— Bỏ qua
+A.
+Viết chính sách mua sắm chung áp dụng cho toàn bộ tập đoàn.
+B.
+Tiếp nhận phản hồi (hồ sơ thầu), đánh giá các đề xuất, lựa chọn người bán phù hợp và tiến hành ký kết hợp đồng.
+Đáp án đúng
+C.
+Giám sát việc thực hiện nghĩa vụ hợp đồng hằng ngày của nhà thầu.
+D.
+Thanh lý hợp đồng và giải tán toàn bộ đội ngũ kỹ sư của dự án.
+10
+Hoạt động "Nghiên cứu thị trường" (Market Research) trong giai đoạn đầu thực hiện mua sắm mang lại lợi ích gì cho nhà quản lý?
+
+— Bỏ qua
+A.
+Giúp tìm hiểu năng lực của các nhà cung ứng hiện tại, xu hướng giá cả để tối ưu hóa việc thiết kế hồ sơ mời thầu (RFP/RFQ).
+Đáp án đúng
+B.
+Tự động phê duyệt các yêu cầu thay đổi phạm vi từ phía khách hàng.
+C.
+Giúp loại bỏ hoàn toàn vai trò của Hội đồng kiểm soát thay đổi CCB.
+D.
+Giúp doanh nghiệp không cần phải trích lập ngân sách dự phòng rủi ro.
+11
+Nhóm công cụ nào được sử dụng phổ biến trong giai đoạn "Thực hiện mua sắm" để đảm bảo tiến hành lựa chọn nhà cung cấp đúng kế hoạch?
+
+— Bỏ qua
+A.
+Biểu đồ kiểm soát Control Chart và sơ đồ xương cá Ishikawa.
+B.
+Kỹ thuật phân rã công việc Decomposition và sơ đồ cây WBS.
+C.
+Hội nghị nhà thầu (Bidder Conferences), Đánh giá đề xuất (Proposal Evaluation) và Đàm phán (Negotiation).
+Đáp án đúng
+D.
+Công thức tính toán các biến động chi phí CV và tiến độ SV của EVM.
+12
+Mục đích chính của việc tổ chức "Hội nghị nhà thầu" (Bidder Conferences) là gì?
+
+— Bỏ qua
+A.
+Để ép buộc các nhà thầu phải giảm giá dịch vụ xuống mức thấp nhất.
+B.
+Đảm bảo tất cả các nhà thầu tiềm năng có sự hiểu biết chung, rõ ràng và công bằng về các yêu cầu mua sắm của dự án.
+Đáp án đúng
+C.
+Ký biên bản nghiệm thu sản phẩm cuối cùng với đại diện khách hàng.
+D.
+Bí mật chia sẻ lợi ích tài chính giữa PM và một nhà thầu duy nhất.
+13
+Khi rà soát và lựa chọn nhà cung cấp (Source Selection), yếu tố nào dưới đây có ảnh hưởng lớn nhất đến quyết định lựa chọn đối tác phù hợp?
+
+— Bỏ qua
+A.
+Số lượng trang giấy của hồ sơ năng lực mà nhà thầu nộp.
+B.
+Việc nhà thầu có văn phòng đặt gần nhà riêng của Giám đốc dự án.
+C.
+Sự đáp ứng tiêu chuẩn kỹ thuật, năng lực tài chính, uy tín lịch sử và sự hợp lý của tổng chi phí vòng đời.
+Đáp án đúng
+D.
+Mức giá rẻ nhất bằng mọi giá bất chấp năng lực kỹ thuật yếu kém.
+14
+Quy trình đàm phán hợp đồng mua sắm (Procurement Negotiation) đóng vai trò gì đối với sự thành công của giao dịch?
+
+— Bỏ qua
+A.
+Giúp thiết lập cấu trúc hợp đồng rõ ràng, làm rõ quyền lợi, trách nhiệm và đạt được sự đồng thuận có lợi cho cả hai bên (Win-Win).
+Đáp án đúng
+B.
+Là khâu để PM tìm cách trốn tránh các nghĩa vụ pháp lý đối với nhà nước.
+C.
+Giúp tự động cắt giảm 100% chi phí trực tiếp của dự án phần mềm.
+D.
+Để ép bên bán phải tự chịu toàn bộ các rủi ro bất khả kháng.
+15
+Tiến trình "Kiểm soát mua sắm" (Control Procurements) được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Quy trình đi tìm và sa thải các nhà thầu có mức giá đắt đỏ hằng tuần.
+B.
+Quy trình quản lý các mối quan hệ mua sắm, theo dõi hiệu suất thực hiện hợp đồng, quản lý thay đổi và điều chỉnh hợp đồng khi cần.
+Đáp án đúng
+C.
+Hoạt động viết tài liệu đặc tả yêu cầu người dùng SRS cùng khách hàng.
+D.
+Việc tự ý thay đổi các điều khoản thanh toán tài chính không cần thông báo.
+16
+Tại sao việc giám sát thực hiện và điều chỉnh hợp đồng (Contract Administration) lại là yếu tố sống còn trong kiểm soát mua sắm?
+
+— Bỏ qua
+A.
+Để đảm bảo cả bên mua và bên bán đều thực hiện đúng, đầy đủ các nghĩa vụ pháp lý và sản phẩm bàn giao đạt chất lượng như cam kết.
+Đáp án đúng
+B.
+Giúp phần mềm tự động không phát sinh lỗi bảo mật khi chạy thực tế.
+C.
+Để PM có căn cứ pháp lý đơn phương tịch thu toàn bộ tiền đặt cọc của bên bán.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình quản lý rủi ro lịch biểu.
+17
+Công cụ nào dưới đây được sử dụng để theo dõi, đánh giá định kỳ về năng lực và hiệu suất thực hiện công việc của nhà thầu so với hợp đồng?
+
+— Bỏ qua
+A.
+Biểu đồ tổ chức tần suất Histogram.
+B.
+Ma trận theo dõi yêu cầu RTM.
+C.
+Rà soát hiệu suất mua sắm (Procurement Performance Reviews) và Kiểm toán (Audits).
+Đáp án đúng
+D.
+Ước lượng chi phí từ dưới lên Bottom-up.
+18
+Khi xảy ra tranh chấp, khiếu nại (Claims) về mặt điều khoản hợp đồng giữa PM và nhà cung cấp, phương thức giải quyết nào được ưu tiên hàng đầu?
+
+— Bỏ qua
+A.
+Thương lượng, đàm phán trực tiếp giữa hai bên để tìm giải pháp đồng thuận (Negotiation).
+Đáp án đúng
+B.
+Khởi kiện ngay lập tức ra tòa án kinh tế để phân xử phân thắng thua.
+C.
+Đơn phương chấm dứt hợp đồng và phớt lờ toàn bộ các cuộc gọi của đối tác.
+D.
+Sử dụng quyền lực hành chính để ép buộc bên bán phải bồi thường tiền mặt.
+19
+Trong trường hợp đàm phán trực tiếp thất bại, bước tiếp theo trong quy trình xử lý tranh chấp hợp đồng là gì?
+
+— Bỏ qua
+A.
+Sa thải toàn bộ đội ngũ kỹ sư mạng của công ty mình.
+B.
+Sử dụng các phương pháp giải quyết tranh chấp thay thế (ADR) như Hòa giải (Mediation) hoặc Trọng tài (Arbitration).
+Đáp án đúng
+C.
+Tự ý thay đổi mã nguồn của phần mềm do nhà thầu cung cấp.
+D.
+Chờ đợi rủi ro tự động biến mất theo thời gian lịch trình.
+20
+Quy trình "Hoàn tất mua sắm" (Close Procurements) - một phần cốt lõi của kiểm soát mua sắm - bao gồm các bước chính nào?
+
+— Bỏ qua
+A.
+Xác minh sản phẩm, thực hiện kiểm toán đấu thầu, giải quyết các tranh chấp còn tồn đọng và chính thức đóng hợp đồng bằng văn bản.
+Đáp án đúng
+B.
+Viết bản dự thảo Điều lệ dự án mới để nộp cho ban giám đốc.
+C.
+Yêu cầu nhà thầu tiếp tục bảo trì hệ thống phần cứng miễn phí vĩnh viễn.
+D.
+Chuyển toàn bộ hồ sơ mua sắm sang danh mục chi phí chìm của doanh nghiệp.
+21
+Tại sao việc "Xác minh sản phẩm" (Product Verification) lại là bước đi bắt buộc trước khi đóng một hợp đồng mua sắm?
+
+— Bỏ qua
+A.
+Để phòng tài chính tìm cách trì hoãn việc thanh toán tiền cho đối tác.
+B.
+Nhằm kiểm tra và xác nhận chính thức bằng văn bản rằng toàn bộ sản phẩm/dịch vụ do bên bán cung cấp đã hoàn thành đúng và đủ theo hợp đồng.
+Đáp án đúng
+C.
+Giúp lập trình viên có thêm thời gian để nghiên cứu công nghệ mới.
+D.
+Để thay thế hoàn toàn cho việc thu thập bài học kinh nghiệm Lessons Learned.
+22
+Hoạt động "Kiểm toán mua sắm" (Procurement Audits) trong khâu đóng hợp đồng nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Rà soát cấu trúc toàn bộ quy trình mua sắm từ đầu đến cuối để tìm ra các bài học kinh nghiệm (thành công lẫn thất bại) cho các dự án tương lai.
+Đáp án đúng
+B.
+Kiểm tra số dư tài khoản ngân hàng cá nhân của các kỹ sư lập trình.
+C.
+Phạt tiền nhà cung cấp khi họ giao hàng đúng hạn hợp đồng.
+D.
+Tự động gia hạn hợp đồng mua sắm thêm 5 năm mà không cần phê duyệt.
+23
+Loại hợp đồng nào mà trong đó người mua trả một số tiền cố định duy nhất cho bên bán bất kể chi phí thực tế của bên bán là bao nhiêu?
+
+— Bỏ qua
+A.
+Hợp đồng hoàn chi phí (Cost-Reimbursable Contract).
+B.
+Hợp đồng giá cố định (Fixed-Price Contract).
+Đáp án đúng
+C.
+Hợp đồng thời gian và vật liệu (Time and Material Contract - T&M).
+D.
+Hợp đồng hỗn hợp tài chính tự phát.
+24
+Khi áp dụng loại Hợp đồng Giá cố định (Fixed-Price), đối tượng nào gánh chịu rủi ro cao nhất về mặt chi phí vượt mức?
+
+— Bỏ qua
+A.
+Bên bán / Nhà cung cấp (Seller).
+Đáp án đúng
+B.
+Bên mua / Chủ đầu tư dự án (Buyer).
+C.
+Người quản lý dự án (Project Manager).
+D.
+Ban giám đốc của phòng ban chức năng.
+25
+Loại hợp đồng nào quy định người mua sẽ chi trả toàn bộ chi phí thực tế hợp pháp của bên bán cộng thêm một khoản phí lợi nhuận được thỏa thuận trước?
+
+— Bỏ qua
+A.
+Hợp đồng trọn gói chìa khóa trao tay.
+B.
+Hợp đồng đơn giá cố định theo giờ làm việc.
+C.
+Hợp đồng hoàn chi phí (Cost-Reimbursable Contract).
+Đáp án đúng
+D.
+Hợp đồng thời gian và vật liệu (T&M).
+26
+Trong hợp đồng Hoàn chi phí (Cost-Reimbursable), đối tượng nào chịu rủi ro tài chính cao nhất nếu chi phí thực tế bị đẩy lên quá cao?
+
+— Bỏ qua
+A.
+Bên bán / Nhà cung cấp (Seller).
+B.
+Bên mua / Chủ đầu tư dự án (Buyer).
+Đáp án đúng
+C.
+Nhân viên lập trình trực tiếp viết code.
+D.
+Cơ quan quản lý nhà nước độc lập.
+27
+Loại hợp đồng lai (Hybrid) thường được sử dụng cho các công việc ngắn hạn, cần triển khai nhanh khi chưa rõ phạm vi chi tiết (ví dụ: thuê chuyên gia tư vấn IT theo giờ công thực tế) là gì?
+
+— Bỏ qua
+A.
+Hợp đồng Thời gian và Vật liệu (Time and Material Contract - T&M).
+Đáp án đúng
+B.
+Hợp đồng Giá cố định có điều chỉnh theo chỉ số giá (FP-EPA).
+C.
+Hợp đồng Hoàn chi phí cộng phí thưởng hiệu suất (CPF).
+D.
+Hợp đồng trọn gói không thay đổi giá trị tài chính.
+28
+"Hợp đồng Giá cố định kèm phí thưởng hiệu suất" (FPIF) bổ sung thêm thành phần nào để khuyến khích bên bán về đích sớm?
+
+— Bỏ qua
+A.
+Quyền được tự ý thay đổi kiến trúc phần mềm mà không cần báo cáo.
+B.
+Một mục tiêu hiệu suất (như tiến độ hoặc chi phí) đi kèm với mức tiền thưởng tài chính nếu đạt được.
+Đáp án đúng
+C.
+Việc miễn trừ hoàn toàn trách nhiệm bảo hành sản phẩm sau khi bàn giao.
+D.
+Quyền được sa thải nhân sự của bên mua một cách hợp pháp.
+29
+Tài liệu "Yêu cầu đề xuất" (RFP - Request for Proposal) được gửi cho bên bán nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Mời các nhà thầu tiềm năng nộp một hồ sơ giải pháp kỹ thuật chi tiết kèm theo báo giá chi phí để giải quyết bài toán của dự án.
+Đáp án đúng
+B.
+Yêu cầu bên bán gửi bảng lương chi tiết của nhân viên kế toán bên họ.
+C.
+Thông báo việc dự án đã bị hủy bỏ đột ngột do thiếu kinh phí đầu tư.
+D.
+Thay thế hoàn toàn cho tài liệu Điều lệ dự án Project Charter.
+30
+Khi PM chỉ cần mua các thiết bị phần cứng tiêu chuẩn có sẵn trên thị trường (như máy tính văn phòng, dây cáp mạng) và yếu tố quyết định là giá cả, tài liệu mời thầu nào là phù hợp nhất?
+
+— Bỏ qua
+A.
+Request for Proposal (RFP).
+B.
+Request for Quotation (RFQ - Yêu cầu báo giá) hoặc Invitation for Bid (IFB).
+Đáp án đúng
+C.
+Statement of Work (SOW).
+D.
+Project Scope Statement.
+31
+Hệ thống quản lý cấu hình (Configuration Management System) hỗ trợ khâu kiểm soát mua sắm như thế nào?
+
+— Bỏ qua
+A.
+Tự động tính toán dòng tiền giải ngân hằng tháng cho đối tác.
+B.
+Kiểm soát và lưu trữ toàn bộ các phiên bản tài liệu hợp đồng, thuyết minh công việc, đảm bảo tính nhất quán pháp lý khi có thay đổi.
+Đáp án đúng
+C.
+Giúp lập trình viên viết các đoạn code kiểm thử tự động nhanh hơn.
+D.
+Thay thế hoàn toàn cho năng lực đàm phán của Giám đốc dự án.
+32
+Điều gì sẽ xảy ra nếu một thay đổi trong hợp đồng mua sắm được phê duyệt nhưng PM quên không thực hiện tích hợp để điều chỉnh ngân sách tổng thể của dự án?
+
+— Bỏ qua
+A.
+Dự án sẽ tự động tiết kiệm được 50% chi phí tài chính tiêu tốn.
+B.
+Đường cơ sở chi phí tổng thể (Cost Baseline) sẽ bị sai lệch so với thực tế chi trả, dẫn đến nguy cơ thiếu hụt dòng tiền nghiêm trọng.
+Đáp án đúng
+C.
+Tinh thần làm việc của các nhà cung cấp sẽ tăng lên mức cao nhất.
+D.
+Khách hàng sẽ tự động giảm bớt các yêu cầu tính năng sản phẩm xuống.
+33
+Việc thiết lập "Hệ thống quản lý thay đổi hợp đồng" (Contract Change Control System) nhằm mục đích cốt lõi nào?
+
+— Bỏ qua
+A.
+Ngăn chặn tuyệt đối không cho phép bên bán đưa ra bất kỳ yêu cầu điều chỉnh nào.
+B.
+Quy định quy trình, biểu mẫu, cấp thẩm quyền và cơ chế phê duyệt đối với bất kỳ sửa đổi nào liên quan đến điều khoản hợp đồng.
+Đáp án đúng
+C.
+Tự động tăng giá trị hợp đồng lên gấp đôi khi dự án bị trễ hạn lịch trình.
+D.
+Giúp PM có căn cứ sa thải nhân viên mua sắm của doanh nghiệp chức năng.
+34
+Khi một nhà cung cấp thiết bị phần cứng vi phạm nghiêm trọng các điều khoản về tiến độ giao hàng và không có khả năng khắc phục, PM có quyền làm gì theo luật hợp đồng?
+
+— Bỏ qua
+A.
+Kích hoạt điều khoản chấm dứt hợp đồng do lỗi của bên bán (Termination for Default) và áp dụng các biện pháp phạt vi phạm.
+Đáp án đúng
+B.
+Tự ý đến tịch thu toàn bộ tài sản vật lý tại văn phòng của nhà cung cấp đó.
+C.
+Ép buộc các kỹ sư của nhà cung cấp phải đến viết code phần mềm miễn phí cho dự án.
+D.
+Im lặng và tiếp tục gia hạn hợp đồng vô thời hạn mà không cần xử lý.
+35
+Khái niệm "Chấm dứt hợp đồng vì sự tiện lợi" (Termination for Convenience) được hiểu là gì?
+
+— Bỏ qua
+A.
+Việc chấm dứt hợp đồng do bên bán làm sai quy trình kỹ thuật bảo mật.
+B.
+Việc bên mua quyết định dừng hợp đồng một cách hợp pháp khi bối cảnh kinh doanh thay đổi, dự án bị hủy và bên mua sẽ đền bù các chi phí hợp lý đã phát sinh cho bên bán.
+Đáp án đúng
+C.
+Việc bên bán tự ý bỏ trốn và không thực hiện bàn giao sản phẩm trung gian.
+D.
+Việc tự động đóng hợp đồng khi thời hạn hiệu lực trên giấy tờ kết thúc.
+36
+Tài liệu nào dưới đây là đầu ra (Output) quan trọng nhất của tiến trình "Lập kế hoạch quản lý mua sắm"?
+
+— Bỏ qua
+A.
+Hồ sơ đề xuất thầu của các nhà cung cấp bên ngoài.
+B.
+Kế hoạch quản lý mua sắm (Procurement Management Plan) và Chiến lược mua sắm (Procurement Strategy).
+Đáp án đúng
+C.
+Biên bản nghiệm thu thanh lý hợp đồng tài chính cuối cùng.
+D.
+Bản đăng ký các bên liên quan cập nhật mới.
+37
+Yếu tố "Chiến lược mua sắm" (Procurement Strategy) xác định những nội dung cốt lõi nào cho dự án?
+
+— Bỏ qua
+A.
+Phương thức phân phối dự án, loại hợp đồng áp dụng và các giai đoạn triển khai quy trình đấu thầu.
+Đáp án đúng
+B.
+Mức lương cứng hằng tháng của các kỹ sư lập trình nội bộ công ty.
+C.
+Cấu trúc hình cây phân rã các gói công việc chi tiết của WBS.
+D.
+Danh mục các lỗi bảo mật phát sinh trong giai đoạn viết code.
+38
+Tại sao việc lưu trữ toàn bộ hồ sơ mua sắm (Procurement Documentation) sau khi đóng hợp đồng lại quan trọng đối với tài sản quy trình tổ chức (OPAs)?
+
+— Bỏ qua
+A.
+Để phòng nhân sự có căn cứ tính lương thưởng cuối năm cho lập trình viên.
+B.
+Làm bằng chứng pháp lý phòng ngừa tranh chấp tương lai và làm dữ liệu lịch sử đáng tin cậy để ước tính chi phí cho các dự án sau.
+Đáp án đúng
+C.
+Giúp hệ thống phần mềm tự động sửa các lỗi phát sinh trong khâu vận hành.
+D.
+Để PM chứng minh mình luôn tuân thủ 100% ý muốn cá nhân của khách hàng.
+39
+Kỹ thuật "Đánh giá độc lập" (Independent Estimates / Should-Cost Estimates) trong giai đoạn thực hiện mua sắm được sử dụng nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Ép thầu mua sắm phải chấp nhận mức giá do lập trình viên tự nghĩ ra.
+B.
+Chuẩn bị một mức chi phí dự toán độc lập (hoặc thuê chuyên gia bên ngoài tính toán) để làm thước đo đối chiếu, kiểm tra tính hợp lý của các báo giá từ nhà thầu.
+Đáp án đúng
+C.
+Tự động tính toán số lượng kênh truyền thông phức tạp giữa các bên liên quan.
+D.
+Thay thế hoàn toàn cho việc xây dựng tài liệu Thuyết minh công việc SOW.
+40
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với lĩnh vực Quản lý mua sắm dự án là gì?
+
+— Bỏ qua
+A.
+Tìm mọi cách lừa dối, ép giá và đẩy toàn bộ rủi ro sang cho nhà thầu gánh chịu để công ty mình có lợi nhất.
+B.
+Để mặc cho phòng mua sắm tự do làm việc với đối tác và không cần quan tâm đến mối liên hệ với lịch trình dự án tổng thể.
+C.
+Xem nhà cung cấp là đối tác đồng hành, thiết lập hợp đồng công bằng, quản lý chặt chẽ nghĩa vụ hai bên và giải quyết tranh chấp dựa trên tinh thần thượng tôn pháp luật.
+Đáp án đúng
+D.
+Chỉ tập trung ký hợp đồng với các nhà cung cấp có mức giá đắt nhất để chứng tỏ dự án có quy mô sang trọng.

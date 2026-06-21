@@ -1,0 +1,650 @@
+1
+Khái niệm "Chi phí" (Cost) trong quản lý dự án được định nghĩa chính xác nhất là gì?
+
+✓ Đúng
+A.
+Khoảng thời gian tiêu tốn để hoàn thành toàn bộ mã nguồn phần mềm.
+B.
+Toàn bộ số tiền lợi nhuận ròng thu về sau khi bàn giao dự án.
+C.
+Giá trị tài nguyên được tiêu tốn hoặc đánh đổi để hoàn thành các hoạt động của dự án.
+Đáp án đúng
+D.
+Mức phạt vi phạm hợp đồng trễ hạn từ phía cơ quan quản lý.
+2
+Mục tiêu chính và quan trọng nhất của lĩnh vực Quản lý chi phí dự án là gì?
+
+✓ Đúng
+A.
+Tìm mọi cách cắt giảm tiền lương và phúc lợi của các lập trình viên.
+B.
+Đảm bảo dự án được hoàn thành trong phạm vi ngân sách đã được phê duyệt.
+Đáp án đúng
+C.
+Sử dụng hết 100% quỹ dự phòng khẩn cấp dù không phát sinh rủi ro nào.
+D.
+Thay thế hoàn toàn quy trình hoạch định thời gian và chất lượng sản phẩm.
+3
+Ưu điểm lớn nhất của kỹ thuật ước lượng chi phí "Mô hình tham số" (Parametric Estimating) là gì?
+
+✓ Đúng
+A.
+Dễ thực hiện và không cần sử dụng đến bất kỳ dữ liệu lịch sử nào.
+B.
+Đạt được độ chi tiết cao nhất nhờ phân rã công việc đến mức thấp nhất.
+C.
+Tính toán nhanh chóng bằng công thức toán học dựa trên các thông số thống kê có độ tin cậy cao.
+Đáp án đúng
+D.
+Khách hàng có thể tự ước lượng mà không cần tham khảo ý kiến chuyên gia kỹ thuật.
+4
+Điểm khác biệt cốt lõi giữa kỹ thuật ước lượng chi phí "Mô hình tham số" và "Ước lượng từ dưới lên" (Bottom-up Estimating) là gì?
+
+✓ Đúng
+A.
+Mô hình tham số sử dụng mối quan hệ thống kê giữa dữ liệu lịch sử và biến số; Ước lượng từ dưới lên tính toán chi phí chi tiết cho từng gói công việc nhỏ nhất rồi cộng tổng lại.
+Đáp án đúng
+B.
+Ước lượng từ dưới lên có tốc độ tính toán nhanh hơn mô hình tham số.
+C.
+Mô hình tham số chỉ áp dụng cho dự án lớn, ước lượng từ dưới lên áp dụng cho dự án nhỏ.
+D.
+Ước lượng từ dưới lên sử dụng thuật toán AI tự động hóa hoàn toàn.
+5
+Hoạt động phân bổ chi phí ước tính vào từng hạng mục công việc theo dòng thời gian nhằm thiết lập một công cụ đo lường và kiểm soát chi phí được gọi là gì?
+
+✓ Đúng
+A.
+Hoạt động Lập kế hoạch mua sắm.
+B.
+Hoạt động Thiết lập đường cơ sở chi phí (Cost Baseline).
+Đáp án đúng
+C.
+Hoạt động Phân tích va chạm Crashing.
+D.
+Hoạt động Ước tính thời gian kỳ vọng PERT.
+6
+Tại sao việc xác định và phê duyệt Đường cơ sở chi phí (Cost Baseline) lại cực kỳ quan trọng đối với một PM?
+
+— Bỏ qua
+A.
+Để làm tài liệu hướng dẫn cài đặt hệ thống phần mềm cho người dùng cuối.
+B.
+Làm thước đo chuẩn, chính thức để đối sánh và đánh giá hiệu suất chi tiêu thực tế trong giai đoạn kiểm soát.
+Đáp án đúng
+C.
+Giúp lập trình viên viết code nhanh hơn mà không cần tester kiểm tra lỗi.
+D.
+Cho phép kế toán tự ý thay đổi số dư tài khoản ngân sách hằng ngày.
+7
+Kỹ thuật Quản lý chi phí thu được (Earned Value Management - EVM) được sử dụng trong dự án nhằm mục đích cốt lõi nào?
+
+— Bỏ qua
+A.
+Đánh giá mức độ bảo mật của kiến trúc cơ sở dữ liệu hệ thống thông tin.
+B.
+Tích hợp Phạm vi, Thời gian và Chi phí để đo lường, dự báo hiệu suất và tiến độ của dự án một cách khách quan.
+Đáp án đúng
+C.
+Tự động sửa các lỗi cú pháp mã nguồn phần mềm cho các kỹ sư.
+D.
+Tính toán chính xác số ngày nghỉ phép hằng năm của Giám đốc dự án.
+8
+Theo lý thuyết EVM, thành phần "Giá trị kế hoạch" (Planned Value - PV) được hiểu là gì?
+
+— Bỏ qua
+A.
+Tổng ngân sách thực tế mà dự án đã tiêu hết tính đến thời điểm hiện tại.
+B.
+Ngân sách được phê duyệt theo kế hoạch cho phần công việc dự kiến phải hoàn thành tính đến thời điểm hiện tại.
+Đáp án đúng
+C.
+Giá trị kinh tế của phần công việc thực tế đã được đội ngũ hoàn thành xong.
+D.
+Chi phí ước tính tối đa của toàn bộ dự án do nhà tài trợ quy định.
+9
+Trong EVM, khái niệm "Giá trị thu được" (Earned Value - EV) đại diện cho điều gì?
+
+— Bỏ qua
+A.
+Ngân sách được phê duyệt cho phần công việc thực tế đã được hoàn thành xong tính đến thời điểm rà soát.
+Đáp án đúng
+B.
+Chi phí thực tế đã chi trả cho các nhà cung cấp thiết bị phần cứng.
+C.
+Tổng số tiền lãi mà công ty thu về từ dự án phần mềm.
+D.
+Giá trị chi phí cơ hội của các bên liên quan khi đầu tư vào dự án.
+10
+Thành phần "Chi phí thực tế" (Actual Cost - AC) trong mô hình EVM được định nghĩa là gì?
+
+— Bỏ qua
+A.
+Ngân sách dự kiến sẽ chi tiêu trong tuần kế tiếp của dự án.
+B.
+Giá trị của các lỗi kỹ thuật phát sinh trong giai đoạn viết code.
+C.
+Tổng chi phí thực tế đã tiêu tốn để hoàn thành phần công việc đã làm tính đến thời điểm hiện tại.
+Đáp án đúng
+D.
+Quỹ dự phòng quản lý nằm ngoài tầm kiểm soát của Giám đốc dự án.
+11
+Nếu tại một thời điểm rà soát, chi phí thực tế AC lớn hơn giá trị kiếm được EV ($AC > EV$), trạng thái chi phí của dự án đang như thế nào?
+
+— Bỏ qua
+A.
+Dự án đang tiết kiệm được ngân sách chi phí rất tốt.
+B.
+Dự án đang bị vượt ngân sách (Over budget / Vượt chi).
+Đáp án đúng
+C.
+Dự án đang tiêu tiền đúng theo kế hoạch cơ sở ban đầu.
+D.
+Trạng thái chi phí hoàn toàn bình thường và không cần xử lý.
+12
+Công thức chuẩn để tính toán Biến động chi phí (Cost Variance - CV) trong kỹ thuật EVM là gì?
+
+— Bỏ qua
+A.
+$CV = PV - AC$
+B.
+$CV = EV - PV$
+C.
+$CV = EV - AC$
+Đáp án đúng
+D.
+$CV = AC - EV$
+13
+Công thức tính toán Biến động lịch trình (Schedule Variance - SV) bằng tiền trong EVM là gì?
+
+— Bỏ qua
+A.
+$SV = EV - PV$
+Đáp án đúng
+B.
+$SV = EV - AC$
+C.
+$SV = PV - EV$
+D.
+$SV = PV - AC$
+14
+Khi tính toán biến động chi phí, một giá trị CV mang dấu âm ($CV < 0$) phản ánh điều gì?
+
+— Bỏ qua
+A.
+Tiến độ dự án đang chạy nhanh hơn lịch trình kế hoạch ban đầu.
+B.
+Dự án hoàn thành xuất sắc mục tiêu chất lượng sản phẩm.
+C.
+Chi phí thực tế chi ra cao hơn giá trị công việc thu được (Vượt ngân sách).
+Đáp án đúng
+D.
+Tổng ngân sách dự án tự động tăng lên để bù lỗ.
+15
+Ý nghĩa của giá trị Biến động lịch trình mang dấu âm ($SV < 0$) trong kiểm soát dự án là gì?
+
+— Bỏ qua
+A.
+Dự án đang bị chậm tiến độ (Behind schedule) so với kế hoạch ban đầu.
+Đáp án đúng
+B.
+Dự án đang chạy nhanh hơn tiến độ lịch trình cơ sở.
+C.
+Chi phí thực tế tiêu tốn thấp hơn so với dự toán ban đầu.
+D.
+Toàn bộ các công việc không nằm trên đường găng đã hoàn thành.
+16
+Công thức tính Chỉ số hiệu suất chi phí (Cost Performance Index - CPI) là gì?
+
+— Bỏ qua
+A.
+$CPI = \frac{PV}{AC}$
+B.
+$CPI = \frac{EV}{AC}$
+Đáp án đúng
+C.
+$CPI = \frac{EV}{PV}$
+D.
+$CPI = \frac{AC}{EV}$
+17
+Công thức tính Chỉ số hiệu suất lịch trình (Schedule Performance Index - SPI) trong EVM là gì?
+
+— Bỏ qua
+A.
+$SPI = \frac{EV}{PV}$
+Đáp án đúng
+B.
+$SPI = \frac{EV}{AC}$
+C.
+$SPI = \frac{PV}{EV}$
+D.
+$SPI = \frac{AC}{PV}$
+18
+Giá trị chỉ số hiệu suất chi phí $CPI = 1$ phản ánh trạng thái lý tưởng nào của dự án?
+
+— Bỏ qua
+A.
+Dự án hoàn thành sớm hơn lịch trình kế hoạch ban đầu 50%.
+B.
+Chi phí thực tế chi ra bằng đúng với giá trị công việc đạt được (Chi tiêu đúng ngân sách).
+Đáp án đúng
+C.
+Dự án đã tiêu hết sạch toàn bộ quỹ dự phòng quản lý của nhà tài trợ.
+D.
+Lập trình viên không phát sinh bất kỳ lỗi sai nào trong mã nguồn.
+19
+Khi chỉ số hiệu suất lịch trình $SPI > 1$, điều này có ý nghĩa gì về mặt tiến độ thời gian?
+
+— Bỏ qua
+A.
+Dự án đang thực hiện nhanh hơn lịch trình kế hoạch dự kiến (Ahead of schedule).
+Đáp án đúng
+B.
+Dự án đang bị chậm tiến độ nghiêm trọng so với đường cơ sở.
+C.
+Chi phí thực tế tiêu tốn đang cao hơn giá trị kiếm được.
+D.
+Dự án bắt buộc phải áp dụng kỹ thuật san bằng tài nguyên.
+20
+Giả sử một dự án có $EV = 10.000\ USD$, $AC = 12.000\ USD$ và $PV = 11.000\ USD$. Hãy tính toán giá trị CV và SPI của dự án này?
+
+— Bỏ qua
+A.
+$CV = 2.000\ USD;\ SPI = 1.2$
+B.
+$CV = -1.000\ USD;\ SPI = 0.83$
+C.
+$CV = -2.000\ USD;\ SPI = 0.91$
+Đáp án đúng
+D.
+$CV = 1.000\ USD;\ SPI = 1.1$
+21
+Một dự án sử dụng EVM để rà soát có các số liệu: $EV = 15.000\ USD$, $PV = 20.000\ USD$, $AC = 18.000\ USD$. Hãy xác định trạng thái tổng thể của dự án?
+
+— Bỏ qua
+A.
+Chạy nhanh hơn tiến độ và tiết kiệm chi phí ngân sách.
+B.
+Chậm tiến độ và vượt ngân sách chi phí.
+Đáp án đúng
+C.
+Chậm tiến độ nhưng tiết kiệm được ngân sách chi phí.
+D.
+Chạy nhanh hơn tiến độ nhưng vượt ngân sách chi phí.
+22
+Quy trình Quản lý chi phí dự án bao gồm các bước chính nào dưới đây theo trình tự chuẩn?
+
+— Bỏ qua
+A.
+Lập kế hoạch quản lý chi phí -> Ước tính chi phí -> Xác định ngân sách -> Kiểm soát chi phí.
+Đáp án đúng
+B.
+Xác định ngân sách -> Ước tính chi phí -> Lập kế hoạch quản lý chi phí -> Kiểm soát chi phí.
+C.
+Kiểm soát chi phí -> Ước tính chi phí -> Xác định ngân sách -> Đóng dự án.
+D.
+Ước tính chi phí -> Lập kế hoạch quản lý chi phí -> Kiểm soát chi phí -> Đóng hợp đồng.
+23
+Trong quản lý chi phí, "Chi phí chất lượng" (Cost of Quality - COQ) bao gồm các loại chi phí nào?
+
+— Bỏ qua
+A.
+Chi phí mua phần cứng máy tính văn phòng cho nhân viên.
+B.
+Chi phí phòng ngừa, chi phí kiểm định, chi phí sai sót nội bộ và chi phí sai sót bên ngoài.
+Đáp án đúng
+C.
+Chi phí làm thêm giờ và chi phí đi lại của Giám đốc dự án.
+D.
+Mức bồi thường thiệt hại tài chính khi dự án bị hủy bỏ giữa chừng.
+24
+Ví dụ nào sau đây đại diện cho "Chi phí sai sót bên ngoài" (External Failure Cost) trong dự án phần mềm?
+
+— Bỏ qua
+A.
+Chi phí thuê tester chạy thử nghiệm hệ thống trước khi Go-live.
+B.
+Chi phí cho lập trình viên ngồi sửa bug tìm thấy trong khâu Unit Test.
+C.
+Chi phí bảo hành, xử lý khiếu nại và sửa lỗi hệ thống sau khi sản phẩm đã bàn giao cho khách hàng sử dụng.
+Đáp án đúng
+D.
+Chi phí mua bản quyền phần mềm quản lý dự án Jira cho doanh nghiệp.
+25
+Sự khác biệt cơ bản giữa "Chi phí cố định" (Fixed Cost) và "Chi phí biến đổi" (Variable Cost) là gì?
+
+— Bỏ qua
+A.
+Chi phí cố định không thay đổi theo quy mô/sản lượng công việc; Chi phí biến đổi thay đổi trực tiếp theo khối lượng công việc hoặc số lượng nhân sự tham gia.
+Đáp án đúng
+B.
+Chi phí biến đổi do khách hàng trả, chi phí cố định do nhà tài trợ tự chi.
+C.
+Chi phí cố định luôn có giá trị nhỏ hơn chi phí biến đổi trong mọi dự án.
+D.
+Hai loại chi phí này hoàn toàn giống nhau về mặt cách thức phân bổ baseline.
+26
+Loại chi phí nào bao gồm cả thành phần cố định lẫn thành phần biến đổi (ví dụ: chi phí thuê máy chủ đám mây có mức sàn cố định cộng thêm chi phí theo lưu lượng sử dụng thực tế)?
+
+— Bỏ qua
+A.
+Chi phí trực tiếp cơ sở.
+B.
+Chi phí gián tiếp hành chính.
+C.
+Chi phí hỗn hợp (Semi-variable / Mixed Cost).
+Đáp án đúng
+D.
+Chi phí chìm (Sunk Cost).
+27
+Khái niệm "Lập kế hoạch quản lý chi phí" (Plan Cost Management) được hiểu là gì?
+
+— Bỏ qua
+A.
+Quy trình thiết lập các chính sách, thủ tục và tài liệu hướng dẫn cách thức lập kế hoạch, quản lý, chi tiêu và kiểm soát chi phí dự án.
+Đáp án đúng
+B.
+Hoạt động đếm số lượng dòng code viết được để tính tiền thưởng cho nhân viên.
+C.
+Quy trình ép buộc các nhà cung cấp phải giảm giá thiết bị xuống mức thấp nhất.
+D.
+Hoạt động ký biên bản thanh lý hợp đồng tài chính cuối cùng của dự án.
+28
+Một dự án có thể hoàn thành các hạng mục công việc tốt hơn và nhanh hơn kế hoạch ban đầu nhưng vẫn bị vượt ngân sách không?
+
+— Bỏ qua
+A.
+Không thể, vì tiến độ nhanh luôn đi kèm với việc tiết kiệm chi phí tối đa.
+B.
+Có thể, nếu để đạt được tiến độ nhanh đó, PM đã phải đổ thêm quá nhiều nguồn lực đắt đỏ, làm tăng ca liên tục (Crashing tốn kém).
+Đáp án đúng
+C.
+Không thể, vì mô hình EVM quy định chỉ số SPI và CPI luôn biến động cùng chiều.
+D.
+Có thể, nhưng chỉ xảy ra khi cơ cấu tổ chức của doanh nghiệp là cơ cấu chức năng.
+29
+Khi một dự án bị vượt chi phí nghiêm trọng so với kế hoạch cơ sở ($CPI < 0.8$), hành động nào dưới đây là hợp lý nhất mà PM nên cân nhắc?
+
+— Bỏ qua
+A.
+Phân tích nguyên nhân gốc rễ, rà soát lãng phí, tối ưu hóa nguồn lực hoặc thương lượng cắt giảm các phạm vi không cốt lõi.
+Đáp án đúng
+B.
+Tự ý rút tiền từ quỹ lương của nhân viên để bù đắp phần thiếu hụt tài chính.
+C.
+Im lặng và không báo cáo tình hình tài chính thực tế cho nhà tài trợ.
+D.
+Yêu cầu lập trình viên viết code miễn phí không tính giờ làm việc.
+30
+Điểm khác biệt cốt lõi giữa "Ước tính chi phí" (Cost Estimating) và "Dự toán ngân sách" (Cost Budgeting) là gì?
+
+— Bỏ qua
+A.
+Ước tính chi phí do khách hàng làm, dự toán ngân sách do nhà tài trợ làm.
+B.
+Ước tính chi phí tính toán số tiền cần cho từng công việc riêng lẻ; Dự toán ngân sách cộng tổng các ước tính cộng thêm quỹ dự phòng để tạo ra đường cơ sở chi phí.
+Đáp án đúng
+C.
+Dự toán ngân sách được thực hiện trước khi hoạt động ước tính chi phí bắt đầu.
+D.
+Hai khái niệm này hoàn toàn đồng nghĩa và dùng chung một biểu mẫu Excel.
+31
+Yếu tố nào sau đây ảnh hưởng lớn nhất và trực tiếp nhất đến chi phí lao động (Labor Cost) trong một dự án phát triển phần mềm?
+
+— Bỏ qua
+A.
+Giá cả biến động của thị trường bất động sản văn phòng cho thuê.
+B.
+Mức độ khan hiếm trình độ chuyên môn của kỹ sư, số giờ công nỗ lực thực tế và tỷ lệ biến động nhân sự (Turnover rate).
+Đáp án đúng
+C.
+Chi phí mua sắm giấy in ấn tài liệu hướng dẫn kỹ thuật.
+D.
+Tốc độ đường truyền mạng Internet cáp quang của tòa nhà làm việc.
+32
+Tại sao việc điều chỉnh ngân sách dự án (Budget Revision) lại là việc cần thiết trong một số tình huống thực tế?
+
+— Bỏ qua
+A.
+Nhằm mục đích thay đổi mức lương thưởng cá nhân của Giám đốc dự án hằng tuần.
+B.
+Khi phạm vi dự án có thay đổi lớn được phê duyệt, phát sinh rủi ro bất khả kháng hoặc biến động kinh tế vĩ mô nghiêm trọng (như lạm phát, tỷ giá).
+Đáp án đúng
+C.
+Để giúp PM không phải thực hiện quy trình kiểm soát thay đổi tích hợp.
+D.
+Nhằm mục đích sa thải toàn bộ đội ngũ nhân viên kiểm thử phần mềm.
+33
+"Đường găng" (Critical Path) đóng vai trò gì khi PM cần tối ưu hóa chi phí và thời gian dự án?
+
+— Bỏ qua
+A.
+Giúp PM biết chính xác cần đầu tư thêm tài nguyên vào công việc nào để rút ngắn tiến độ hiệu quả nhất mà không lãng phí chi phí vào việc vô ích.
+Đáp án đúng
+B.
+Giúp tự động giảm chi phí trực tiếp của dự án xuống mức tối thiểu.
+C.
+Đường găng chỉ chứa các thông tin về dòng tiền tài chính của nhà tài trợ.
+D.
+Đường găng giúp loại bỏ hoàn toàn quy trình xây dựng cấu trúc WBS.
+34
+Biểu đồ Gantt hỗ trợ khâu quản lý chi phí dự án như thế nào trong thực tế?
+
+— Bỏ qua
+A.
+Tự động tính toán lương thưởng hằng tháng cho lập trình viên.
+B.
+Thể hiện thời điểm bắt đầu và kết thúc của các hoạt động, giúp PM lập lịch phân bổ dòng tiền chi tiêu (Cash flow layout) phù hợp theo thời gian.
+Đáp án đúng
+C.
+Thay thế hoàn toàn cho việc tính toán các chỉ số CV và SV của EVM.
+D.
+Dùng để lưu trữ danh sách các mật khẩu đăng nhập hệ thống của khách hàng.
+35
+Sự khác biệt cơ bản về độ chính xác giữa "Ước tính tương tự" (Analogous Estimating) và "Ước tính từ dưới lên" (Bottom-up Estimating) là gì?
+
+— Bỏ qua
+A.
+Ước tính tương tự thực hiện nhanh, tốn ít chi phí nhưng độ chính xác thấp; Ước tính từ dưới lên tốn nhiều thời gian, công sức nhưng độ chính xác rất cao.
+Đáp án đúng
+B.
+Ước tính tương tự có độ chính xác cao hơn rất nhiều so với ước tính từ dưới lên.
+C.
+Ước tính từ dưới lên chỉ dựa trên ý kiến cảm tính chủ quan của một mình PM.
+D.
+Độ chính xác của hai kỹ thuật này hoàn toàn ngang bằng nhau trong mọi bối cảnh.
+36
+Tại sao quản lý chi phí dự án bắt buộc phải tích hợp chặt chẽ cả ba yếu tố: Phạm vi, Thời gian và Chi phí?
+
+— Bỏ qua
+A.
+Để PM có lý do chính đáng để xin thêm tiền tài trợ từ ban giám đốc công ty.
+B.
+Vì bất kỳ sự thay đổi nào ở một yếu tố (ví dụ: mở rộng phạm vi hoặc kéo dài thời gian) đều trực tiếp làm thay đổi nhu cầu tài chính và chi phí của dự án.
+Đáp án đúng
+C.
+Nhằm mục đích loại bỏ hoàn toàn vai trò giám sát của Hội đồng kiểm soát thay đổi.
+D.
+Vì đây là quy định bắt buộc phải tuân theo để hệ thống phần mềm không phát sinh lỗi.
+37
+Trong EVM, tại sao CPI và SPI lại được coi là hai chỉ số quan trọng và quyền lực nhất đối với một nhà quản lý?
+
+— Bỏ qua
+A.
+Vì chúng phản ánh chính xác hiệu suất hiệu quả sử dụng tiền bạc và thời gian của dự án, đồng thời dùng để dự báo chi phí khi kết thúc dự án (EAC).
+Đáp án đúng
+B.
+Vì chúng tự động phê duyệt mọi yêu cầu thay đổi phạm vi từ phía khách hàng.
+C.
+Vì chúng giúp doanh nghiệp không cần phải lập kế hoạch quản lý rủi ro tài chính.
+D.
+Vì hai chỉ số này quy định mức tiền thưởng cuối năm của các lập trình viên.
+38
+Khi nào nhà quản lý dự án nên áp dụng kỹ thuật PERT (Ước tính 3 điểm) để ước tính chi phí cho một hạng mục công việc?
+
+— Bỏ qua
+A.
+Khi công việc đó đã quá quen thuộc và có dữ liệu chi phí chính xác tuyệt đối.
+B.
+Khi hạng mục công việc đó chứa đựng nhiều yếu tố bất định, chưa từng làm trước đây và cần tính toán chi phí dựa trên các kịch bản rủi ro.
+Đáp án đúng
+C.
+Khi muốn hoàn thành khâu lập dự toán chi phí trong vòng 2 phút.
+D.
+Khi khách hàng yêu cầu ép giá hạng mục xuống mức thấp nhất có thể.
+39
+Làm thế nào để nhà quản lý phân tích chi phí thực tế AC nhằm cải thiện hiệu quả chi tiêu cho các giai đoạn sau của dự án?
+
+— Bỏ qua
+A.
+Chỉ nhìn vào tổng số tiền đã tiêu và sa thải những nhân sự có mức lương cao.
+B.
+So sánh AC với EV để tìm ra các hạng mục công việc đang chạy kém hiệu quả (lãng phí), từ đó điều chỉnh quy trình làm việc hoặc phân bổ lại tài nguyên.
+Đáp án đúng
+C.
+Tự động chuyển toàn bộ chi phí trực tiếp của dự án sang danh mục chi phí chìm.
+D.
+Yêu cầu kế toán dừng việc cập nhật nhật ký chi tiêu hằng tuần để giảm bớt giấy tờ.
+40
+Tại sao chi phí dự án trực tiếp (Direct Cost) và chi phí gián tiếp (Indirect Cost) phải được phân biệt rõ ràng trong sổ sách kế toán dự án?
+
+— Bỏ qua
+A.
+Để tính toán chính xác giá trị sinh lời của dự án, vì chi phí trực tiếp gắn liền với công việc dự án; chi phí gián tiếp được phân bổ chung từ hoạt động của toàn công ty.
+Đáp án đúng
+B.
+Chi phí trực tiếp do PM trả, chi phí gián tiếp do lập trình viên tự bỏ tiền túi ra chi.
+C.
+Nhằm giúp doanh nghiệp trốn tránh các nghĩa vụ đóng thuế đối với nhà nước.
+D.
+Vì chi phí gián tiếp không tiêu tốn bất kỳ nguồn lực tài chính thực tế nào của tổ chức.
+41
+Vai trò của "Thông tin lịch sử" (Historical Information) trong việc lập dự toán chi phí dự án được hiểu như thế nào?
+
+— Bỏ qua
+A.
+Giúp PM biết được lịch sử ngày thành lập của công ty phía đối tác kinh doanh.
+B.
+Cung cấp dữ liệu thực tế về chi phí, năng suất và sai số của các dự án tương tự trước đây, làm căn cứ đối chiếu để nâng cao độ chính xác cho dự án hiện tại.
+Đáp án đúng
+C.
+Là tài liệu ghi lại tiểu sử cá nhân của tất cả các nhà tài trợ dự án từ trước đến nay.
+D.
+Thông tin lịch sử hoàn toàn vô giá trị và gây nhiễu loạn quy trình lập ngân sách.
+42
+Công cụ phần mềm quản lý chi phí dự án (như các module tài chính trong MS Project hoặc phần mềm ERP) mang lại lợi ích gì cho PM?
+
+— Bỏ qua
+A.
+Tự động thay mặt PM đi ký kết hợp đồng kinh tế với các nhà cung cấp bên ngoài.
+B.
+Tự động hóa việc tổng hợp chi phí, tính toán nhanh chóng các chỉ số EVM (CV, SV, CPI, SPI) và vẽ biểu đồ xu hướng dòng tiền chính xác.
+Đáp án đúng
+C.
+Giúp loại bỏ hoàn toàn năng lực lãnh đạo và đàm phán thương lượng của con người.
+D.
+Đảm bảo dự án 100% không bao giờ gặp phải tình trạng vượt ngân sách tài chính.
+43
+Khái niệm "Quỹ dự phòng quản lý" (Management Reserve) trong dự án được thiết lập nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Dùng để chi trả lương làm thêm giờ hằng tuần cho Giám đốc dự án.
+B.
+Dành riêng cho các rủi ro hoàn toàn chưa biết trước ("Unknown-unknowns") nằm ngoài đường cơ sở chi phí, và cần sự phê duyệt của nhà tài trợ để sử dụng.
+Đáp án đúng
+C.
+Dùng để bồi thường thiệt hại khi lập trình viên làm hỏng thiết bị phần cứng của công ty.
+D.
+Để PM tự ý tăng quy mô văn phòng làm việc lên mức sang trọng hơn.
+44
+Thành phần "Quỹ dự phòng khẩn cấp" (Contingency Reserve) nằm trong Đường cơ sở chi phí được dùng cho đối tượng nào?
+
+— Bỏ qua
+A.
+Dành riêng cho các rủi ro đã được nhận diện và phân tích trước ("Known-unknowns"), do PM trực tiếp quản lý và sử dụng khi rủi ro xảy ra.
+Đáp án đúng
+B.
+Dành cho khách hàng tự ý rút tiền mặt ra tiêu xài cá nhân khi đi công tác.
+C.
+Dùng để tài trợ cho các dự án nghiên cứu và phát triển công nghệ lõi khác của công ty.
+D.
+Quỹ này chỉ được sử dụng sau khi dự án đã đóng lại thành công hoàn toàn.
+45
+Điều gì xảy ra nếu tại ngày rà soát dự án, chỉ số hiệu suất chi phí đạt giá trị $CPI = 1.2$?
+
+— Bỏ qua
+A.
+Dự án đang tiêu tốn chi phí vượt quá ngân sách kế hoạch ban đầu 20%.
+B.
+Dự án đang sử dụng chi phí cực kỳ hiệu quả, cứ chi ra 1 USD thực tế thì thu về được giá trị công việc tương đương 1.2 USD.
+Đáp án đúng
+C.
+Dự án đang bị chậm tiến độ lịch trình thời gian nghiêm trọng khoảng 20%.
+D.
+Toàn bộ nguồn lực nhân sự của dự án đang rơi vào trạng thái kiệt sức.
+46
+Tổng ngân sách dự kiến được phê duyệt cho toàn bộ dự án từ lúc khởi động đến khi kết thúc (không bao gồm quỹ dự phòng quản lý) được ký hiệu là gì trong EVM?
+
+— Bỏ qua
+A.
+EAC (Estimate at Completion).
+B.
+ETC (Estimate to Complete).
+C.
+BAC (Budget at Completion).
+Đáp án đúng
+D.
+VAC (Variance at Completion).
+47
+Khi một dự án đang bị vượt ngân sách chi phí thực tế so với kế hoạch, hành động nào dưới đây là SAI QUY TRÌNH mà PM tuyệt đối phải tránh?
+
+— Bỏ qua
+A.
+Tổ chức họp nhóm phát triển để tìm kiếm các giải pháp tối ưu hóa kiến trúc kỹ thuật.
+B.
+Rà soát lại hợp đồng kinh tế và thương lượng với các nhà cung cấp bên ngoài.
+C.
+Tự ý cắt xén, bỏ qua các quy trình kiểm thử hệ thống cốt lõi để giảm bớt chi phí nhân lực mà không báo cáo.
+Đáp án đúng
+D.
+Trình bày trung thực trạng thái tài chính lên Nhà tài trợ để xin ý kiến chỉ đạo.
+48
+Sự khác biệt giữa "Chi phí trực tiếp" (Direct Cost) và "Chi phí chìm" (Sunk Cost) trong quản lý dự án là gì?
+
+— Bỏ qua
+A.
+Chi phí trực tiếp chi trả cho các hoạt động mang lại giá trị hiện tại của dự án; Chi phí chìm là những chi phí đã chi ra trong quá khứ và không được cân nhắc khi ra quyết định đi tiếp hay dừng lại.
+Đáp án đúng
+B.
+Chi phí chìm do khách hàng gánh chịu hoàn toàn, chi phí trực tiếp do PM tự chi trả.
+C.
+Chi phí trực tiếp có thể dễ dàng đòi lại tiền mặt từ phía nhà nước khi dự án thất bại.
+D.
+Hai loại chi phí này hoàn toàn đồng nghĩa và có cách thức định khoản giống hệt nhau.
+49
+Trong mô hình quản lý dự án tích hợp, đường cơ sở chi phí (Cost Baseline) được tổng hợp trực tiếp từ nguồn nào?
+
+— Bỏ qua
+A.
+Lấy ngẫu nhiên từ bảng báo giá của một nhà cung cấp thiết bị phần cứng nước ngoài.
+B.
+Từ việc cộng gộp chi phí ước tính của các công việc riêng lẻ, các gói công việc trong WBS cộng thêm quỹ dự phòng khẩn cấp (Contingency Reserve).
+Đáp án đúng
+C.
+Từ tổng doanh thu dự kiến của toàn bộ doanh nghiệp trong năm tài chính.
+D.
+Do khách hàng đơn phương ấn định một con số cố định trên hợp đồng kinh tế.
+50
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với việc Quản lý chi phí dự án là gì?
+
+— Bỏ qua
+A.
+Tìm cách tiêu hết sạch số tiền ngân sách càng nhanh càng tốt để chứng tỏ dự án đang chạy mạnh mẽ.
+B.
+Để mặc cho kế toán tự theo dõi dòng tiền và không cần quan tâm đến mối liên hệ với phạm vi hay tiến độ.
+C.
+Liên tục theo dõi các chỉ số EVM, kiểm soát chặt chẽ các yêu cầu thay đổi phạm vi và chủ động cân bằng hiệu suất chi tiêu với tiến độ và chất lượng sản phẩm.
+Đáp án đúng
+D.
+Ép buộc đội ngũ kỹ thuật phải làm việc với chi phí rẻ mạt nhất bất chấp chất lượng mã nguồn phần mềm bị hủy hoại.

@@ -1,0 +1,522 @@
+1
+Trong một dự án CNTT tiêu chuẩn, giai đoạn nào tập trung vào việc chuyển đổi tài liệu thiết kế hệ thống thành mã nguồn hoạt động được?
+
+✓ Đúng
+A.
+Giai đoạn Xác định yêu cầu (Requirements).
+B.
+Giai đoạn Thiết kế kiến trúc (Design).
+C.
+Giai đoạn Phát triển/Lập trình (Implementation/Coding).
+Đáp án đúng
+D.
+Giai đoạn Kiểm thử chấp nhận (UAT).
+2
+Xét về mặt tổng thể vòng đời dự án, nhóm quy trình nào thường chiếm tỷ trọng lớn nhất về cả mặt thời gian lẫn tài nguyên sử dụng?
+
+✗ Sai
+A.
+Nhóm quy trình Khởi động (Initiating).
+B.
+Nhóm quy trình Lập kế hoạch (Planning).
+Bạn chọn
+C.
+Nhóm quy trình Thực thi (Executing).
+Đáp án đúng
+D.
+Nhóm quy trình Kết thúc (Closing).
+3
+Tài liệu nào quy định mục tiêu cấp cao, chính thức bổ nhiệm Giám đốc dự án (PM) và cấp quyền lực hợp pháp để PM sử dụng tài nguyên của tổ chức?
+
+✗ Sai
+A.
+Kế hoạch quản lý dự án (Project Management Plan).
+Bạn chọn
+B.
+Điều lệ dự án (Project Charter).
+Đáp án đúng
+C.
+Cấu trúc phân rã công việc (WBS).
+D.
+Biên bản bàn giao sản phẩm (Deliverable Sign-off).
+4
+Vai trò cốt lõi của Điều lệ dự án trong giai đoạn khởi động là gì?
+
+✓ Đúng
+A.
+Tạo lập cam kết ban đầu, định hướng mục tiêu chiến lược và tạo cơ sở pháp lý để dự án chính thức bắt đầu.
+Đáp án đúng
+B.
+Liệt kê chi tiết từng dòng mã nguồn và thuật toán phần mềm sẽ sử dụng.
+C.
+Phân chia công việc đến từng giờ làm việc cho từng lập trình viên.
+D.
+Thay thế hoàn toàn cho kế hoạch quản lý chi phí và quản lý rủi ro sau này.
+5
+Cấu trúc phân rã công việc (WBS) được xây dựng dựa trên nguyên tắc nào dưới đây?
+
+✓ Đúng
+A.
+Phân chia ngẫu nhiên các nhiệm vụ theo sở thích của Giám đốc dự án.
+B.
+Chỉ liệt kê các công việc quản lý, bỏ qua các sản phẩm bàn giao kỹ thuật.
+C.
+Phân rã hướng sản phẩm bàn giao (Deliverable-oriented), chia nhỏ phạm vi dự án thành các thành phần từ lớn đến nhỏ và quản lý được.
+Đáp án đúng
+D.
+Phân rã dựa trên bảng lương và cấp bậc hành chính của nhân sự trong doanh nghiệp.
+6
+Quy tắc "100%" trong việc xây dựng WBS có ý nghĩa gì?
+
+— Bỏ qua
+A.
+Đội ngũ dự án phải cam kết đạt 100% điểm chất lượng kiểm thử trong tuần đầu tiên.
+B.
+WBS phải bao bao quát 100% toàn bộ phạm vi dự án và tất cả các sản phẩm bàn giao, không thừa và không thiếu công việc nào.
+Đáp án đúng
+C.
+Nhà tài trợ phải thanh toán trước 100% ngân sách trước khi lập WBS.
+D.
+Mỗi gói công việc trong WBS phải tốn chính xác 100 giờ để hoàn thành.
+7
+Mục đích chính của quy trình "Giám sát và Kiểm soát" (Monitoring and Controlling) là gì?
+
+— Bỏ qua
+A.
+Thay đổi mục tiêu dự án liên tục theo xu hướng công nghệ mới.
+B.
+Theo dõi, rà soát, điều chỉnh tiến độ thực tế và hiệu suất dự án so với các đường cơ sở (Baselines) nhằm phát hiện sớm các độ lệch để xử lý.
+Đáp án đúng
+C.
+Ép buộc nhân viên phải báo cáo công việc sau mỗi 30 phút.
+D.
+Viết lại toàn bộ Điều lệ dự án khi có rủi ro xảy ra.
+8
+Ví dụ nào sau đây thể hiện một hành động "Kiểm soát" (Controlling) cụ thể khi tiến độ dự án phần mềm bị chậm?
+
+— Bỏ qua
+A.
+Ngồi quan sát và ghi nhận tiến độ tiếp tục bị trễ hạn qua từng tuần.
+B.
+Phân tích nguyên nhân và quyết định bổ sung thêm nhân sự có kinh nghiệm hoặc cho team làm tăng ca để bù tiến độ (Crashing).
+Đáp án đúng
+C.
+Hủy bỏ dự án ngay lập tức mà không cần thông báo với nhà tài trợ.
+D.
+Yêu cầu khách hàng tự viết code để đẩy nhanh tiến độ bàn giao.
+9
+Tài liệu lập kế hoạch dự án hỗ trợ Giám đốc dự án (PM) đánh giá hiệu suất bằng cách nào?
+
+— Bỏ qua
+A.
+Nó tự động thực hiện việc kiểm thử phần mềm thay cho kiểm thử viên.
+B.
+Cung cấp các đường cơ sở (Baselines) về Phạm vi, Thời gian, Chi phí để làm thước đo so sánh với kết quả thực tế.
+Đáp án đúng
+C.
+Nó chứa thông tin đánh giá năng lực cá nhân của các PM ở các công ty đối thủ.
+D.
+Nó giúp PM miễn trừ hoàn toàn trách nhiệm khi dự án thất bại.
+10
+Khi triển khai dự án phần mềm quốc tế, sự khác biệt về tiêu chuẩn kỹ thuật (ví dụ: chuẩn mã hóa dữ liệu, quy định bảo mật) có thể gây ra hậu quả gì?
+
+— Bỏ qua
+A.
+Làm tăng tinh thần đoàn kết giữa các kỹ sư ở các quốc gia khác nhau.
+B.
+Gây ra sự không tương thích hệ thống, làm chậm tiến độ bàn giao và tăng chi phí làm lại (Rework).
+Đáp án đúng
+C.
+Giúp dự án tự động hoàn thành sớm hơn lịch trình dự kiến.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình quản lý rủi ro.
+11
+Giải pháp nào tốt nhất để phòng ngừa xung đột tiêu chuẩn kỹ thuật trong các dự án quốc tế?
+
+— Bỏ qua
+A.
+Nghiên cứu kỹ lưỡng, thống nhất và quy định rõ ràng các tiêu chuẩn kỹ thuật áp dụng ngay trong Kế hoạch quản lý dự án ban đầu.
+Đáp án đúng
+B.
+Cho phép mỗi nhóm quốc gia tự làm theo tiêu chuẩn riêng của họ rồi ghép lại sau.
+C.
+Không sử dụng bất kỳ tiêu chuẩn kỹ thuật nào để đảm bảo tính tự do sáng tạo.
+D.
+Yêu cầu nhà tài trợ thay đổi toàn bộ luật pháp của các quốc gia tham gia dự án.
+12
+Quan điểm nào sau đây là ĐÚNG về quy trình "Giám sát và Kiểm soát"?
+
+— Bỏ qua
+A.
+Quy trình này chỉ cần thực hiện một lần duy nhất vào ngày đóng dự án.
+B.
+Quy trình này chỉ áp dụng trong giai đoạn Thực thi công việc kỹ thuật.
+C.
+Quy trình này diễn ra liên tục, xuyên suốt từ khi khởi động cho đến khi kết thúc dự án.
+Đáp án đúng
+D.
+Quy trình này là trách nhiệm độc quyền của khách hàng, PM không cần tham gia.
+13
+Theo PMBOK, 49 quy trình quản lý dự án được phân chia thành bao nhiêu nhóm tiến trình (Process Groups)?
+
+— Bỏ qua
+A.
+3 nhóm tiến trình.
+B.
+4 nhóm tiến trình.
+C.
+5 nhóm tiến trình.
+Đáp án đúng
+D.
+10 nhóm tiến trình.
+14
+Nhóm tiến trình nào đóng vai trò thiết lập ranh giới cho dự án hoặc một giai đoạn mới, giúp tổ chức xác định xem dự án có nên được tiếp tục triển khai hay không?
+
+— Bỏ qua
+A.
+Nhóm tiến trình Khởi động (Initiating).
+Đáp án đúng
+B.
+Nhóm tiến trình Hoạch định (Planning).
+C.
+Nhóm tiến trình Thực thi (Executing).
+D.
+Nhóm tiến trình Kết thúc (Closing).
+15
+Trong giai đoạn khởi động, làm thế nào để PM đảm bảo sự đồng thuận và hiểu rõ mục tiêu của các thành viên chủ chốt trong đội ngũ?
+
+— Bỏ qua
+A.
+Gửi email thông báo và không cho phép bất kỳ ai phản hồi hay thảo luận.
+B.
+Tổ chức cuộc họp khởi động (Kick-off meeting) để làm rõ mục tiêu, vai trò, trách nhiệm và cùng thảo luận về định hướng dự án.
+Đáp án đúng
+C.
+Ép buộc các thành viên ký cam kết phạt tiền nếu làm trái ý PM.
+D.
+Giữ bí mật về mục tiêu dự án cho đến khi bắt đầu viết code.
+16
+Tài liệu nào là công cụ tối quan trọng giúp PM kiểm soát hiện tượng bùng phát phạm vi (Scope Creep)?
+
+— Bỏ qua
+A.
+Nhật ký rủi ro (Risk Register).
+B.
+Bản mô tả cấu trúc tổ chức (Org Chart).
+C.
+Kế hoạch quản lý phạm vi và Đường cơ sở phạm vi (Scope Baseline - bao gồm WBS và Từ điển WBS).
+Đáp án đúng
+D.
+Báo cáo tài chính của doanh nghiệp.
+17
+Để xử lý một yêu cầu thay đổi phạm vi từ khách hàng nhằm tránh bùng phát phạm vi, PM nên làm gì?
+
+— Bỏ qua
+A.
+Đưa yêu cầu vào quy trình Kiểm soát thay đổi chính thức (Change Control Process) để đánh giá tác động trước khi phê duyệt.
+Đáp án đúng
+B.
+Từ chối ngay lập tức mọi yêu cầu để bảo vệ kế hoạch ban đầu.
+C.
+Đồng ý ngay lập tức và yêu cầu lập trình viên làm thêm giờ để kịp tiến độ.
+D.
+Yêu cầu nhà tài trợ sa thải đại diện khách hàng đó.
+18
+Hoạt động nào dưới đây KHÔNG thuộc về quy trình "Kết thúc dự án hoặc giai đoạn"?
+
+— Bỏ qua
+A.
+Tổ chức nghiệm thu và ký biên bản bàn giao sản phẩm cuối cùng với khách hàng.
+B.
+Thu thập bài học kinh nghiệm (Lessons Learned) và giải tán/luân chuyển đội ngũ dự án.
+C.
+Lưu trữ toàn bộ hồ sơ, tài liệu và đóng các tài khoản tài chính của dự án.
+D.
+Tiến hành phân rã công việc thành cấu trúc WBS và lập lịch trình tiến độ.
+Đáp án đúng
+19
+Tại sao nhóm tiến trình "Thực thi" (Executing) lại có vai trò quyết định đến việc hoàn thành mục tiêu dự án?
+
+— Bỏ qua
+A.
+Vì đây là giai đoạn PM thực hiện việc phê duyệt Điều lệ dự án.
+B.
+Vì đây là giai đoạn hiện thực hóa các kế hoạch trên giấy tờ thành các sản phẩm, dịch vụ cụ thể thông qua việc triển khai các hoạt động kỹ thuật.
+Đáp án đúng
+C.
+Vì giai đoạn này không phát sinh bất kỳ rủi ro hay chi phí nào.
+D.
+Vì đây là giai đoạn duy nhất có sự tham gia của nhà tài trợ dự án.
+20
+Vai trò chính của Trưởng ban quản lý dự án (PMO Director / PM) trong khâu lập kế hoạch là gì?
+
+— Bỏ qua
+A.
+Trực tiếp ngồi viết từng dòng mã nguồn thay cho các lập trình viên.
+B.
+Định hướng chiến lược, điều phối tài nguyên, phê duyệt các kế hoạch thành phần và đảm bảo tính đồng bộ của toàn bộ kế hoạch dự án.
+Đáp án đúng
+C.
+Thay mặt khách hàng ký nghiệm thu sản phẩm của chính mình làm ra.
+D.
+Đảm bảo dự án không sử dụng bất kỳ quy trình kiểm soát thay đổi nào.
+21
+Nhược điểm lớn nhất của nhóm tiến trình "Hoạch định" (Planning) nếu không được quản lý tốt là gì?
+
+— Bỏ qua
+A.
+Có thể dẫn đến hiện tượng "Tê liệt vì phân tích" (Analysis Paralysis) - sa đà vào lập kế hoạch quá chi tiết làm trễ cơ hội bắt đầu thực hiện.
+Đáp án đúng
+B.
+Gây lãng phí phần lớn ngân sách mua sắm thiết bị phần cứng của dự án.
+C.
+Làm giảm hoàn toàn quyền lực hợp pháp của Giám đốc dự án.
+D.
+Ép buộc dự án phải kết thúc sớm mà không có sản phẩm bàn giao.
+22
+Khi lập kế hoạch quản lý rủi ro cho một dự án CNTT, yếu tố nào dưới đây cần được PM cân nhắc kỹ lưỡng nhất?
+
+— Bỏ qua
+A.
+Vị trí đặt văn phòng làm việc của các nhà tài trợ dự án.
+B.
+Tính phức tạp của công nghệ mới, sự biến động nhân sự và khả năng mơ hồ về yêu cầu của khách hàng.
+Đáp án đúng
+C.
+Màu sắc phong thủy của logo sản phẩm phần mềm.
+D.
+Số lượng trang giấy in ấn tài liệu hướng dẫn sử dụng.
+23
+Khi phát hiện tiến độ thực tế bị lệch lạc (chậm hơn) so với lịch trình cơ sở, bước đầu tiên PM cần làm theo quy trình giám sát là gì?
+
+— Bỏ qua
+A.
+Tự ý thay đổi ngày kết thúc dự án trên hệ thống mà không báo cho ai.
+B.
+Sa thải ngay lập tức trưởng nhóm lập trình để cảnh cáo các thành viên khác.
+C.
+Phân tích nguyên nhân gốc rễ và mức độ ảnh hưởng của sự lệch lạc đối với đường găng (Critical Path).
+Đáp án đúng
+D.
+Chờ đợi đến cuối dự án để xem tiến độ có tự động nhanh lên không.
+24
+Mối quan hệ giữa "Lập kế hoạch phạm vi tổng thể" và "Cấu trúc chi tiết công việc (WBS)" là gì?
+
+— Bỏ qua
+A.
+Lập kế hoạch phạm vi được thực hiện sau khi WBS đã hoàn thành 100%.
+B.
+Kế hoạch phạm vi tổng thể đưa ra phương pháp luận và định hướng; WBS là công cụ cụ thể hóa định hướng đó thành các gói công việc chi tiết.
+Đáp án đúng
+C.
+WBS và lập kế hoạch phạm vi tổng thể hoàn toàn độc lập và không liên quan đến nhau.
+D.
+WBS là tài liệu do khách hàng viết, còn kế hoạch phạm vi do PM tự viết.
+25
+Điều gì xảy ra nếu các quy trình quản lý các vấn đề chưa được giải quyết (Unresolved Issues) bị tồn đọng kéo dài trong dự án?
+
+— Bỏ qua
+A.
+Giúp tăng uy tín của Giám đốc dự án đối với nhà tài trợ.
+B.
+Tích tụ thành rủi ro lớn, gây xung đột nội bộ, làm chậm tiến độ và có thể khiến dự án thất bại hoàn toàn.
+Đáp án đúng
+C.
+Làm giảm chi phí thực tế tiêu tốn của dự án xuống mức tối thiểu.
+D.
+Kích thích khả năng tự sửa lỗi của hệ thống phần mềm.
+26
+Hoạt động nào dưới đây là đặc trưng của quy trình "Hoạch định" (Planning)?
+
+— Bỏ qua
+A.
+Đóng các hợp đồng kinh tế với nhà cung cấp thiết bị mạng.
+B.
+Bàn giao mã nguồn cho đội vận hành bảo trì.
+C.
+Ước tính chi phí, thời gian và xác định các hoạt động cần thiết để đạt mục tiêu.
+Đáp án đúng
+D.
+Khảo sát mức độ hài lòng của khách hàng sau khi phần mềm đã chạy 6 tháng.
+27
+Thuật ngữ "Work Package" (Gói công việc) nằm ở vị trí nào trong sơ đồ hình cây WBS?
+
+— Bỏ qua
+A.
+Nằm ở tầng cao nhất, đại diện cho tên toàn bộ dự án.
+B.
+Nằm ở các nhánh trung gian, đại diện cho các giai đoạn của dự án.
+C.
+Nằm ở tầng thấp nhất của mỗi nhánh trong WBS.
+Đáp án đúng
+D.
+Không nằm trong cấu trúc WBS mà nằm ở tài liệu Điều lệ dự án.
+28
+"Từ điển WBS" (WBS Dictionary) được xây dựng nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Cung cấp thông tin chi tiết, ngữ cảnh và mô tả công việc cụ thể cho từng gói công việc trong WBS.
+Đáp án đúng
+B.
+Tra cứu các thuật ngữ tiếng Anh chuyên ngành công nghệ thông tin.
+C.
+Lưu trữ danh sách số điện thoại và email của các bên liên quan.
+D.
+Ghi lại lịch sử các lỗi (bugs) phát sinh trong quá trình viết code.
+29
+Ý nào sau đây mô tả đúng nhất về "Đường cơ sở tiến độ" (Schedule Baseline)?
+
+— Bỏ qua
+A.
+Là lịch trình làm việc hàng ngày do nhân viên tự thay đổi theo ý muốn.
+B.
+Là phiên bản lịch trình dự án đã được phê duyệt chính thức, chỉ có thể thay đổi thông qua quy trình kiểm soát thay đổi chính thức.
+Đáp án đúng
+C.
+Là tổng số thời gian mà khách hàng mong muốn dự án hoàn thành.
+D.
+Là danh mục các ngày nghỉ lễ theo quy định của nhà nước trong năm.
+30
+Một kế hoạch quản lý dự án tích hợp (Project Management Plan) hoàn chỉnh bao gồm những gì?
+
+— Bỏ qua
+A.
+Chỉ gồm biểu đồ Gantt mô tả tiến độ thời gian.
+B.
+Chỉ gồm bảng tính Excel mô tả chi phí nhân sự.
+C.
+Tập hợp các kế hoạch thành phần (Phạm vi, Thời gian, Chi phí, Chất lượng, Rủi ro, Truyền thông...) và các đường cơ sở.
+Đáp án đúng
+D.
+Chỉ chứa hợp đồng pháp lý ký kết giữa hai công ty.
+31
+Khi một dự án CNTT bị buộc phải dừng lại giữa chừng do nhà tài trợ cắt kinh phí, PM có cần thực hiện nhóm tiến trình Kết thúc (Closing) không?
+
+— Bỏ qua
+A.
+Không cần, vì dự án đã thất bại nên có thể giải tán team ngay lập tức.
+B.
+Có, vẫn phải thực hiện quy trình đóng dự án để lưu trữ dữ liệu hiện tại, thu thập bài học kinh nghiệm và bàn giao những phần đã làm.
+Đáp án đúng
+C.
+Không cần, việc đóng dự án chỉ áp dụng cho các dự án hoàn thành thành công.
+D.
+Chỉ thực hiện nếu khách hàng đồng ý bồi thường thiệt hại tài chính.
+32
+Ai là người có tiếng nói quyết định cuối cùng trong việc phê duyệt các thay đổi đối với "Kế hoạch quản lý dự án" sau khi nó đã được thiết lập đường cơ sở?
+
+— Bỏ qua
+A.
+Toàn bộ các lập trình viên trong đội ngũ phát triển.
+B.
+Nhân viên kiểm thử phần mềm (Tester).
+C.
+Hội đồng kiểm soát thay đổi (CCB - Change Control Board) hoặc Nhà tài trợ.
+Đáp án đúng
+D.
+Người quản lý dự án của công ty đối thủ cạnh tranh.
+33
+Trong quản lý dự án, sự khác biệt giữa "Vấn đề" (Issue) và "Rủi ro" (Risk) là gì?
+
+— Bỏ qua
+A.
+Rủi ro là sự kiện chưa xảy ra trong tương lai (có tính xác suất); Vấn đề là sự kiện đã và đang xảy ra ở hiện tại cần giải quyết.
+Đáp án đúng
+B.
+Rủi ro luôn mang lại tác động tốt, vấn đề luôn mang lại tác động xấu.
+C.
+Vấn đề do PM giải quyết, rủi ro do nhà tài trợ giải quyết hoàn toàn.
+D.
+Hai thuật ngữ này hoàn toàn đồng nghĩa và có thể thay thế cho nhau.
+34
+Công cụ nào dưới đây thường được sử dụng phổ biến nhất để hiển thị lịch trình tiến độ dự án dưới dạng thanh ngang trực quan?
+
+— Bỏ qua
+A.
+Sơ đồ xương cá (Ishikawa Diagram).
+B.
+Biểu đồ Gantt (Gantt Chart).
+Đáp án đúng
+C.
+Ma trận RACI (Responsibility Assignment Matrix).
+D.
+Biểu đồ Pareto (Pareto Chart).
+35
+Hoạt động "Ước tính thời gian hoạt động" (Activity Duration Estimating) nên được thực hiện bởi ai để đảm bảo tính chính xác nhất?
+
+— Bỏ qua
+A.
+Do một mình PM tự đưa ra con số dựa trên cảm tính cá nhân.
+B.
+Do các chuyên gia kỹ thuật hoặc chính những người trực tiếp thực hiện công việc đó ước tính.
+Đáp án đúng
+C.
+Do đại diện phòng nhân sự của doanh nghiệp quy định.
+D.
+Do khách hàng ấn định một cách ngẫu nhiên.
+36
+Tại sao việc lập kế hoạch quản lý truyền thông (Communication Management Plan) lại cần được thực hiện sớm?
+
+— Bỏ qua
+A.
+Để giúp PM quảng cáo phần mềm ra thị trường nhằm thu lợi nhuận sớm.
+B.
+Để xác định rõ ai cần thông tin gì, khi nào cần, nhận bằng cách nào và ai là người chịu trách nhiệm cung cấp nhằm tránh nhiễu thông tin.
+Đáp án đúng
+C.
+Nhằm mục đích hạn chế tối đa việc các thành viên trong nhóm nói chuyện với nhau.
+D.
+Để thay thế hoàn toàn cho việc viết các tài liệu đặc tả kỹ thuật SRS.
+37
+Yếu tố nào sau đây là đầu ra (Output) quan trọng nhất của nhóm tiến trình Khởi động (Initiating)?
+
+— Bỏ qua
+A.
+Cấu trúc phân rã công việc (WBS).
+B.
+Kế hoạch quản lý chất lượng (Quality Management Plan).
+C.
+Điều lệ dự án (Project Charter) và Bản đăng ký các bên liên quan (Stakeholder Register).
+Đáp án đúng
+D.
+Mã nguồn chạy thử của sản phẩm phần mềm (Prototype).
+38
+Lợi ích lớn nhất của việc áp dụng phương pháp lập kế hoạch cuốn chiếu (Rolling Wave Planning) là gì?
+
+— Bỏ qua
+A.
+Cho phép PM không cần lập bất kỳ kế hoạch nào cho đến khi dự án kết thúc.
+B.
+Cho phép lập kế hoạch chi tiết cho các công việc sắp diễn ra trong ngắn hạn và lập kế hoạch ở mức cao cho các công việc trong dài hạn.
+Đáp án đúng
+C.
+Đảm bảo chi phí thực tế của dự án luôn thấp hơn 50% so với dự toán.
+D.
+Giúp loại bỏ hoàn toàn vai trò giám sát của nhà tài trợ dự án.
+39
+Khi xây dựng các gói công việc trong WBS, việc đặt tên các gói công việc nên tuân theo định dạng nào để rõ ràng về mặt sản phẩm bàn giao?
+
+— Bỏ qua
+A.
+Sử dụng các trạng thái tính từ mô tả cảm xúc của đội ngũ phát triển.
+B.
+Chỉ sử dụng các động từ hành động chung chung không có túc từ.
+C.
+Sử dụng danh từ hoặc cụm danh từ gắn liền với kết quả/sản phẩm cụ thể (ví dụ: "Tài liệu thiết kế DB", "Module thanh toán").
+Đáp án đúng
+D.
+Sử dụng tên riêng của người chịu trách nhiệm thực hiện công việc đó.
+40
+Việc một dự án CNTT bỏ qua hoàn toàn nhóm tiến trình Lập kế hoạch (Planning) và tiến thẳng vào Thực thi (Executing) sẽ dẫn đến rủi ro gì?
+
+— Bỏ qua
+A.
+Dự án sẽ tiết kiệm được 100% chi phí quản lý vận hành.
+B.
+Sản phẩm làm ra chắc chắn sẽ không có bất kỳ lỗi kỹ thuật nào.
+C.
+Gây mất phương hướng, lãng phí nguồn lực, dễ bùng phát phạm vi và tỷ lệ thất bại của dự án cực kỳ cao.
+Đáp án đúng
+D.
+Giúp khách hàng hài lòng tuyệt đối vì thấy lập trình viên viết code ngay từ ngày đầu tiên.

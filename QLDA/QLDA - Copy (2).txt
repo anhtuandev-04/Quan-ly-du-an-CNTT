@@ -1,0 +1,651 @@
+1
+Nhược điểm lớn nhất của cơ cấu tổ chức hướng dự án (Projectized) là gì?
+
+✓ Đúng
+A.
+Người quản lý dự án không có quyền lực đối với ngân sách.
+B.
+Sự trùng lặp nguồn lực gây tốn kém chi phí và nhân sự dễ rơi vào trạng thái "vô gia cư" khi dự án kết thúc.
+Đáp án đúng
+C.
+Quy trình ra quyết định rất chậm do phải thông qua nhiều cấp trưởng phòng.
+D.
+Nhân sự luôn phải báo cáo trực tiếp cho hai sếp cùng một lúc.
+2
+Trong cơ cấu tổ chức nào, các thành viên trong đội ngũ dự án thường ngồi chung một phòng và người quản lý dự án có mức độ độc lập rất cao?
+
+✗ Sai
+A.
+Cơ cấu tổ chức chức năng (Functional).
+B.
+Cơ cấu tổ chức ma trận yếu (Weak Matrix).
+C.
+Cơ cấu tổ chức hướng dự án (Projectized).
+Đáp án đúng
+D.
+Cơ cấu tổ chức ma trận cân bằng (Balanced Matrix).
+Bạn chọn
+3
+Cơ cấu tổ chức nào dung hòa được ưu điểm của cả cơ cấu chức năng và cơ cấu hướng dự án?
+
+✓ Đúng
+A.
+Cơ cấu phân tán toàn cầu.
+B.
+Cơ cấu thứ bậc truyền thống.
+C.
+Cơ cấu tổ chức ma trận (Matrix).
+Đáp án đúng
+D.
+Cơ cấu tổ chức phẳng.
+4
+Tại sao cơ cấu tổ chức chức năng (Functional) lại được coi là loại hình cơ cấu tổ chức phổ biến nhất trong thực tế doanh nghiệp?
+
+✓ Đúng
+A.
+Vì nó tối ưu hóa hiệu suất của các dự án có tính thay đổi liên tục.
+B.
+Vì nó cho phép người quản lý dự án nắm toàn quyền kiểm soát nhân sự.
+C.
+Vì nó tận dụng tối đa thế mạnh chuyên môn hóa, dễ quản lý nhân sự theo hệ thống thứ bậc có sẵn và vận hành ổn định.
+Đáp án đúng
+D.
+Vì nó giảm thiểu tối đa các xung đột về nguồn lực giữa các dự án khác nhau.
+5
+Điểm khác biệt lớn nhất giữa ma trận mạnh (Strong Matrix) và ma trận yếu (Weak Matrix) là gì?
+
+✓ Đúng
+A.
+Trong ma trận mạnh, PM có toàn quyền quyết định cao hơn và làm việc chuyên trách; trong ma trận yếu, PM chỉ đóng vai trò điều phối viên và quyền lực nằm trong tay Trưởng phòng chức năng.
+Đáp án đúng
+B.
+Ma trận mạnh áp dụng cho dự án ít nhân sự, ma trận yếu áp dụng cho dự án nhiều nhân sự.
+C.
+Ma trận mạnh chỉ quản lý chi phí, còn ma trận yếu chỉ kiểm soát tiến độ.
+D.
+Ma trận mạnh không sử dụng nhân sự từ các phòng ban chuyên môn.
+6
+Khi "Bộ ba ràng buộc" (Phạm vi - Thời gian - Chi phí) bị tác động, yếu tố cốt lõi nào nằm ở tâm sơ đồ sẽ bị ảnh hưởng trực tiếp?
+
+— Bỏ qua
+A.
+Quản lý mua sắm.
+B.
+Cơ cấu tổ chức.
+C.
+Quản lý nhân sự.
+D.
+Chất lượng (Quality).
+Đáp án đúng
+7
+Nếu một doanh nghiệp muốn rút ngắn thời gian thực hiện dự án (Tăng tốc tiến độ), họ bắt buộc phải chấp nhận đánh đổi điều gì theo lý thuyết ba ràng buộc?
+
+— Bỏ qua
+A.
+Giảm bớt số lượng nhà tài trợ tham gia dự án.
+B.
+Tăng chi phí (thuê thêm người, làm tăng ca) hoặc cắt giảm phạm vi dự án.
+Đáp án đúng
+C.
+Chuyển đổi toàn bộ tổ chức sang cơ cấu chức năng.
+D.
+Loại bỏ hoàn toàn quy trình quản lý truyền thông.
+8
+Quản lý dự án theo chuẩn PMI bao gồm bao nhiêu lĩnh vực kiến thức (Knowledge Areas) chính?
+
+— Bỏ qua
+A.
+5 lĩnh vực kiến thức.
+B.
+7 lĩnh vực kiến thức.
+C.
+10 lĩnh vực kiến thức.
+Đáp án đúng
+D.
+12 lĩnh vực kiến thức.
+9
+Hoạt động lập lịch trình (Scheduling) thuộc lĩnh vực kiến thức nào và đóng vai trò gì?
+
+— Bỏ qua
+A.
+Thuộc Quản lý phạm vi; giúp phân rã công việc thành WBS.
+B.
+Thuộc Quản lý tích hợp; giúp kết nối các phòng ban với nhau.
+C.
+Thuộc Quản lý thời gian; giúp xác định thứ tự, thời hạn và mối quan hệ giữa các hoạt động để kiểm soát tiến độ.
+Đáp án đúng
+D.
+Thuộc Quản lý chi phí; giúp phân bổ dòng tiền cho dự án.
+10
+Điểm khác biệt cốt lõi giữa Quản lý chất lượng và Quản lý tích hợp trong dự án là gì?
+
+— Bỏ qua
+A.
+Quản lý chất lượng do khách hàng làm, quản lý tích hợp do nhà tài trợ làm.
+B.
+Quản lý chất lượng tập trung vào việc đáp ứng các tiêu chuẩn và yêu cầu của sản phẩm; Quản lý tích hợp tập trung vào việc điều phối, kết nối tất cả các quy trình và thành phần của dự án thành một khối thống nhất.
+Đáp án đúng
+C.
+Quản lý chất lượng chỉ thực hiện ở cuối dự án, quản lý tích hợp chỉ thực hiện ở đầu dự án.
+D.
+Hai lĩnh vực này thực chất là một và không có điểm khác biệt.
+11
+Các bước cơ bản để đảm bảo chất lượng của một sản phẩm giao nộp (Deliverable) trong dự án phần mềm bao gồm những gì?
+
+— Bỏ qua
+A.
+Viết mã nguồn thật nhanh, bỏ qua kiểm thử để kịp tiến độ, giao sản phẩm sớm cho khách hàng.
+B.
+Lập kế hoạch chất lượng, thực hiện đảm bảo chất lượng (QA) xuyên suốt và tiến hành kiểm soát chất lượng (QC) bằng kiểm thử trước khi bàn giao.
+Đáp án đúng
+C.
+Thay đổi phạm vi liên tục theo ý muốn cá nhân của lập trình viên.
+D.
+Chỉ tập trung vào việc tối ưu hóa chi phí mua sắm thiết bị phần cứng.
+12
+Thách thức lớn nhất của một Giám đốc dự án (PM) khi thực hiện "Quản lý tích hợp" là gì?
+
+— Bỏ qua
+A.
+Việc phải tự mình viết toàn bộ các đoạn mã nguồn phức tạp của dự án.
+B.
+Việc tính toán chính xác bảng lương hàng tháng cho nhân viên.
+C.
+Việc phải cân bằng giữa các mục tiêu xung đột của các bên liên quan và điều phối các nguồn lực khan hiếm giữa các lĩnh vực kiến thức.
+Đáp án đúng
+D.
+Việc ép buộc khách hàng không được đưa ra bất kỳ phản hồi nào.
+13
+Ai là người chịu trách nhiệm tối cao trong việc cung cấp nguồn tài chính, phê duyệt các thay đổi lớn và bảo vệ dự án ở cấp quản lý cao hơn?
+
+— Bỏ qua
+A.
+Nhà tài trợ dự án (Sponsor).
+Đáp án đúng
+B.
+Giám đốc dự án (Project Manager).
+C.
+Trưởng nhóm kiểm thử (QA/QC Lead).
+D.
+Đối tác kinh doanh (Business Partner).
+14
+Trách nhiệm của Nhà tài trợ (Sponsor) trong giai đoạn "Khởi động dự án" là gì?
+
+— Bỏ qua
+A.
+Tiến hành viết code và kiểm thử các tính năng của phần mềm.
+B.
+Xem xét tính khả thi về mặt kinh doanh, cung cấp ngân sách ban đầu và ký duyệt Điều lệ dự án (Project Charter).
+Đáp án đúng
+C.
+Tổ chức các cuộc họp hằng ngày (Daily meeting) với đội ngũ phát triển.
+D.
+Viết tài liệu hướng dẫn sử dụng chi tiết cho người dùng cuối.
+15
+Đối tượng nào sử dụng sản phẩm cuối cùng của dự án và đưa ra các yêu cầu về mặt tính năng trực tiếp cho đội ngũ phát triển?
+
+— Bỏ qua
+A.
+Nhà cung cấp (Vendor).
+B.
+Nhà tài trợ (Sponsor).
+C.
+Khách hàng hoặc Người sử dụng (Customer / End-user).
+Đáp án đúng
+D.
+Chuyên gia hỗ trợ (Support Specialist).
+16
+Vai trò của các "Đối tác kinh doanh" (Business Partners) trong một dự án CNTT được hiểu như thế nào?
+
+— Bỏ qua
+A.
+Là những người cạnh tranh trực tiếp và tìm cách phá hoại dự án.
+B.
+Là các cơ quan quản lý nhà nước đến kiểm tra tiến độ dự án.
+C.
+Là các công ty bên ngoài liên kết với tổ chức để cung cấp các kỹ năng đặc biệt hoặc chia sẻ rủi ro, lợi ích từ dự án.
+Đáp án đúng
+D.
+Là những lập trình viên làm việc bán thời gian trong đội ngũ dự án.
+17
+Trong việc đảm bảo chất lượng sản phẩm, sự tham gia của Đại diện khách hàng hoặc Người sử dụng có vai trò quyết định ở khâu nào?
+
+— Bỏ qua
+A.
+Khâu xác định đúng yêu cầu ban đầu và thực hiện kiểm thử chấp nhận (UAT) để xác nhận sản phẩm đáp ứng mong đợi thực tế.
+Đáp án đúng
+B.
+Khâu thiết kế kiến trúc cơ sở dữ liệu và hệ thống máy chủ mạng.
+C.
+Khâu phân chia công việc chi tiết cho từng lập trình viên trong WBS.
+D.
+Khâu tính toán chi phí và tiền thưởng cho đội ngũ dự án.
+18
+Khi lựa chọn "Nhà cung cấp" (Vendor/Supplier) cho dự án CNTT, yếu tố nào dưới đây cần được nhà quản lý cân nhắc kỹ lưỡng nhất?
+
+— Bỏ qua
+A.
+Chỉ chọn nhà cung cấp có văn phòng đặt gần công ty nhất bất kể năng lực.
+B.
+Chọn nhà cung cấp có mức giá đắt nhất vì quan niệm "tiền nào của nấy".
+C.
+Năng lực kỹ thuật, uy tín lịch sử giao hàng, khả năng hỗ trợ sau bán hàng và sự hợp lý về chi phí.
+Đáp án đúng
+D.
+Số lượng nhân sự tổng thể của nhà cung cấp đó trên toàn cầu.
+19
+Nhân viên dự án (Project Team Members) là những người chịu trách nhiệm chính trong hoạt động nào?
+
+— Bỏ qua
+A.
+Ký duyệt ngân sách dự án và đàm phán hợp đồng với khách hàng.
+B.
+Thực hiện các công việc kỹ thuật cụ thể (lập trình, thiết kế, kiểm thử) để tạo ra các sản phẩm bàn giao theo kế hoạch.
+Đáp án đúng
+C.
+Phê duyệt hoặc từ chối các yêu cầu thay đổi phạm vi tích hợp.
+D.
+Thay mặt tổ chức chịu trách nhiệm pháp lý trước pháp luật về dự án.
+20
+Vai trò của "Chuyên gia hỗ trợ" (như chuyên gia pháp lý, chuyên gia tài chính) trong giai đoạn lập kế hoạch dự án là gì?
+
+— Bỏ qua
+A.
+Thay thế hoàn toàn vai trò điều hành hằng ngày của Giám đốc dự án.
+B.
+Cung cấp kiến thức chuyên sâu về các ràng buộc pháp lý, hợp đồng hoặc quy định tài chính mà PM không có chuyên môn sâu.
+Đáp án đúng
+C.
+Trực tiếp viết mã nguồn cho các tính năng bảo mật của phần mềm.
+D.
+Ký biên bản nghiệm thu sản phẩm cuối cùng với khách hàng.
+21
+Tập hợp các giai đoạn mà một dự án đi qua từ khi bắt đầu cho đến khi kết thúc được gọi là gì?
+
+— Bỏ qua
+A.
+Vòng đời sản phẩm (Product Lifecycle).
+B.
+Vòng đời dự án (Project Lifecycle).
+Đáp án đúng
+C.
+Nhóm quy trình quản lý dự án (Process Groups).
+D.
+Chu kỳ kiểm thử phần mềm (Testing Cycle).
+22
+Đặc tính cơ bản nào mô tả đúng về mức độ chi phí và nhân sự trong một vòng đời dự án tiêu chuẩn?
+
+— Bỏ qua
+A.
+Chi phí và nhân sự đạt mức cao nhất ở giai đoạn khởi động dự án.
+B.
+Chi phí và nhân sự luôn giữ ở mức bằng phẳng ổn định từ đầu đến cuối dự án.
+C.
+Chi phí và nhân sự ở mức thấp khi bắt đầu, đạt đỉnh cao nhất ở giai đoạn thực thi và giảm mạnh khi dự án tiến về phía kết thúc.
+Đáp án đúng
+D.
+Chi phí và nhân sự tăng dần và đạt mức cao nhất tại ngày đóng dự án.
+23
+Mối quan hệ về rủi ro và chi phí thay đổi trong vòng đời dự án diễn ra như thế nào?
+
+— Bỏ qua
+A.
+Rủi ro cao nhất ở đầu dự án và giảm dần; chi phí thay đổi thấp ở đầu dự án và tăng rất cao về cuối dự án.
+Đáp án đúng
+B.
+Rủi ro thấp nhất ở đầu dự án; chi phí thay đổi luôn bằng không ở mọi giai đoạn.
+C.
+Rủi ro tăng dần về cuối dự án; chi phí thay đổi giảm dần về cuối dự án.
+D.
+Cả rủi ro và chi phí thay đổi đều đạt mức cao nhất ở giai đoạn khởi động.
+24
+Sự tham gia của nhân viên quản lý dự án (Project Management Staff) trong công việc hàng ngày bao gồm những gì?
+
+— Bỏ qua
+A.
+Tự mình làm thay công việc của các lập trình viên khi họ gặp khó khăn.
+B.
+Ngồi quan sát và không cần tham gia vào bất kỳ cuộc họp nào của nhóm.
+C.
+Theo dõi tiến độ, cập nhật nhật ký rủi ro, điều phối tài nguyên và duy trì truyền thông thông suốt giữa các bên.
+Đáp án đúng
+D.
+Chỉ làm việc vào ngày đầu tiên và ngày cuối cùng của dự án.
+25
+Để cân bằng giữa ba ràng buộc Phạm vi, Thời gian và Chi phí, tổ chức cần phải làm gì khi có một yêu cầu thay đổi xảy ra?
+
+— Bỏ qua
+A.
+Đáp ứng ngay lập tức mọi yêu cầu của khách hàng mà không cần tính toán chi phí tăng thêm.
+B.
+Sử dụng quy trình kiểm soát thay đổi chính thức để phân tích tác động toàn diện trước khi đưa ra quyết định điều chỉnh lịch trình hoặc ngân sách tương ứng.
+Đáp án đúng
+C.
+Đơn phương kéo dài thời gian dự án mà không cần thông báo cho nhà tài trợ.
+D.
+Ép buộc đội ngũ phát triển phải làm tăng ca không lương để giữ nguyên chi phí ban đầu.
+26
+Quản lý thời gian hiệu quả ảnh hưởng trực tiếp như thế nào đến sự thành công của một dự án CNTT?
+
+— Bỏ qua
+A.
+Nó giúp phần mềm tự động loại bỏ tất cả các lỗi bảo mật nguy hiểm.
+B.
+Nó làm tăng sự hài lòng của lập trình viên vì họ không phải viết tài liệu kỹ thuật.
+C.
+Nó giúp dự án chớp được cơ hội thị trường (Time-to-market), tránh phạt hợp đồng trễ hạn và tối ưu hóa chi phí nhân lực.
+Đáp án đúng
+D.
+Nó loại bỏ hoàn toàn nhu cầu phải quản lý chi phí của tổ chức.
+27
+Một trong những thách thức lớn nhất khi quản lý rủi ro dự án là gì?
+
+— Bỏ qua
+A.
+Việc phân bổ nhân sự cho các phòng ban chức năng truyền thống.
+B.
+Tính không chắc chắn của tương lai và sự thiếu hợp tác của các bên liên quan trong việc chủ động nhận diện rủi ro sớm.
+Đáp án đúng
+C.
+Việc các công cụ phần mềm quản lý dự án có chi phí bản quyền quá đắt đỏ.
+D.
+Việc nhà tài trợ luôn yêu cầu PM phải liệt kê 100% các sự kiện rủi ro chắc chắn sẽ xảy ra.
+28
+Việc sử dụng tài nguyên phi con người (như bản quyền phần mềm, hạ tầng Cloud) không hợp lý sẽ gây ra hậu quả gì?
+
+— Bỏ qua
+A.
+Lãng phí ngân sách do mua dư thừa, hoặc làm tắc nghẽn tiến độ dự án do thiếu hụt tài nguyên kiểm thử cần thiết.
+Đáp án đúng
+B.
+Khiến cho tinh thần làm việc của các thành viên trong nhóm tăng cao đột biến.
+C.
+Làm thay đổi hoàn toàn cơ cấu tổ chức của doanh nghiệp từ ma trận sang chức năng.
+D.
+Giúp PM không cần phải thực hiện quản lý chất lượng sản phẩm bàn giao.
+29
+Ý nào sau đây mô tả đúng trình tự các bước triển khai một dự án tiêu chuẩn?
+
+— Bỏ qua
+A.
+Thiết kế hệ thống -> Viết code -> Thu thập yêu cầu -> Kiểm thử -> Bàn giao.
+B.
+Kiểm thử -> Thu thập yêu cầu -> Thiết kế hệ thống -> Viết code -> Bàn giao.
+C.
+Khởi động dự án -> Lập kế hoạch chi tiết -> Thực thi công việc -> Giám sát tiến độ -> Đóng dự án.
+Đáp án đúng
+D.
+Lập kế hoạch chi tiết -> Thực thi công việc -> Đóng dự án -> Khởi động dự án.
+30
+Việc tích hợp các yếu tố chi phí, thời gian và chất lượng đòi hỏi PM phải áp dụng công cụ nào dưới đây làm cơ sở đối sánh?
+
+— Bỏ qua
+A.
+Bản đăng ký các bên liên quan (Stakeholder Register).
+B.
+Tài liệu sơ đồ xương cá Ishikawa.
+C.
+Các đường cơ sở (Baselines) đã được phê duyệt chính thức trong kế hoạch.
+Đáp án đúng
+D.
+Biên bản bàn giao sản phẩm cuối cùng.
+31
+Tại sao truyền thông (Communication) lại được coi là huyết mạch trong quản lý dự án?
+
+— Bỏ qua
+A.
+Vì truyền thông tốt giúp PM kiểm soát hoàn toàn mã nguồn của dự án mà không cần lập trình viên.
+B.
+Vì hơn 90% thời gian của PM là dành cho giao tiếp, và truyền thông tốt giúp làm rõ kỳ vọng, giảm hiểu lầm giữa các bên.
+Đáp án đúng
+C.
+Vì nó giúp doanh nghiệp quảng cáo sản phẩm ra thị trường trước khi dự án bắt đầu.
+D.
+Vì nó thay thế hoàn toàn cho việc lập kế hoạch quản lý chi phí và thời gian.
+32
+Kỹ năng nào dưới đây thuộc nhóm năng lực cốt lõi mà một PM hiệu quả bắt buộc phải có?
+
+— Bỏ qua
+A.
+Kỹ năng viết code bằng ngôn ngữ lập trình Assembly ở mức độ chuyên gia.
+B.
+Kỹ năng thiết kế đồ họa 3D cho các giao diện game phức tạp.
+C.
+Kỹ năng lãnh đạo (Leadership), quản lý xung đột, tư duy hệ thống và quản lý thời gian cá nhân.
+Đáp án đúng
+D.
+Kỹ năng sửa chữa phần cứng máy tính trực tiếp cho nhân viên trong nhóm.
+33
+Để đảm bảo chất lượng sản phẩm bàn giao trong quá trình thực hiện dự án (chứ không phải ở cuối dự án), hành động nào là đúng đắn?
+
+— Bỏ qua
+A.
+Thực hiện đánh giá chất lượng định kỳ (Quality Audits) và cải tiến quy trình làm việc ngay trong từng giai đoạn (QA).
+Đáp án đúng
+B.
+Đợi đến ngày bàn giao cuối cùng mới mang sản phẩm ra cho đội tester kiểm tra lỗi lần đầu tiên.
+C.
+Yêu cầu lập trình viên tự cam kết sản phẩm của mình không có lỗi mà không cần kiểm tra.
+D.
+Tăng gấp đôi ngân sách dự án mà không cần thay đổi quy trình làm việc.
+34
+Một trong những rủi ro tiềm ẩn lớn nhất khi hợp tác với các nhà cung cấp (Vendors) bên ngoài là gì?
+
+— Bỏ qua
+A.
+Nhà cung cấp giao hàng sớm hơn thời hạn cam kết trong hợp đồng kinh tế.
+B.
+Nhà cung cấp yêu cầu được thanh toán tiền đầy đủ sau khi đã hoàn thành nghiệm thu.
+C.
+Nhà cung cấp bị phá sản, giao hàng không đúng chất lượng đặc tả hoặc trễ hạn làm ảnh hưởng toàn bộ tiến độ đường găng của dự án.
+Đáp án đúng
+D.
+Nhà cung cấp chia sẻ miễn phí các công nghệ lõi độc quyền của họ cho dự án.
+35
+Giải pháp nào hiệu quả nhất để giảm thiểu rủi ro khi làm việc với nhà cung cấp thiết bị phần cứng?
+
+— Bỏ qua
+A.
+Xây dựng các điều khoản hợp đồng (SLA) chặt chẽ, có chế tài phạt vi phạm rõ ràng và luôn có phương án nhà cung cấp dự phòng.
+Đáp án đúng
+B.
+Chấp nhận thanh toán trước 100% chi phí hợp đồng ngay khi vừa ký kết biên bản ghi nhớ.
+C.
+Không cần viết tài liệu Thuyết minh công việc (SOW) để tiết kiệm thời gian.
+D.
+Giao toàn quyền kiểm soát lịch trình tiến độ dự án tổng thể cho nhà cung cấp tự quyết định.
+36
+Ai là người chịu trách nhiệm chính trong việc quản lý mối quan hệ với các đối tác kinh doanh trong dự án?
+
+— Bỏ qua
+A.
+Nhân viên kiểm thử phần mềm (Tester).
+B.
+Giám đốc dự án (Project Manager).
+Đáp án đúng
+C.
+Trưởng phòng nhân sự của công ty.
+D.
+Người dùng cuối (End-user) của phía đối tác.
+37
+Yếu tố nào sau đây quyết định một quy trình trong dự án có cần phải được tích hợp hay không?
+
+— Bỏ qua
+A.
+Khi quy trình đó không sử dụng bất kỳ nguồn lực tài chính nào của doanh nghiệp.
+B.
+Khi quy trình đó hoàn toàn độc lập và không ảnh hưởng đến bất kỳ quy trình nào khác.
+C.
+Khi đầu ra của quy trình này là đầu vào của quy trình khác và có sự tương tác qua lại giữa các lĩnh vực kiến thức.
+Đáp án đúng
+D.
+Khi quy trình đó được thực hiện bởi một nhà cung cấp nước ngoài.
+38
+Vai trò của người quản lý dự án (PM) đối với sự thành bại của dự án tương đương với vai trò nào dưới đây?
+
+— Bỏ qua
+A.
+Người sở hữu nhạc cụ trong một ban nhạc.
+B.
+Khán giả ngồi xem một buổi biểu diễn nghệ thuật.
+C.
+Người nhạc trưởng chỉ huy một dàn nhạc giao hưởng.
+Đáp án đúng
+D.
+Người viết lời cho các bản nhạc của nhạc sĩ.
+39
+Khi một thành viên dự án phát hiện ra một rủi ro kỹ thuật mới chưa có trong danh mục, họ nên làm gì đầu tiên?
+
+— Bỏ qua
+A.
+Im lặng và tiếp tục công việc viết code của mình như bình thường.
+B.
+Đăng thông tin rủi ro đó lên các mạng xã hội cá nhân để tìm kiếm sự giúp đỡ.
+C.
+Báo cáo ngay cho Giám đốc dự án (PM) để cập nhật vào Nhật ký rủi ro (Risk Register) và phân tích tác động.
+Đáp án đúng
+D.
+Tự ý thay đổi kiến trúc hệ thống phần mềm để né tránh rủi ro đó.
+40
+Đặc tính nào của vòng đời dự án cho biết khả năng gây ảnh hưởng đến tính năng sản phẩm của các bên liên quan?
+
+— Bỏ qua
+A.
+Khả năng ảnh hưởng thấp nhất ở đầu dự án và tăng dần về cuối dự án.
+B.
+Khả năng ảnh hưởng cao nhất ở đầu dự án và giảm mạnh khi dự án tiến dần đến kết thúc.
+Đáp án đúng
+C.
+Khả năng ảnh hưởng luôn giữ ở mức cố định 100% trong suốt vòng đời dự án.
+D.
+Khả năng ảnh hưởng đạt mức cao nhất vào đúng ngày nghiệm thu bàn giao sản phẩm.
+41
+Thuật ngữ "Milestone" (Mốc sự kiện) trong quản lý thời gian dự án được hiểu là gì?
+
+— Bỏ qua
+A.
+Một công việc quan trọng tiêu tốn rất nhiều ngân sách chi phí của dự án.
+B.
+Khoảng thời gian dự phòng dành riêng cho các lập trình viên nghỉ ngơi.
+C.
+Một điểm hoặc một sự kiện quan trọng trong dự án có thời gian thực hiện (Duration) bằng không.
+Đáp án đúng
+D.
+Tài liệu mô tả chi tiết cách thức viết mã nguồn của hệ thống.
+42
+Quy trình "Xác định dự án" nhằm mục đích cốt lõi nào dưới đây?
+
+— Bỏ qua
+A.
+Tiến hành viết toàn bộ mã nguồn cho sản phẩm phần mềm mẫu (Prototype).
+B.
+Sa thải các nhân sự không đạt hiệu suất cao trong giai đoạn vận hành thường ngày.
+C.
+Làm rõ mục tiêu, bối cảnh, cơ cấu tổ chức và các ràng buộc cơ bản để quyết định tính khả thi trước khi lập kế hoạch chi tiết.
+Đáp án đúng
+D.
+Ký biên bản thanh lý hợp đồng mua sắm với tất cả các nhà cung cấp thiết bị.
+43
+Trong cơ cấu tổ chức ma trận cân bằng (Balanced Matrix), quyền lực được phân chia như thế nào?
+
+— Bỏ qua
+A.
+PM nắm toàn quyền quyết định, Trưởng phòng chức năng không có vai trò gì.
+B.
+Trưởng phòng chức năng nắm 100% quyền lực, PM chỉ làm nhiệm vụ ghi chép cuộc họp.
+C.
+Quyền lực được chia sẻ một cách tương đối ngang bằng giữa PM và Trưởng phòng chức năng.
+Đáp án đúng
+D.
+Không ai có quyền quyết định, mọi việc do nhân viên tự thảo luận và thống nhất.
+44
+Yếu tố nào dưới đây phản ánh việc quản lý phạm vi dự án bị thất bại rõ ràng nhất?
+
+— Bỏ qua
+A.
+Dự án hoàn thành sớm hơn lịch trình kế hoạch ban đầu 1 tuần.
+B.
+Nhân sự dự án được luân chuyển sang làm việc cho một chương trình khác.
+C.
+Sản phẩm cuối cùng thiếu hụt các tính năng cốt lõi mà khách hàng đã yêu cầu trong tài liệu đặc tả.
+Đáp án đúng
+D.
+Chi phí thực tế tiêu tốn bằng đúng với ngân sách kế hoạch ban đầu.
+45
+Hoạt động nào dưới đây được phân loại vào nhóm "Kiểm soát chất lượng" (Quality Control - QC)?
+
+— Bỏ qua
+A.
+Tiến hành chạy thử nghiệm phần mềm (Testing) để phát hiện lỗi và đối chiếu với yêu cầu kỹ thuật.
+Đáp án đúng
+B.
+Viết tài liệu quy định về quy trình viết code chuẩn của công ty trước khi dự án bắt đầu.
+C.
+Tổ chức khóa đào tạo về công nghệ mới cho toàn bộ nhân viên trong đội ngũ phát triển.
+D.
+Phê duyệt ngân sách dự phòng rủi ro tài chính từ phía nhà tài trợ.
+46
+Ý nghĩa của việc xác định rõ cấu trúc tổ chức dự án ngay từ giai đoạn xác định dự án là gì?
+
+— Bỏ qua
+A.
+Để biết được chính xác mức lương thưởng cuối năm của từng nhân viên.
+B.
+Để loại bỏ hoàn toàn vai trò tham gia của khách hàng vào dự án.
+C.
+Nhằm thiết lập kênh báo cáo rõ ràng, định hình quyền lực của PM và cách thức phân bổ nguồn lực hợp pháp.
+Đáp án đúng
+D.
+Giúp lập trình viên lựa chọn được ngôn ngữ lập trình phù hợp nhất cho dự án.
+47
+Định nghĩa nào sau đây phản ánh đúng nhất về "Rủi ro dự án" (Project Risk)?
+
+— Bỏ qua
+A.
+Là một sự kiện chắc chắn sẽ xảy ra trong tương lai và gây thiệt hại nặng nề cho dự án.
+B.
+Là một sự kiện hoặc điều kiện không chắc chắn, nếu xảy ra sẽ có tác động tích cực hoặc tiêu cực đến ít nhất một mục tiêu của dự án.
+Đáp án đúng
+C.
+Là những lỗi sai sót (bugs) được tìm thấy bởi đội ngũ kiểm thử phần mềm.
+D.
+Là hiện tượng nhà tài trợ quyết định tăng thêm ngân sách đầu tư cho dự án.
+48
+Khi PM muốn thay đổi một thành viên chủ chốt trong đội ngũ phát triển sang dự án khác, cơ cấu tổ chức nào sẽ khiến PM gặp nhiều khó khăn nhất trong việc này?
+
+— Bỏ qua
+A.
+Cơ cấu tổ chức chức năng (Functional Organization).
+Đáp án đúng
+B.
+Cơ cấu tổ chức hướng dự án (Projectized Organization).
+C.
+Cơ cấu tổ chức ma trận mạnh (Strong Matrix Organization).
+D.
+Cơ cấu tổ chức ma trận phức hợp độc lập.
+49
+Trách nhiệm chính của Giám đốc dự án (PM) đối với Quản lý chất lượng dự án là gì?
+
+— Bỏ qua
+A.
+Tự mình đi tìm và sửa tất cả các lỗi trong mã nguồn của phần mềm.
+B.
+Đảm bảo quy trình quản lý chất lượng được thiết lập, tuân thủ và sản phẩm bàn giao đáp ứng đúng tiêu chuẩn đề ra.
+Đáp án đúng
+C.
+Ký cam kết với khách hàng là sản phẩm sẽ 100% không bao giờ phát sinh lỗi trong tương lai.
+D.
+Ép buộc đội kiểm thử phải bỏ qua các lỗi nhỏ để kịp tiến độ bàn giao sản phẩm.
+50
+Bản chất mối quan hệ giữa các giai đoạn trong một vòng đời dự án CNTT tuần tự (Sequential) là gì?
+
+— Bỏ qua
+A.
+Giai đoạn sau phải hoàn thành 100% thì giai đoạn trước mới được phép bắt đầu.
+B.
+Các giai đoạn diễn ra hoàn toàn độc lập và không chia sẻ thông tin đầu ra cho nhau.
+C.
+Giai đoạn sau chỉ được phép bắt đầu khi sản phẩm bàn giao của giai đoạn trước đã được rà soát và phê duyệt.
+Đáp án đúng
+D.
+Tất cả các giai đoạn bắt buộc phải bắt đầu và kết thúc vào cùng một thời điểm lịch trình.

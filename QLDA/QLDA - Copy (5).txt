@@ -1,0 +1,520 @@
+1
+Tài liệu tuyên bố phạm vi dự án (Project Scope Statement) đóng vai trò gì trong việc thiết lập sự hiểu biết chung giữa các bên liên quan?
+
+✓ Đúng
+A.
+Phân chia dòng tiền tài chính chi tiết cho từng danh mục thiết bị.
+B.
+Chỉ định mức lương cụ thể cho từng vị trí kỹ sư phần mềm.
+C.
+Mô tả chi tiết các sản phẩm bàn giao, các công việc phải làm và những gì bị loại trừ để làm căn cứ cho các quyết định sau này.
+Đáp án đúng
+D.
+Thay thế hoàn toàn cho hợp đồng lao động pháp lý của doanh nghiệp.
+2
+Tại sao biểu đồ Gantt (Gantt Chart) thông thường lại KHÔNG được bao gồm trong tài liệu tuyên bố phạm vi dự án?
+
+✓ Đúng
+A.
+Vì biểu đồ Gantt có dung lượng tệp quá lớn không thể chèn vào tài liệu văn bản.
+B.
+Vì tuyên bố phạm vi tập trung vào "những công việc gì cần làm" (What), còn biểu đồ Gantt thuộc lĩnh vực quản lý thời gian để mô tả "khi nào làm" (When).
+Đáp án đúng
+C.
+Vì biểu đồ Gantt là tài liệu bảo mật và chỉ có nhà tài trợ mới được xem.
+D.
+Vì biểu đồ Gantt chỉ được vẽ sau khi dự án đã hoàn thành và đóng lại.
+3
+Quy trình "Lập kế hoạch quản lý phạm vi" (Plan Scope Management) tạo ra kết quả đầu ra quan trọng nào dưới đây?
+
+✓ Đúng
+A.
+Bản đăng ký các bên liên quan đã phân loại.
+B.
+Kế hoạch quản lý phạm vi và Kế hoạch quản lý yêu cầu.
+Đáp án đúng
+C.
+Bảng mô tả chi tiết kiến trúc cơ sở dữ liệu hệ thống.
+D.
+Sơ đồ mạng tiến độ dự án.
+4
+Để đảm bảo phạm vi dự án được xác định chính xác, nhà quản lý dự án (PM) cần phải làm gì đầu tiên trong quy trình?
+
+✓ Đúng
+A.
+Tiến hành viết mã nguồn cho các tính năng cốt lõi trước.
+B.
+Đàm phán giảm giá hợp đồng với các nhà cung cấp bên ngoài.
+C.
+Thu thập yêu cầu (Collect Requirements) một cách toàn diện từ tất cả các bên liên quan chính.
+Đáp án đúng
+D.
+Tạo ngay một cấu trúc phân rã công việc WBS ngẫu nhiên.
+5
+Cấu trúc phân rã công việc (WBS) được định nghĩa là gì trong quản lý phạm vi dự án?
+
+✓ Đúng
+A.
+Là danh sách ghi lại toàn bộ số điện thoại và email của các lập trình viên.
+B.
+Là sự phân rã theo cấu trúc hình cây, hướng sản phẩm bàn giao, bao hàm toàn bộ phạm vi công việc của dự án.
+Đáp án đúng
+C.
+Là bảng tính chi tiết chi phí tiêu tốn hàng ngày của đội ngũ phát triển.
+D.
+Là sơ đồ mô tả mối quan hệ thứ bậc hành chính giữa các phòng ban.
+6
+Phương pháp tiếp cận Mind-Mapping (Sơ đồ tư duy) hỗ trợ phát triển WBS như thế nào?
+
+— Bỏ qua
+A.
+Giúp kích thích ý tưởng, liên tưởng tự do để thu thập yêu cầu và phác thảo cấu trúc công việc một cách trực quan, không bị gò bó.
+Đáp án đúng
+B.
+Giúp tính toán tự động đường găng và thời gian dự phòng của lịch trình.
+C.
+Giúp biên dịch mã nguồn từ ngôn ngữ này sang ngôn ngữ khác.
+D.
+Thay thế hoàn toàn cho các đường cơ sở phạm vi đã được duyệt.
+7
+So với phương pháp từ trên xuống (Top-down), phương pháp tiếp cận từ dưới lên (Bottom-up) khi xây dựng WBS có ưu điểm gì?
+
+— Bỏ qua
+A.
+Tiết kiệm thời gian và công sức của Giám đốc dự án hơn rất nhiều.
+B.
+Đảm bảo cấu trúc WBS luôn có ít cấp độ phân rã nhất.
+C.
+Đạt được độ chi tiết cao hơn, chính xác hơn và tăng tính cam kết của các thành viên trực tiếp thực hiện công việc.
+Đáp án đúng
+D.
+Khách hàng có thể tự vẽ hoàn toàn mà không cần sự tham gia của team dự án.
+8
+Các bước trong quy trình Quản lý phạm vi dự án theo chuẩn PMBOK bao gồm bao nhiêu bước?
+
+— Bỏ qua
+A.
+4 bước.
+B.
+5 bước.
+C.
+6 bước.
+Đáp án đúng
+D.
+10 bước.
+9
+"Kết quả chuyển giao" (Deliverables) trong một dự án phần mềm có thể là ví dụ nào dưới đây?
+
+— Bỏ qua
+A.
+Biên bản cuộc họp hằng ngày của nhóm phát triển.
+B.
+Mã nguồn đã đóng gói, tài liệu thiết kế kiến trúc hệ thống, hoặc tài liệu hướng dẫn sử dụng.
+Đáp án đúng
+C.
+Khoảng thời gian lập trình viên nghỉ phép năm.
+D.
+Mức lương thưởng hằng tháng của Giám đốc dự án.
+10
+Vai trò của các kết quả chuyển giao (Deliverables) đối với việc đảm bảo tiến độ và chất lượng dự án là gì?
+
+— Bỏ qua
+A.
+Làm cột mốc cụ thể để đo lường tiến độ thực tế và làm đối tượng để kiểm soát chất lượng trước khi bàn giao.
+Đáp án đúng
+B.
+Giúp dự án tự động tăng ngân sách tài chính lên mà không cần phê duyệt.
+C.
+Để chứng minh lập trình viên luôn làm việc bận rộn hằng ngày.
+D.
+Loại bỏ hoàn toàn sự cần thiết của quy trình quản lý rủi ro.
+11
+Điều kiện nào sau đây được coi là hợp lý nhất để bắt đầu một yêu cầu thay đổi phạm vi dự án?
+
+— Bỏ qua
+A.
+Khi một lập trình viên muốn thử nghiệm một công nghệ mới theo sở thích cá nhân.
+B.
+Khi có sự thay đổi về nhu cầu kinh doanh của khách hàng, thay đổi quy định pháp luật, hoặc phát hiện lỗi thiết kế nghiêm trọng.
+Đáp án đúng
+C.
+Khi Giám đốc dự án muốn kéo dài thời gian dự án để lấy thêm tiền thưởng.
+D.
+Khi nhà cung cấp thiết bị phần cứng giao hàng sớm hơn lịch trình 1 ngày.
+12
+Khi một yêu cầu thay đổi phạm vi được đưa ra, hành động nào dưới đây thể hiện việc quản lý thay đổi đúng quy trình?
+
+— Bỏ qua
+A.
+Triển khai viết code sửa đổi ngay lập tức để làm hài lòng khách hàng.
+B.
+Phớt lờ và không phản hồi lại yêu cầu của khách hàng.
+C.
+Đánh giá tác động toàn diện, lập hồ sơ và trình Hội đồng CCB phê duyệt trước khi cập nhật đường cơ sở.
+Đáp án đúng
+D.
+Ép buộc đội ngũ phát triển làm tăng ca không lương để tự gánh phần thay đổi đó.
+13
+Ràng buộc nào cần được xem xét kỹ lưỡng nhất khi định nghĩa phạm vi cho một dự án CNTT?
+
+— Bỏ qua
+A.
+Màu sắc thiết kế nội thất phòng họp của công ty đối tác.
+B.
+Sự giới hạn về ngân sách chi phí, thời hạn lịch trình, năng lực công nghệ và tính sẵn có của nhân sự chuyên gia.
+Đáp án đúng
+C.
+Số lượng trang giấy in ấn tài liệu báo cáo trạng thái.
+D.
+Vị trí bãi đỗ xe của tòa nhà nơi triển khai hệ thống.
+14
+Nguyên lý cơ bản quan trọng nhất khi tạo lập một WBS tốt là gì?
+
+— Bỏ qua
+A.
+Các phần tử ở cấp dưới phải bao hàm chính xác và đầy đủ 100% công việc của phần tử cấp trên trực tiếp (Quy tắc 100%).
+Đáp án đúng
+B.
+Mỗi công việc trong WBS phải được thực hiện bởi ít nhất 5 nhân sự trở lên.
+C.
+Tất cả các nhánh của WBS bắt buộc phải có số cấp phân rã bằng nhau tuyệt đối.
+D.
+Tên các phần tử trong WBS phải được đặt bằng các động từ hành động không có túc từ đi kèm.
+15
+Dữ liệu đầu vào (Input) nào dưới đây là bắt buộc phải có khi bắt đầu quy trình "Xác định Phạm vi" (Define Scope)?
+
+— Bỏ qua
+A.
+Cấu trúc phân rã công việc WBS đã hoàn chỉnh.
+B.
+Biên bản thanh lý hợp đồng mua sắm thiết bị hạ tầng mạng.
+C.
+Điều lệ dự án (Project Charter) và Tài liệu đặc tả yêu cầu (Requirements Documentation).
+Đáp án đúng
+D.
+Báo cáo hiệu suất chi phí EVM của giai đoạn thực thi.
+16
+Trong quy trình quản lý phạm vi dự án, bước nào thường được đánh giá là quan trọng nhất và làm nền móng cho tất cả các bước sau?
+
+— Bỏ qua
+A.
+Kiểm soát phạm vi (Scope Control).
+B.
+Thu thập yêu cầu (Collect Requirements) và Xác định phạm vi (Define Scope).
+Đáp án đúng
+C.
+Xác nhận phạm vi (Validate Scope).
+D.
+Phân rã cấu trúc công việc WBS.
+17
+Việc chia nhỏ công việc (Decomposition) trong xây dựng WBS được thực hiện bằng cách nào?
+
+— Bỏ qua
+A.
+Chia nhỏ các sản phẩm bàn giao và công việc dự án thành các phần tử nhỏ hơn, dễ quản lý hơn cho đến mức gói công việc (Work Package).
+Đáp án đúng
+B.
+Chia nhỏ số lượng nhân sự của dự án thành các nhóm độc lập không giao tiếp với nhau.
+C.
+Chia nhỏ ngân sách chi phí dự án thành các khoản tiền tiêu vặt hàng ngày cho nhân viên.
+D.
+Chia nhỏ thời gian thực hiện dự án thành từng khoảng 5 phút một để kiểm tra.
+18
+Quá trình lập kế hoạch phạm vi dự án hỗ trợ việc ra quyết định trong các giai đoạn sau bằng cách nào?
+
+— Bỏ qua
+A.
+Nó tự động phê duyệt tất cả các yêu cầu thay đổi phát sinh sau này.
+B.
+Cung cấp một ranh giới rõ ràng về những gì thuộc dự án và những gì nằm ngoài dự án để làm căn cứ đối chiếu.
+Đáp án đúng
+C.
+Nó loại bỏ hoàn toàn quyền lực của Hội đồng kiểm soát thay đổi CCB.
+D.
+Giúp PM không cần phải viết báo cáo trạng thái định kỳ hằng tuần.
+19
+Việc xác định đúng phạm vi dự án từ đầu mang lại lợi ích trực tiếp nào cho quản lý thời gian và chi phí?
+
+— Bỏ qua
+A.
+Tránh lãng phí nguồn lực vào các công việc không cần thiết, giúp ước tính lịch trình và ngân sách sát với thực tế nhất.
+Đáp án đúng
+B.
+Làm giảm chi phí thực tế tiêu tốn của dự án xuống mức bằng không.
+C.
+Cho phép dự án tự động hoàn thành sớm hơn kế hoạch 50% thời gian.
+D.
+Loại bỏ hoàn toàn quy trình chạy kiểm thử phần mềm ở giai đoạn sau.
+20
+"Đường cơ sở phạm vi" (Scope Baseline) bao gồm những thành phần nào dưới đây?
+
+— Bỏ qua
+A.
+Tài liệu tuyên bố phạm vi dự án và biểu đồ Gantt tiến độ.
+B.
+Bản đăng ký các bên liên quan và ma trận phân công trách nhiệm RACI.
+C.
+Tuyên bố phạm vi dự án, Cấu trúc WBS và Từ điển WBS.
+Đáp án đúng
+D.
+Điều lệ dự án và biên bản nghiệm thu sản phẩm cuối cùng.
+21
+Sự khác biệt cơ bản giữa "Tài liệu yêu cầu" (Requirement Documentation) và "Tuyên bố phạm vi dự án" (Project Scope Statement) là gì?
+
+— Bỏ qua
+A.
+Tài liệu yêu cầu mô tả nhu cầu kinh doanh và mong đợi của các bên liên quan; Tuyên bố phạm vi mô tả chi tiết cách thức thực hiện và ranh giới công việc để đáp ứng yêu cầu đó.
+Đáp án đúng
+B.
+Tài liệu yêu cầu do PM viết, tuyên bố phạm vi do lập trình viên viết.
+C.
+Tài liệu yêu cầu chỉ có chữ, tuyên bố phạm vi bắt buộc phải có hình vẽ.
+D.
+Tuyên bố phạm vi được viết trước khi tài liệu yêu cầu ra đời.
+22
+Mục đích cốt lõi của quy trình "Kiểm soát Phạm vi" (Scope Control) là gì?
+
+— Bỏ qua
+A.
+Ngăn chặn tuyệt đối 100% không cho khách hàng đưa ra bất kỳ ý kiến phản hồi nào.
+B.
+Giám sát trạng thái phạm vi dự án và quản lý các thay đổi đối với đường cơ sở phạm vi nhằm tránh hiện tượng bùng phát phạm vi.
+Đáp án đúng
+C.
+Sa thải các nhân sự tự ý thay đổi giao diện phần mềm mà không xin phép.
+D.
+Tự động tăng ngân sách chi phí dự án lên tương ứng với số lỗi phát sinh.
+23
+Ý nào sau đây mô tả đúng nhất về hiện tượng "Bùng phát phạm vi" (Scope Creep)?
+
+— Bỏ qua
+A.
+Phạm vi dự án bị cắt giảm đột ngột do thiếu hụt tài chính đầu tư.
+B.
+Việc bổ sung thêm các tính năng, công việc vào dự án một cách dần dần mà không có sự kiểm soát, không được phê duyệt chính thức.
+Đáp án đúng
+C.
+Dự án hoàn thành sớm hơn lịch trình lịch trình ban đầu 3 tuần.
+D.
+Việc phân rã WBS quá chi tiết đến mức dòng lệnh code của lập trình viên.
+24
+Khi thực hiện quy trình "Xác nhận Phạm vi" (Validate Scope), hoạt động chính diễn ra là gì?
+
+— Bỏ qua
+A.
+PM thực hiện phân rã các gói công việc thành cấu trúc hình cây WBS.
+B.
+Khách hàng hoặc nhà tài trợ tiến hành rà soát, kiểm tra sản phẩm bàn giao để chính thức ký nghiệm thu chấp nhận sản phẩm.
+Đáp án đúng
+C.
+Đội ngũ kiểm thử chạy các đoạn script tự động để tìm lỗi mã nguồn.
+D.
+Ban giám đốc công ty tiến hành thanh toán lương thưởng cho nhân viên dự án.
+25
+Điểm khác biệt lớn giữa Xác nhận phạm vi (Validate Scope) và Kiểm soát chất lượng (Quality Control) là gì?
+
+— Bỏ qua
+A.
+Xác nhận phạm vi tập trung vào tính chấp nhận của khách hàng đối với sản phẩm bàn giao; Kiểm soát chất lượng tập trung vào tính đúng đắn kỹ thuật và đáp ứng tiêu chuẩn chất lượng.
+Đáp án đúng
+B.
+Xác nhận phạm vi do tester làm, kiểm soát chất lượng do nhà tài trợ làm.
+C.
+Kiểm soát chất lượng luôn được thực hiện sau khi xác nhận phạm vi hoàn thành.
+D.
+Hai quy trình này hoàn toàn giống nhau về mặt nội dung và đối tượng thực hiện.
+26
+Từ điển WBS (WBS Dictionary) đóng vai trò gì trong quản lý phạm vi?
+
+— Bỏ qua
+A.
+Giải thích ý nghĩa của các thuật ngữ lập trình chuyên ngành CNTT.
+B.
+Cung cấp thông tin mô tả chi tiết về công việc, người chịu trách nhiệm, tài nguyên, chi phí và tiêu chí nghiệm thu cho từng gói công việc trong WBS.
+Đáp án đúng
+C.
+Danh mục lưu trữ các mật khẩu đăng nhập vào hệ thống máy chủ mạng.
+D.
+Sổ tay ghi chép thời gian làm việc hằng ngày của nhân viên quản lý dự án.
+27
+Nếu một gói công việc (Work Package) trong WBS quá lớn và phức tạp, PM nên xử lý thế nào?
+
+— Bỏ qua
+A.
+Bỏ qua gói công việc đó và không cần thực hiện trong dự án nữa.
+B.
+Tiếp tục áp dụng phương pháp chia nhỏ (Decomposition) để phân rã nó thành các thành phần nhỏ hơn, quản lý được.
+Đáp án đúng
+C.
+Yêu cầu nhà tài trợ tự thực hiện gói công việc đó thay cho team.
+D.
+Chuyển gói công việc đó sang danh mục hoạt động vận hành thường ngày.
+28
+Trong các công cụ quản lý phạm vi, kỹ thuật "Phân tích sản phẩm" (Product Analysis) thường được áp dụng hiệu quả nhất cho loại dự án nào?
+
+— Bỏ qua
+A.
+Dự án đào tạo kỹ năng mềm cho nhân sự nội bộ công ty.
+B.
+Các dự án tạo ra sản phẩm hữu hình hoặc hệ thống phần cứng, phần mềm có cấu trúc tính năng rõ ràng.
+Đáp án đúng
+C.
+Dự án nghiên cứu lý thuyết khoa học thuần túy không có sản phẩm đầu ra.
+D.
+Dự án tổ chức sự kiện kỷ niệm ngày thành lập doanh nghiệp.
+29
+Ý nào sau đây mô tả đúng về "Ranh giới dự án" (Project Boundary) trong tuyên bố phạm vi?
+
+— Bỏ qua
+A.
+Việc xác định rõ ràng những gì NẰM TRONG phạm vi dự án và những gì NẰM NGOÀI phạm vi dự án.
+Đáp án đúng
+B.
+Vùng địa lý xung quanh tòa nhà văn phòng nơi đội ngũ dự án làm việc.
+C.
+Khoảng cách thời gian từ lúc bắt đầu dự án đến ngày ký hợp đồng chính thức.
+D.
+Giới hạn về mức lương cao nhất mà một lập trình viên có thể nhận được.
+30
+Việc khách hàng liên tục thêm yêu cầu mới mà không qua quy trình kiểm soát thay đổi sẽ trực tiếp hủy hoại yếu tố nào đầu tiên?
+
+— Bỏ qua
+A.
+Cơ cấu tổ chức của doanh nghiệp.
+B.
+Uy tín pháp lý của công ty đối tác kinh doanh.
+C.
+Đường cơ sở tiến độ và ngân sách chi phí ban đầu của dự án.
+Đáp án đúng
+D.
+Bằng cấp chuyên môn của nhà quản lý dự án.
+31
+Khi xây dựng WBS, một gói công việc (Work Package) nên có thời gian thực hiện nằm trong khoảng nào theo quy tắc kinh nghiệm phổ biến?
+
+— Bỏ qua
+A.
+Từ 5 phút đến tối đa 1 giờ làm việc.
+B.
+Từ 8 giờ đến tối đa 80 giờ làm việc (Quy tắc 8/80).
+Đáp án đúng
+C.
+Từ 1 tháng đến tối đa 6 tháng làm việc liên tục.
+D.
+Bắt buộc phải kéo dài chính xác 100 giờ làm việc không hơn không kém.
+32
+Ai là người có trách nhiệm giải trình cuối cùng đối với việc đảm bảo toàn bộ phạm vi dự án được hoàn thành đầy đủ?
+
+— Bỏ qua
+A.
+Nhân viên lập trình (Developer).
+B.
+Nhân viên kiểm thử phần mềm (Tester).
+C.
+Giám đốc dự án (Project Manager).
+Đáp án đúng
+D.
+Đại diện nhà cung cấp thiết bị phần cứng.
+33
+Dữ liệu đầu ra (Output) quan trọng nhất của quy trình "Xác định Phạm vi" là gì?
+
+— Bỏ qua
+A.
+Kế hoạch quản lý phạm vi dự án đã phê duyệt.
+B.
+Tài liệu tuyên bố phạm vi dự án (Project Scope Statement).
+Đáp án đúng
+C.
+Từ điển WBS chi tiết cho từng gói công việc.
+D.
+Biên bản nghiệm thu sản phẩm bàn giao trung gian.
+34
+Công cụ nào dưới đây được sử dụng để theo dõi các yêu cầu của khách hàng từ lúc hình thành cho đến khi được hiện thực hóa và kiểm thử thành công?
+
+— Bỏ qua
+A.
+Cấu trúc phân rã công việc WBS.
+B.
+Ma trận theo dõi yêu cầu (Requirements Traceability Matrix - RTM).
+Đáp án đúng
+C.
+Sơ đồ xương cá Ishikawa.
+D.
+Biểu đồ thanh ngang Gantt.
+35
+Khi phân rã công việc để tạo WBS cho dự án phát triển phần mềm, cách phân chia theo tầng bậc nào dưới đây là phổ biến và khoa học?
+
+— Bỏ qua
+A.
+Phân chia theo mức lương từ cao xuống thấp của các nhân sự tham gia.
+B.
+Phân chia theo các giai đoạn của vòng đời phát triển (Phân tích, Thiết kế, Lập trình, Kiểm thử) hoặc theo các Module chức năng của sản phẩm.
+Đáp án đúng
+C.
+Phân chia ngẫu nhiên dựa trên thứ tự bảng chữ cái tên các thành viên trong nhóm.
+D.
+Phân chia theo vị trí địa lý văn phòng của các nhà tài trợ dự án.
+36
+Lợi ích lớn nhất của việc sử dụng Ma trận theo dõi yêu cầu (RTM) trong quản lý phạm vi là gì?
+
+— Bỏ qua
+A.
+Đảm bảo mỗi yêu cầu đều có giá trị kinh doanh, được kiểm thử đầy đủ và không có công việc thừa nào được tự ý thêm vào hệ thống.
+Đáp án đúng
+B.
+Giúp tính toán chính xác biến động chi phí thực tế tiêu tốn của dự án.
+C.
+Tự động loại bỏ hoàn toàn vai trò của các chuyên gia hỗ trợ kỹ thuật.
+D.
+Giúp lập trình viên không cần phải viết tài liệu đặc tả hệ thống.
+37
+Điều gì sẽ xảy ra nếu PM xây dựng một cấu trúc WBS quá nông (chỉ có 1-2 cấp độ) cho một dự án phần mềm quy mô lớn?
+
+— Bỏ qua
+A.
+Dự án sẽ tiết kiệm được 100% chi phí quản lý vận hành.
+B.
+Công việc quá chung chung, rất khó để ước tính chi phí, thời gian chính xác và dễ bỏ sót nhiều đầu việc quan trọng.
+Đáp án đúng
+C.
+Sản phẩm làm ra chắc chắn sẽ đạt điểm chất lượng tuyệt đối từ khách hàng.
+D.
+Giúp giải phóng toàn bộ nguồn lực rủi ro dự phòng của doanh nghiệp.
+38
+Tài liệu nào dưới đây mô tả chi tiết các tiêu chí chấp nhận (Acceptance Criteria) cho sản phẩm cuối cùng của dự án?
+
+— Bỏ qua
+A.
+Bản đăng ký các bên liên quan.
+B.
+Nhật ký bài học kinh nghiệm cũ.
+C.
+Tài liệu tuyên bố phạm vi dự án (Project Scope Statement).
+Đáp án đúng
+D.
+Sơ đồ cơ cấu tổ chức của doanh nghiệp.
+39
+Khi tiến hành quy trình "Thu thập Yêu cầu", kỹ thuật nào cho phép PM thu thập ý kiến từ một nhóm lớn các bên liên quan thông qua các bảng câu hỏi được thiết kế sẵn?
+
+— Bỏ qua
+A.
+Kỹ thuật phỏng vấn sâu cá nhân (Interviews).
+B.
+Bảng khảo sát và câu hỏi (Questionnaires and Surveys).
+Đáp án đúng
+C.
+Kỹ thuật quan sát hành vi người dùng (Observations).
+D.
+Phương pháp tạo sản phẩm mẫu thử nghiệm (Prototyping).
+40
+Tư duy đúng đắn nhất của một PM khi thực hiện Quản lý phạm vi dự án là gì?
+
+— Bỏ qua
+A.
+Tìm cách làm thêm thật nhiều tính năng miễn phí ngoài hợp đồng để làm khách hàng bất ngờ.
+B.
+Chỉ tập trung làm những gì dễ nhất và bỏ qua các yêu cầu phức tạp của khách hàng.
+C.
+Đảm bảo dự án thực hiện đầy đủ tất cả các công việc cần thiết, và CHỈ những công việc cần thiết đó để hoàn thành dự án thành công.
+Đáp án đúng
+D.
+Để mặc cho khách hàng tự ý thay đổi phạm vi bất cứ lúc nào mà không cần quản lý.

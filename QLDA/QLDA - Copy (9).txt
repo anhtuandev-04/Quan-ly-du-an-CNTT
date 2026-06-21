@@ -1,0 +1,650 @@
+1
+Lĩnh vực Quản lý nguồn nhân lực dự án (Project Human Resource Management) theo chuẩn truyền thống bao gồm các quy trình cốt lõi nào?
+
+✓ Đúng
+A.
+Tuyển dụng nhân sự mới hằng tuần, tính toán bảng lương và sa thải nhân viên.
+B.
+Lập kế hoạch quản lý nhân sự, hoán đắc/thuê tuyển đội ngũ, phát triển đội ngũ và quản lý nhóm dự án.
+Đáp án đúng
+C.
+Đánh giá chuyên môn kỹ thuật của ban giám đốc và đối tác kinh doanh bên ngoài.
+D.
+Thiết lập ma trận rủi ro tài chính cho toàn bộ hệ thống doanh nghiệp.
+2
+Công cụ nào dưới đây được sử dụng phổ biến nhất để mô tả mối quan hệ giữa các gói công việc trong WBS và các thành viên trong nhóm dự án nhằm đảm bảo mỗi nhiệm vụ đều có người thực hiện?
+
+✓ Đúng
+A.
+Biểu đồ thanh ngang Gantt.
+B.
+Sơ đồ xương cá Ishikawa.
+C.
+Ma trận phân công trách nhiệm (RAM - Responsibility Assignment Matrix).
+Đáp án đúng
+D.
+Sơ đồ mạng tiến độ dự án.
+3
+Trong ma trận phân công trách nhiệm dạng RACI, chữ cái "A" (Accountable) đại diện cho vai trò gì và có đặc điểm gì cần lưu ý?
+
+✓ Đúng
+A.
+Người chịu trách nhiệm giải trình cuối cùng về kết quả công việc; chỉ có duy nhất một chữ A cho mỗi nhiệm vụ.
+Đáp án đúng
+B.
+Người trực tiếp thực hiện công việc kỹ thuật; có thể có nhiều người cùng nhận vai trò này.
+C.
+Người cung cấp dịch vụ hỗ trợ pháp lý và tài chính nằm ngoài dự án.
+D.
+Người dùng cuối tham gia vào khâu chạy thử nghiệm hệ thống phần mềm.
+4
+Trong sơ đồ RACI, chữ cái "R" (Responsible) dùng để chỉ đối tượng nào dưới đây?
+
+✓ Đúng
+A.
+Người có quyền lực tối cao ký duyệt ngân sách đầu tư của dự án.
+B.
+Các chuyên gia hỗ trợ kỹ thuật đến từ công ty đối tác kinh doanh.
+C.
+Người trực tiếp bắt tay vào thực hiện công việc để tạo ra sản phẩm bàn giao.
+Đáp án đúng
+D.
+Cá nhân cần được thông báo sau khi công việc đã hoàn thành xong.
+5
+Kế hoạch quản lý nhân sự (Human Resource Management Plan) bắt buộc phải chứa thành phần nào dưới đây để quản lý vòng đời nhân sự?
+
+✓ Đúng
+A.
+Chi tiết mức lương cứng hằng tháng và số tài khoản ngân hàng của nhân viên.
+B.
+Vai trò và trách nhiệm, sơ đồ tổ chức dự án, kế hoạch giải phóng nhân sự và nhu cầu đào tạo.
+Đáp án đúng
+C.
+Mã nguồn mẫu của các module chức năng chính trong hệ thống.
+D.
+Danh mục các thiết bị phần cứng hạ tầng mạng cần mua sắm.
+6
+"Biểu đồ tài nguyên" (Resource Histogram) trong kế hoạch nhân sự đóng vai trò quan trọng như thế nào đối với nhà quản lý?
+
+— Bỏ qua
+A.
+Giúp PM tính toán chính xác tổng chi phí chìm của toàn bộ doanh nghiệp.
+B.
+Hiển thị số lượng giờ công hoặc số nhân sự cần thiết theo dòng thời gian, giúp phát hiện sớm tình trạng quá tải hoặc lãng phí nguồn lực.
+Đáp án đúng
+C.
+Tự động thay đổi ngày kết thúc của đường găng Critical Path trên hệ thống.
+D.
+Dùng để thay thế hoàn toàn cho tài liệu Điều lệ dự án Project Charter.
+7
+Hoạt động "Đánh giá hiệu suất dự án" (Project Performance Appraisals) thuộc quy trình nào và tập trung vào khía cạnh nào của nhân sự?
+
+— Bỏ qua
+A.
+Thuộc quy trình Quản lý nhóm dự án; tập trung vào việc đánh giá hiệu quả công việc thực tế, đưa ra phản hồi và giải quyết các vấn đề cá nhân.
+Đáp án đúng
+B.
+Thuộc quy trình Hoán đắc đội ngũ; tập trung vào việc phỏng vấn tuyển dụng người mới từ thị trường.
+C.
+Thuộc khâu Kiểm soát chất lượng; tập trung vào việc đếm số lượng lỗi trong code.
+D.
+Thuộc khâu Đóng dự án; tập trung vào việc tổ chức tiệc chúc mừng hoàn thành công việc.
+8
+Kỹ thuật giải quyết xung đột nào mang lại hiệu quả bền vững nhất và được coi là tốt nhất trong quản lý dự án nhờ hướng tới kết quả Win - Win?
+
+— Bỏ qua
+A.
+Kỹ thuật Ép buộc/Áp đặt (Forcing / Directing).
+B.
+Kỹ thuật Làm trơn/Né tránh (Smoothing / Accommodating).
+C.
+Kỹ thuật Hợp tác/Giải quyết vấn đề (Collaborating / Problem Solving).
+Đáp án đúng
+D.
+Kỹ thuật Thỏa hiệp/Dung hòa (Compromising).
+9
+Khi áp dụng kỹ thuật giải quyết xung đột "Hợp tác/Giải quyết vấn đề", PM cần thực hiện các bước hành động nào?
+
+— Bỏ qua
+A.
+Tập hợp các bên liên quan, thu thập thông tin từ nhiều góc nhìn, thảo luận cởi mở để tìm ra nguyên nhân gốc rễ và đồng thuận giải pháp tận gốc.
+Đáp án đúng
+B.
+Đơn phương đưa ra mệnh lệnh hành chính yêu cầu tất cả các bên phải nghe theo mà không cần giải thích.
+C.
+Nhấn mạnh vào các điểm đồng thuận tạm thời và né tránh thảo luận về các bất đồng cốt lõi.
+D.
+Yêu cầu nhà tài trợ sa thải ngay lập tức một bên để chấm dứt cuộc cãi vã.
+10
+Tình huống nào dưới đây thì kỹ thuật giải quyết xung đột "Làm trơn" (Smoothing / Accommodating) được coi là giải pháp phù hợp tạm thời?
+
+— Bỏ qua
+A.
+Khi vấn đề cực kỳ nghiêm trọng, liên quan đến an toàn hệ thống và cần ra quyết định khẩn cấp trong vòng 5 phút.
+B.
+Khi mối quan hệ giữa các bên quan trọng hơn bản thân vấn đề, hoặc cần hạ nhiệt căng thẳng để giữ hòa khí trước khi tìm giải pháp sau.
+Đáp án đúng
+C.
+Khi PM có đầy đủ quyền lực và muốn ép buộc đội ngũ phát triển phải tuân lệnh bằng mọi giá.
+D.
+Khi dự án bước vào ngày nghiệm thu cuối cùng và cần thanh lý hợp đồng.
+11
+Nhược điểm lớn nhất của kỹ thuật xử lý xung đột "Ép buộc/Áp đặt" (Forcing) là gì?
+
+— Bỏ qua
+A.
+Tốn quá nhiều thời gian thảo luận của các bên liên quan trong cuộc họp.
+B.
+Làm giảm toàn bộ chi phí tài chính tiêu tốn của dự án xuống mức bằng không.
+C.
+Thường tạo ra kết quả Win - Lose, gây ức chế tâm lý cho bên thua cuộc và hủy hoại tinh thần làm việc nhóm về lâu dài.
+Đáp án đúng
+D.
+Khiến cho khách hàng tự ý tăng thêm phạm vi dự án ngoài hợp đồng.
+12
+Trong giai đoạn Phân tích (Analysis) của dự án phần mềm, Giám đốc dự án (PM) cần đảm bảo đội ngũ hoàn thành yêu cầu kỹ thuật cốt lõi nào?
+
+— Bỏ qua
+A.
+Viết xong 100% mã nguồn chạy thực tế của module thanh toán trực tuyến.
+B.
+Thu thập, phân tích và làm rõ toàn bộ các yêu cầu chức năng, phi chức năng để chuyển hóa thành tài liệu đặc tả SRS hoàn chỉnh.
+Đáp án đúng
+C.
+Cài đặt hệ thống máy chủ mạng vật lý tại trung tâm dữ liệu của đối tác.
+D.
+Tổ chức các buổi đào tạo sử dụng hệ thống cho toàn bộ người dùng cuối.
+13
+Nhiệm vụ chính và trách nhiệm cốt lõi của một Người lập trình (Developer / Programmer) trong dự án phần mềm là gì?
+
+— Bỏ qua
+A.
+Đi đàm phán ký kết hợp đồng kinh tế và xin phê duyệt ngân sách tài chính.
+B.
+Chuyển hóa các tài liệu thiết kế kỹ thuật thành các dòng mã nguồn chạy ổn định, tự chạy Unit Test và chịu trách nhiệm về chất lượng code của mình.
+Đáp án đúng
+C.
+Viết kế hoạch truyền thông tổng thể và lập lịch trình quản lý rủi ro cho PM.
+D.
+Đại diện tổ chức đi tiếp đón và rà soát sự hài lòng của nhà tài trợ dự án.
+14
+Trách nhiệm của một Người lãnh đạo (Leader) trong quản lý dự án khác với một Người quản lý (Manager) thuần túy ở điểm nào?
+
+— Bỏ qua
+A.
+Người lãnh đạo tập trung vào việc thiết lập định hướng, truyền cảm hứng, tạo động lực và duy trì mối quan hệ tốt với môi trường bên ngoài; Người quản lý tập trung vào quy trình, kế hoạch và kiểm soát.
+Đáp án đúng
+B.
+Người quản lý chỉ làm việc ở đầu dự án, người lãnh đạo chỉ làm việc ở cuối dự án.
+C.
+Người lãnh đạo chịu trách nhiệm viết code, người quản lý chịu trách nhiệm chạy tester.
+D.
+Hai khái niệm này hoàn toàn trùng khớp nhau và không có bất kỳ điểm phân biệt nào.
+15
+Trong một tổ chức dự án nhỏ hoặc một Scrum Team tiêu chuẩn, một trưởng nhóm kỹ thuật (Technical Lead) nên quản lý hiệu quả trực tiếp khoảng bao nhiêu nhân viên lập trình?
+
+— Bỏ qua
+A.
+Từ 1 đến tối đa 2 nhân sự.
+B.
+Từ 5 đến tối đa 9 nhân sự (Quy tắc con số 7 $\pm$ 2).
+Đáp án đúng
+C.
+Từ 30 đến tối đa 50 nhân sự làm việc tập trung.
+D.
+Bắt buộc phải quản lý chính xác 100 lập trình viên.
+16
+Tại sao số lượng thành viên quản lý trực tiếp (Span of Control) từ 5 đến 9 người lại được coi là lý tưởng trong các nhóm dự án CNTT?
+
+— Bỏ qua
+A.
+Để công ty tiết kiệm 100% chi phí chi trả tiền lương hằng tháng.
+B.
+Đảm bảo khả năng giao tiếp thông suốt, tương tác chất lượng cao và giảm thiểu sự phức tạp của số lượng kênh truyền thông trong nhóm.
+Đáp án đúng
+C.
+Vì đây là quy định bắt buộc của luật lao động vĩ mô đối với ngành phần mềm.
+D.
+Giúp phần mềm làm ra tự động không phát sinh lỗi trong quá trình chạy thử.
+17
+Điểm khác biệt cốt lõi về mặt nhân sự giữa hình thức "Tổ chức theo dự án" (Projectized) và "Tổ chức theo chuyên môn/chức năng" (Functional) trong công ty phần mềm là gì?
+
+— Bỏ qua
+A.
+Theo dự án, nhân sự tập trung 100% làm việc dưới quyền PM; Theo chuyên môn, nhân sự ngồi tại phòng ban riêng và chịu sự quản lý trực tiếp của Trưởng phòng chức năng.
+Đáp án đúng
+B.
+Tổ chức theo chuyên môn có chi phí vận hành cao hơn tổ chức theo dự án rất nhiều.
+C.
+Tổ chức theo dự án không bao giờ thuê các lập trình viên có trình độ chuyên môn cao.
+D.
+Nhân sự theo chuyên môn được phép tự ý thay đổi ngày kết thúc của đường găng lịch trình.
+18
+Lợi ích lớn nhất của hình thức quản lý nhân lực theo "Tổ chuyên môn / phòng ban chức năng" là gì?
+
+— Bỏ qua
+A.
+Giúp PM có toàn quyền sinh sát và quyết định tối cao đối với nguồn lực.
+B.
+Thúc đẩy sự chuyên môn hóa sâu, dễ dàng chia sẻ tri thức kỹ thuật giữa các chuyên gia và nhân sự có lộ trình phát triển nghề nghiệp ổn định.
+Đáp án đúng
+C.
+Đảm bảo dự án luôn hoàn thành sớm hơn lịch trình kế hoạch ban đầu 50%.
+D.
+Loại bỏ hoàn toàn các xung đột về mặt lợi ích giữa các bên liên quan.
+19
+Hạn chế lớn nhất của hình thức quản lý nhân lực theo "Tổ chuyên môn / phòng ban chức năng" khi chạy dự án là gì?
+
+— Bỏ qua
+A.
+Nhân sự bị phân tán tư tưởng giữa việc phòng ban và việc dự án, giao tiếp giữa các phòng ban chậm và mục tiêu dự án không được ưu tiên tối cao.
+Đáp án đúng
+B.
+Khiến cho chi phí trực tiếp của dự án bị đẩy lên mức cao nhất do trùng lặp nguồn lực.
+C.
+Nhân viên dễ rơi vào trạng thái "vô gia cư" ngay sau khi dự án kết thúc thành công.
+D.
+Làm mất hoàn toàn vai trò của Nhà tài trợ dự án trong giai đoạn khởi động.
+20
+Vai trò chính và nhiệm vụ quan trọng nhất của một Phó giám đốc kỹ thuật (Technical Director / Tech Lead) trong dự án phần mềm là gì?
+
+— Bỏ qua
+A.
+Đi rà soát tiến độ giải ngân dòng tiền tài chính của phòng kế toán doanh nghiệp.
+B.
+Chịu trách nhiệm tối cao về mặt kiến trúc công nghệ, giải pháp kỹ thuật, rà soát chất lượng mã nguồn và giám sát công việc chuyên môn của đội lập trình.
+Đáp án đúng
+C.
+Thay mặt PM tổ chức cuộc họp kick-off để phân bổ lịch truyền thông cho khách hàng.
+D.
+Trực tiếp đi ký kết hợp đồng kinh tế và đàm phán giá cả mua sắm thiết bị hạ tầng.
+21
+Quy trình Quản lý nguồn nhân lực dự án bao gồm bao nhiêu bước chính theo tiêu chuẩn PMBOK truyền thống?
+
+— Bỏ qua
+A.
+3 bước.
+B.
+4 bước.
+Đáp án đúng
+C.
+5 bước.
+D.
+10 bước.
+22
+Trong giai đoạn Chấp nhận (Acceptance/UAT) của dự án, Giám đốc dự án (PM) cần tập trung thực hiện nhiệm vụ quan trọng nào?
+
+— Bỏ qua
+A.
+Bắt đầu viết những dòng code đầu tiên cho hệ thống phần mềm mẫu.
+B.
+Phối hợp với đại diện khách hàng để họ thực hiện rà soát, chạy thử nghiệm hệ thống và ký biên bản nghiệm thu chấp nhận sản phẩm chính thức.
+Đáp án đúng
+C.
+Tiến hành phân rã cấu trúc công việc WBS từ đầu để thay đổi phạm vi.
+D.
+Sa thải toàn bộ đội ngũ lập trình viên nhằm mục đích tiết kiệm ngân sách chi phí.
+23
+Trong giai đoạn Vận hành (Operations/Go-live) sau khi dự án kết thúc, nhiệm vụ nào dưới đây thuộc trách nhiệm chuyển giao của PM?
+
+— Bỏ qua
+A.
+Đảm bảo sản phẩm được chuyển giao mượt mà sang cho đội vận hành (Operations team), cung cấp tài liệu hướng dẫn và hỗ trợ kỹ thuật giai đoạn đầu theo cam kết.
+Đáp án đúng
+B.
+Tiếp tục yêu cầu lập trình viên viết thêm các tính năng lớn hoàn toàn mới miễn phí.
+C.
+Giữ bí mật tuyệt đối về mã nguồn và cơ sở dữ liệu không cho đội bảo trì biết.
+D.
+Đơn phương hủy bỏ toàn bộ các điều khoản bảo hành sản phẩm trên hợp đồng pháp lý.
+24
+Loại động lực nào xuất phát từ niềm đam mê công việc, sự tự hào về sản phẩm và mong muốn phát triển bản thân của chính người nhân viên (chứ không phải vì tiền hay danh tiếng)?
+
+— Bỏ qua
+A.
+Động lực xã hội bên ngoài.
+B.
+Động lực cưỡng ép hành chính.
+C.
+Động lực bên trong (Intrinsic Motivation).
+Đáp án đúng
+D.
+Động lực vật chất bên ngoài (Extrinsic Motivation).
+25
+Theo lý thuyết về động lực của Maslow (Tháp nhu cầu), nhu cầu nào nằm ở đỉnh tháp, phản ánh mong muốn được khẳng định bản thân, sáng tạo và cống hiến hết mình của nhân sự?
+
+— Bỏ qua
+A.
+Nhu cầu tự khẳng định bản thân (Self-actualization).
+Đáp án đúng
+B.
+Nhu cầu được tôn trọng và khẳng định địa vị xã hội.
+C.
+Nhu cầu an toàn về mặt tài chính và công việc ổn định.
+D.
+Nhu cầu vật chất cơ bản như ăn, mặc, ở, đi lại.
+26
+Kết quả đầu ra (Output) quan trọng nhất của tiến trình "Hoán đắc đội ngũ dự án" (Acquire Project Team) là gì?
+
+— Bỏ qua
+A.
+Cấu trúc phân rã công việc WBS hoàn chỉnh.
+B.
+Bảng phân bổ nhân sự dự án (Project Staff Assignments) và Lịch tài nguyên (Resource Calendars).
+Đáp án đúng
+C.
+Danh mục các rủi ro kỹ thuật liên quan đến chất lượng mã nguồn.
+D.
+Bản Điều lệ dự án đã được ký phê duyệt bởi hội đồng CCB.
+27
+Hoạt động nào dưới đây thuộc về tiến trình "Phát triển Đội ngũ dự án" (Develop Project Team)?
+
+— Bỏ qua
+A.
+Phỏng vấn và tuyển dụng các kỹ sư phần mềm từ thị trường bên ngoài vào công ty.
+B.
+Tổ chức các khóa đào tạo kỹ năng, các hoạt động xây dựng đội ngũ (Team-building) và thiết lập các quy tắc ứng xử chung (Ground Rules).
+Đáp án đúng
+C.
+Đánh giá xếp loại hiệu suất cuối năm để trừ lương nhân viên làm việc kém.
+D.
+Đóng các tài khoản tài chính và thanh lý hợp đồng kinh tế với nhà cung cấp.
+28
+"Mô hình phát triển nhóm của Tuckman" mô tả quá trình tiến hóa của một đội ngũ dự án đi qua các giai đoạn nào theo đúng trình tự?
+
+— Bỏ qua
+A.
+Storming -> Forming -> Norming -> Performing -> Adjourning.
+B.
+Forming -> Storming -> Norming -> Performing -> Adjourning.
+Đáp án đúng
+C.
+Forming -> Norming -> Storming -> Performing -> Adjourning.
+D.
+Performing -> Forming -> Storming -> Norming -> Adjourning.
+29
+Trong mô hình Tuckman, giai đoạn "Storming" (Sóng gió) có đặc điểm nổi bật nào mà PM cần chủ động quản lý?
+
+— Bỏ qua
+A.
+Các thành viên phối hợp với nhau cực kỳ ăn ý và không có bất kỳ bất đồng nào.
+B.
+Bắt đầu xuất hiện các xung đột, tranh chấp về mặt ý kiến kỹ thuật, quyền lực hoặc cách thức làm việc giữa các cá nhân trong nhóm.
+Đáp án đúng
+C.
+Nhóm tự động giải tán vì dự án đã hoàn thành bàn giao thành công.
+D.
+Thành viên mới gia nhập và giữ thái độ lịch sự, dè dặt để làm quen với nhau.
+30
+Tại sao việc thiết lập các "Quy tắc ứng xử chung" (Ground Rules) ngay từ đầu giai đoạn Forming lại quan trọng đối với quản lý nhân sự?
+
+— Bỏ qua
+A.
+Định hình các kỳ vọng về hành vi ứng xử, cách thức giao tiếp và cơ chế ra quyết định, giúp giảm thiểu các xung đột tiêu cực ở giai đoạn Storming.
+Đáp án đúng
+B.
+Giúp PM có lý do chính đáng để phạt tiền nhân viên khi họ viết code chậm.
+C.
+Thay thế hoàn toàn cho việc xây dựng ma trận phân công trách nhiệm RACI.
+D.
+Để ép buộc khách hàng không được đưa ra các yêu cầu thay đổi phạm vi.
+31
+Khi hai lập trình viên tranh cãi nảy lửa về việc lựa chọn kiến trúc hệ thống phần mềm, hành động nào dưới đây của PM thể hiện năng lực quản lý nhóm tốt nhất?
+
+— Bỏ qua
+A.
+Đứng về phía lập trình viên có mức lương cao hơn và phớt lờ người còn lại.
+B.
+Yêu cầu hai người tự giải quyết bằng cách đánh bài may rủi.
+C.
+Đóng vai trò điều phối, yêu cầu cả hai phân tích ưu nhược điểm dựa trên dữ liệu khách quan để cùng thống nhất phương án tối ưu (Hợp tác).
+Đáp án đúng
+D.
+Báo cáo lên ban giám đốc và yêu cầu sa thải cả hai người ngay lập tức.
+32
+Chỉ số nào dưới đây thường được sử dụng để đánh giá hiệu quả làm việc nhóm (Team Effectiveness) tổng thể của một dự án Agile Scrum?
+
+— Bỏ qua
+A.
+Số lượng trang tài liệu kỹ thuật viết được hằng tuần.
+B.
+Vận tốc của nhóm (Velocity - số lượng điểm câu chuyện công việc hoàn thành trong một Sprint) và tỷ lệ lỗi lọt lưới.
+Đáp án đúng
+C.
+Tổng số tiền ngân sách chi phí mà nhóm đã tiêu hết sạch.
+D.
+Số giờ công làm thêm giờ hằng đêm của các lập trình viên.
+33
+Khi một nhân sự chủ chốt trong đội ngũ dự án đột ngột xin nghỉ việc giữa chừng trong giai đoạn thực thi, PM nên áp dụng quy trình nào đầu tiên để xử lý vấn đề nhân sự này?
+
+— Bỏ qua
+A.
+Hủy bỏ dự án ngay lập tức và hoàn trả lại tiền đầu tư cho nhà tài trợ.
+B.
+Kích hoạt kế hoạch phản ứng rủi ro nhân sự, tìm kiếm nguồn lực dự phòng trong công ty hoặc khởi động quy trình tuyển dụng thay thế khẩn cấp.
+Đáp án đúng
+C.
+Ép buộc các thành viên còn lại phải làm việc 24/7 mà không tăng lương.
+D.
+Xóa bỏ hoàn toàn gói công việc do nhân sự đó chịu trách nhiệm ra khỏi WBS.
+34
+Triết lý quản lý nhân sự của Thuyết X (Theory X) do Douglas McGregor đề xuất dựa trên giả định nào về con người?
+
+— Bỏ qua
+A.
+Con người bản chất là thích làm việc, có tính tự giác cao và luôn tìm kiếm trách nhiệm.
+B.
+Con người chỉ làm việc tốt khi cơ cấu tổ chức của doanh nghiệp là ma trận mạnh.
+C.
+Con người bản chất là lười biếng, né tránh công việc và cần phải bị giám sát chặt chẽ, cưỡng ép hoặc đe dọa bằng hình phạt để làm việc.
+Đáp án đúng
+D.
+Con người chỉ có động lực làm việc khi được tự do sáng tạo mã nguồn phần mềm.
+35
+Ngược lại với Thuyết X, Thuyết Y (Theory Y) giả định điều gì về thái độ làm việc của nhân viên?
+
+— Bỏ qua
+A.
+Nhân viên coi việc làm việc là tự nhiên như vui chơi, nghỉ ngơi, họ có khả năng tự điều khiển, tự giác và có óc sáng tạo nếu có động lực phù hợp.
+Đáp án đúng
+B.
+Nhân viên chỉ làm việc bận rộn khi có sự xuất hiện của khách hàng tại văn phòng.
+C.
+Nhân viên bắt buộc phải bị đe dọa sa thải thì mới chịu chạy kiểm thử phần mềm.
+D.
+Nhân viên không quan tâm đến bất kỳ mục tiêu chiến lược nào của tổ chức.
+36
+Trong mô hình quản lý nhân sự, hiện tượng "Halo Effect" (Hiệu ứng hào quang) là một sai lầm phổ biến nào của PM khi cất nhắc nhân sự?
+
+— Bỏ qua
+A.
+Việc phân bổ quá nhiều ngân sách tài chính cho một lập trình viên xuất sắc.
+B.
+Việc giả định rằng một nhân sự làm rất giỏi ở một lĩnh vực chuyên môn cụ thể (ví dụ: lập trình xuất sắc) thì tự động sẽ quản lý dự án giỏi.
+Đáp án đúng
+C.
+Việc sa thải nhân viên chỉ dựa trên một lỗi sai sót nhỏ duy nhất của họ.
+D.
+Việc cho phép tất cả các thành viên trong nhóm tự do đi làm muộn.
+37
+Kỹ thuật "Thỏa hiệp / Dung hòa" (Compromising) trong giải quyết xung đột dẫn đến kết quả nào dưới đây cho các bên?
+
+— Bỏ qua
+A.
+Tạo ra kết quả Win - Win tuyệt đối, làm hài lòng 100% tất cả các bên.
+B.
+Mỗi bên chấp nhận nhường bước, từ bỏ một phần lợi ích của mình để đạt được giải pháp tạm thời (Kết quả Lose - Lose một phần).
+Đáp án đúng
+C.
+Một bên thắng cuộc hoàn toàn và bên còn lại chấp nhận thất bại trắng tay.
+D.
+Vấn đề xung đột được giải quyết triệt để và không bao giờ xuất hiện lại.
+38
+"Quyền lực chuyên môn" (Expert Power) của một nhà quản lý dự án được hình thành từ nguồn nào?
+
+— Bỏ qua
+A.
+Do nhà tài trợ dự án chính thức ký quyết định bổ nhiệm bằng văn bản hành chính.
+B.
+Do PM có mối quan hệ thân thiết cá nhân với ban giám đốc công ty.
+C.
+Từ kiến thức sâu rộng, kỹ năng vượt trội và uy tín chuyên môn của chính PM trong ngành công nghệ thông tin.
+Đáp án đúng
+D.
+Do PM nắm giữ quyền lực sinh sát, có quyền trừ lương hoặc sa thải nhân viên.
+39
+Khi một PM sử dụng hình phạt, đe dọa cắt giảm tiền thưởng hoặc khiển trách công khai để ép buộc nhân viên làm theo ý mình, PM đó đang sử dụng loại quyền lực nào?
+
+— Bỏ qua
+A.
+Quyền lực cưỡng ép (Coercive Power).
+Đáp án đúng
+B.
+Quyền lực hợp pháp (Legitimate Power).
+C.
+Quyền lực khen thưởng (Reward Power).
+D.
+Quyền lực lôi cuốn (Referent Power).
+40
+Việc luân chuyển nhân sự giữa các dự án trong một công ty phần mềm lớn theo cơ cấu tổ chức ma trận thường gây ra thách thức gì lớn nhất cho quản lý nhân sự?
+
+— Bỏ qua
+A.
+Làm tăng chi phí mua sắm các thiết bị phần cứng vật lý lên mức tối đa.
+B.
+Gây xung đột tranh chấp tài nguyên khan hiếm giữa các PM khác nhau và làm gián đoạn tính ổn định của nhóm phát triển.
+Đáp án đúng
+C.
+Khiến cho khách hàng không được phép thực hiện khâu nghiệm thu sản phẩm.
+D.
+Tự động xóa bỏ toàn bộ Nhật ký bài học kinh nghiệm của doanh nghiệp.
+41
+Triết lý quản lý nhân sự hiện đại nhấn mạnh điều gì đối với vai trò của Giám đốc dự án?
+
+— Bỏ qua
+A.
+PM phải là một nhà độc tài quyền lực, kiểm soát vi mô từng hành động của nhân viên.
+B.
+PM phải chuyển từ vai trò "Người chỉ huy và kiểm soát" sang vai trò "Nhà lãnh đạo phục vụ" (Servant Leader), hỗ trợ và giải phóng năng lực cho team.
+Đáp án đúng
+C.
+PM không cần quan tâm đến tiến độ lịch trình, chỉ cần làm nhân viên vui vẻ.
+D.
+PM phải tự mình chịu trách nhiệm viết 100% mã nguồn cho hệ thống phần mềm.
+42
+Công cụ "Đào tạo" (Training) được đưa vào kế hoạch quản lý nhân sự nhằm mục đích cốt lõi nào?
+
+— Bỏ qua
+A.
+Để kéo dài thời gian thực hiện dự án nhằm mục đích lấy thêm tiền đầu tư.
+B.
+Nâng cao năng lực chuyên môn cho các thành viên để họ đủ sức đáp ứng các yêu cầu kỹ thuật đặc thù của dự án, giảm tỷ lệ lỗi.
+Đáp án đúng
+C.
+Thay thế hoàn toàn cho việc xây dựng tài liệu tuyên bố phạm vi Scope Statement.
+D.
+Nhằm mục đích sa thải các nhân sự lâu năm của phòng ban chức năng.
+43
+Trong giai đoạn "Norming" (Ổn định) của mô hình Tuckman, nhóm dự án có đặc điểm hành vi nào?
+
+— Bỏ qua
+A.
+Các thành viên bắt đầu thấu hiểu, tôn trọng sự khác biệt, thiết lập các chuẩn mực làm việc chung và phối hợp nhịp nhàng hơn.
+Đáp án đúng
+B.
+Nhóm liên tục cãi vã, tranh chấp quyền lực và không thể thống nhất ý kiến.
+C.
+Các thành viên giữ thái độ xa cách, lịch sự xã giao và chưa dám chia sẻ thông tin.
+D.
+Nhóm đạt hiệu suất làm việc đỉnh cao, tự tổ chức và vận hành hoàn hảo độc lập.
+44
+Yếu tố nào dưới đây thuộc về "Động lực bên ngoài" (Extrinsic Motivation) đối với nhân viên dự án CNTT?
+
+— Bỏ qua
+A.
+Niềm vui sướng khi tự tay tối ưu hóa thành công một thuật toán lập trình khó.
+B.
+Sự tự hào khi sản phẩm phần mềm của mình giúp ích cho hàng triệu người dùng.
+C.
+Tiền lương thưởng hằng tháng, danh hiệu nhân viên xuất sắc, hoặc cơ hội được thăng chức lên vị trí quản lý.
+Đáp án đúng
+D.
+Mong muốn tự thân học hỏi thêm một ngôn ngữ lập trình mới để mở rộng tri thức.
+45
+Khi xây dựng sơ đồ tổ chức dự án (Project Organization Charts), mục đích chính là hiển thị điều gì?
+
+— Bỏ qua
+A.
+Mức thu nhập tài chính chi tiết của từng thành viên trong nhóm.
+B.
+Mối quan hệ thứ bậc, các kênh báo cáo chính thức và vị trí công việc của các thành viên trong dự án.
+Đáp án đúng
+C.
+Lịch trình tiến độ chi tiết dạng thanh ngang của các hoạt động.
+D.
+Danh mục các lỗi kỹ thuật nghiêm trọng được tìm thấy bởi đội tester.
+46
+Thuật ngữ "Colocation" (Bố trí ngồi chung) trong quản lý nhân sự dự án mang lại lợi ích gì?
+
+— Bỏ qua
+A.
+Đặt các thành viên chủ chốt của nhóm dự án ngồi làm việc cùng một vị trí vật lý để tăng cường khả năng giao tiếp trực tiếp, xây dựng lòng tin và đẩy nhanh tiến độ.
+Đáp án đúng
+B.
+Cho phép nhân viên tự do làm việc tại nhà mà không cần báo cáo tiến độ.
+C.
+Giúp doanh nghiệp tiết kiệm 100% chi phí chi trả tiền điện văn phòng.
+D.
+Loại bỏ hoàn toàn sự cần thiết của việc xây dựng ma trận RACI.
+47
+Ngược lại với Colocation, một "Nhóm dự án ảo" (Virtual Teams) đối mặt với rủi ro lớn nhất nào về mặt quản lý nhân sự?
+
+— Bỏ qua
+A.
+Chi phí thuê văn phòng làm việc tập trung bị đẩy lên quá cao.
+B.
+Rào cản về khoảng cách địa lý, lệch múi giờ, hiểu lầm về mặt văn hóa và nguy cơ giảm sút sự gắn kết, truyền thông kém hiệu quả.
+Đáp án đúng
+C.
+Thành viên trong nhóm bắt buộc phải có bằng cấp chuyên môn giống hệt nhau.
+D.
+Nhà tài trợ dự án không được phép cung cấp nguồn lực tài chính chi trả lương.
+48
+Quy trình "Phát triển Đội ngũ dự án" hướng tới mục tiêu tối cao nào dưới đây?
+
+— Bỏ qua
+A.
+Tìm kiếm các lý do kỹ thuật chính đáng để giảm bớt lương thưởng của nhân viên.
+B.
+Nâng cao năng lực cá nhân, cải thiện sự tương tác giữa các thành viên và xây dựng môi trường làm việc nhóm tích cực để nâng cao hiệu suất tổng thể.
+Đáp án đúng
+C.
+Ép buộc khách hàng phải ký biên bản nghiệm thu sản phẩm mẫu suôn sẻ.
+D.
+Thay thế toàn bộ mã nguồn của hệ thống phần mềm bằng các công cụ tự động hóa.
+49
+Trong thuyết Hai yếu tố của Herzberg (Motivation-Hygiene Theory), yếu tố nào dưới đây được phân loại vào nhóm "Yếu tố duy trì/vệ sinh" (Hygiene Factors - nếu thiếu sẽ gây bất mãn, nhưng nếu có đầy đủ cũng không giúp tăng động lực làm việc mạnh mẽ)?
+
+— Bỏ qua
+A.
+Sự thăng tiến nghề nghiệp, sự công nhận thành tích và tính thách thức của công việc.
+B.
+Điều kiện môi trường làm việc, tiền lương cơ bản, chính sách của công ty và mối quan hệ với cấp trên.
+Đáp án đúng
+C.
+Niềm đam mê sáng tạo mã nguồn và tự hào về chất lượng sản phẩm phần mềm.
+D.
+Cơ hội được tự mình ra các quyết định kiến trúc kỹ thuật lớn.
+50
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với lĩnh vực Quản lý nguồn nhân lực dự án là gì?
+
+— Bỏ qua
+A.
+Con người chỉ là các tài nguyên máy móc (Resources), cần phải được khai thác tối đa công suất bất chấp sức khỏe và tâm lý của họ.
+B.
+Để mặc cho nội bộ nhóm tự do xung đột, tranh chấp quyền lực và không cần can thiệp giải quyết.
+C.
+Dự án phần mềm được xây dựng bởi con người; quản lý nhân sự tốt là tôn trọng, lắng nghe, tạo động lực, làm rõ trách nhiệm và chủ động xây dựng một đội ngũ gắn kết, hiệu suất cao.
+Đáp án đúng
+D.
+Chỉ tập trung vào việc viết các quy định hành chính thật nghiêm khắc để răn đe nhân viên hằng ngày.

@@ -1,0 +1,521 @@
+1
+Lĩnh vực Quản lý các bên liên quan dự án (Project Stakeholder Management) theo chuẩn PMBOK bao gồm bao nhiêu tiến trình chính?
+
+✗ Sai
+A.
+3 tiến trình.
+B.
+4 tiến trình.
+Đáp án đúng
+C.
+5 tiến trình.
+D.
+6 tiến trình.
+Bạn chọn
+2
+Ý nào dưới đây mô tả đúng nhất về thứ tự thực hiện các bước trong quy trình quản lý các bên liên quan?
+
+✓ Đúng
+A.
+Nhận diện các bên liên quan -> Lập kế hoạch quản lý -> Quản lý sự gắn kết -> Theo dõi sự gắn kết.
+Đáp án đúng
+B.
+Lập kế hoạch quản lý -> Nhận diện các bên liên quan -> Quản lý sự gắn kết -> Theo dõi sự gắn kết.
+C.
+Nhận diện các bên liên quan -> Quản lý sự gắn kết -> Lập kế hoạch quản lý -> Nghiệm thu sản phẩm.
+D.
+Phân tích ma trận quyền hạn -> Ký Điều lệ dự án -> Lập kế hoạch truyền thông -> Đóng dự án.
+3
+Khái niệm "Bên liên quan" (Stakeholder) trong quản lý dự án được định nghĩa là gì?
+
+✓ Đúng
+A.
+Chỉ bao gồm những người trực tiếp bỏ tiền túi ra tài trợ tài chính cho dự án.
+B.
+Chỉ bao gồm đội ngũ kỹ sư phần mềm trực tiếp tham gia viết code hằng ngày.
+C.
+Cá nhân, nhóm hoặc tổ chức có thể ảnh hưởng, bị ảnh hưởng hoặc tự nhận thấy mình bị ảnh hưởng bởi một quyết định, hoạt động hoặc kết quả của dự án.
+Đáp án đúng
+D.
+Các đại lý độc quyền phân phối sản phẩm phần mềm ra thị trường bên ngoài.
+4
+Tại sao bước "Nhận diện các bên liên quan" (Identify Stakeholders) bắt buộc phải được thực hiện cực kỳ sớm, ngay từ khi khởi động dự án?
+
+✓ Đúng
+A.
+Để hiểu rõ kỳ vọng của họ ngay từ đầu, tạo nền tảng xây dựng chiến lược gắn kết phù hợp và tránh phát sinh xung đột lớn ở giai đoạn muộn.
+Đáp án đúng
+B.
+Nhằm mục đích sa thải sớm các nhân sự không đạt hiệu suất cao trong công ty.
+C.
+Để PM tự ý tăng ngân sách chi phí dự án lên mà không cần thông qua phê duyệt.
+D.
+Nhằm loại bỏ hoàn toàn sự cần thiết của quy trình lập kế hoạch quản lý rủi ro.
+5
+Tài liệu quan trọng nào là kết quả đầu ra (Output) cốt lõi của quy trình nhận diện các bên liên quan?
+
+✓ Đúng
+A.
+Cấu trúc phân rã công việc WBS.
+B.
+Kế hoạch quản lý truyền thông tổng thể.
+C.
+Bản đăng ký các bên liên quan (Stakeholder Register).
+Đáp án đúng
+D.
+Điều lệ dự án Project Charter.
+6
+Bản đăng ký các bên liên quan (Stakeholder Register) thông thường bắt buộc phải chứa nhóm thông tin nào dưới đây?
+
+— Bỏ qua
+A.
+Thông tin định danh (tên, chức vụ, liên hệ), thông tin đánh giá (kỳ vọng, mức độ ảnh hưởng) và phân loại bên liên quan.
+Đáp án đúng
+B.
+Bảng lương chi tiết và số tài khoản ngân hàng cá nhân của từng kỹ sư.
+C.
+Toàn bộ các đoạn mã nguồn và mật khẩu quản trị hệ thống của dự án.
+D.
+Chi phí chìm của các dự án công nghệ thông tin đã bị hủy bỏ trước đây.
+7
+Công cụ phân tích các bên liên quan nào phân loại đối tượng dựa trên mức độ quyền lực chính thức và mức độ quan tâm của họ đối với kết quả dự án?
+
+— Bỏ qua
+A.
+Sơ đồ xương cá Ishikawa.
+B.
+Ma trận Quyền hạn / Lợi ích (Power / Interest Grid).
+Đáp án đúng
+C.
+Biểu đồ kiểm soát Control Chart.
+D.
+Ma trận phân công trách nhiệm RACI.
+8
+Theo ma trận Quyền hạn / Lợi ích, nhóm bên liên quan có "Quyền lực cao và Mức độ quan tâm cao" (như Nhà tài trợ tối cao) cần được PM quản lý theo chiến lược nào?
+
+— Bỏ qua
+A.
+Quản lý chặt chẽ (Manage Closely) và chủ động lôi kéo họ tham gia vào các quyết định lớn.
+Đáp án đúng
+B.
+Chỉ cần giữ cho họ nhận được đầy đủ thông tin tối thiểu (Keep Informed).
+C.
+Giữ cho họ luôn hài lòng bằng cách đáp ứng các báo cáo định kỳ (Keep Satisfied).
+D.
+Giám sát với nỗ lực tối thiểu và không cần giao tiếp thường xuyên (Monitor).
+9
+Đối với nhóm bên liên quan có "Quyền lực cao nhưng Mức độ quan tâm thấp" (ví dụ: Giám đốc tài chính của tập đoàn), chiến lược quản lý phù hợp nhất của PM là gì?
+
+— Bỏ qua
+A.
+Quản lý chặt chẽ và yêu cầu họ tham gia họp hằng ngày hằng giờ.
+B.
+Giám sát với nỗ lực tối thiểu và phớt lờ hoàn toàn các ý kiến của họ.
+C.
+Giữ cho họ luôn hài lòng (Keep Satisfied) để tránh việc họ sử dụng quyền lực gây cản trở dự án.
+Đáp án đúng
+D.
+Yêu cầu họ trực tiếp tham gia viết tài liệu đặc tả yêu cầu chức năng SRS.
+10
+Chiến lược nào áp dụng cho nhóm bên liên quan có "Quyền lực thấp nhưng Mức độ quan tâm rất cao" (ví dụ: người dùng cuối trực tiếp chạy hệ thống hằng ngày)?
+
+— Bỏ qua
+A.
+Giữ cho họ luôn nhận được thông tin đầy đủ (Keep Informed), lắng nghe phản hồi của họ để cải tiến sản phẩm.
+Đáp án đúng
+B.
+Áp đặt mệnh lệnh hành chính yêu cầu họ im lặng và tuân thủ tuyệt đối.
+C.
+Quản lý chặt chẽ như nhóm nhà tài trợ tối cao của dự án.
+D.
+Loại bỏ họ ra khỏi Bản đăng ký các bên liên quan để tiết kiệm thời gian giao tiếp.
+11
+Yếu tố môi trường doanh nghiệp (EEFs) nào dưới đây có thể ảnh hưởng trực tiếp đến quá trình xác định các bên liên quan trong dự án?
+
+— Bỏ qua
+A.
+Biểu mẫu bản đăng ký các bên liên quan cũ của công ty.
+B.
+Văn hóa tổ chức, cơ cấu chính trị của doanh nghiệp, các kênh truyền thông có sẵn và xu hướng thị trường.
+Đáp án đúng
+C.
+Nhật ký bài học kinh nghiệm của các dự án phần mềm năm trước.
+D.
+Quy trình xử lý yêu cầu thay đổi phạm vi đã chuẩn hóa của tổ chức.
+12
+Tiến trình "Lập kế hoạch quản lý các bên liên quan" (Plan Stakeholder Engagement) nhằm mục đích cốt lõi gì?
+
+— Bỏ qua
+A.
+Tổ chức các buổi phỏng vấn tuyển dụng kỹ sư lập trình từ thị trường bên ngoài.
+B.
+Xây dựng các chiến lược và kế hoạch hành động cụ thể để lôi kéo các bên liên quan tham gia hiệu quả, dựa trên phân tích nhu cầu và lợi ích của họ.
+Đáp án đúng
+C.
+Đếm số lượng lỗi phát sinh trong mã nguồn để phạt tiền nhân viên kỹ thuật.
+D.
+Thay thế hoàn toàn cho việc xây dựng đường cơ sở tiến độ lịch trình.
+13
+Công cụ nào dưới đây là quan trọng nhất để giúp PM so sánh mức độ gắn kết thực tế hiện tại của các bên liên quan với mức độ gắn kết mong muốn của dự án?
+
+— Bỏ qua
+A.
+Biểu đồ tổ chức tần suất Histogram.
+B.
+Ma trận đánh giá mức độ gắn kết của các bên liên quan (Stakeholder Engagement Assessment Matrix).
+Đáp án đúng
+C.
+Sơ đồ mạng tiến độ dự án ưu tiên PDM.
+D.
+Phương pháp đường găng Critical Path Method.
+14
+Trong Ma trận đánh giá mức độ gắn kết, trạng thái một bên liên quan chủ động nhận thức về dự án, hỗ trợ mạnh mẽ và cống hiến cho sự thành công của dự án được gọi là gì?
+
+— Bỏ qua
+A.
+Trạng thái Kháng cự (Resistant).
+B.
+Trạng thái Trung lập (Neutral).
+C.
+Trạng thái Ủng hộ (Supportive).
+D.
+Trạng thái Dẫn dắt / Khởi xướng (Leading).
+Đáp án đúng
+15
+Trạng thái một bên liên quan biết về dự án nhưng hoàn toàn không đồng ý với các thay đổi và có thể gây cản trở tiến độ được ký hiệu là gì trên ma trận gắn kết?
+
+— Bỏ qua
+A.
+Trạng thái Kháng cự (Resistant).
+Đáp án đúng
+B.
+Trạng thái Không nhận thức (Unaware).
+C.
+Trạng thái Trung lập (Neutral).
+D.
+Trạng thái Dẫn dắt (Leading).
+16
+Tiến trình "Quản lý sự gắn kết của các bên liên quan" (Manage Stakeholder Engagement) được hiểu là hoạt động gì trong giai đoạn thực thi?
+
+— Bỏ qua
+A.
+Việc đơn phương thay đổi mục tiêu ngân sách chi phí dự án mà không báo cáo.
+B.
+Việc giao tiếp và làm việc với các bên liên quan để đáp ứng nhu cầu/kỳ vọng của họ, giải quyết các vấn đề phát sinh và thúc đẩy sự tham gia phù hợp.
+Đáp án đúng
+C.
+Việc sa thải toàn bộ các nhà cung cấp thiết bị hạ tầng mạng bên ngoài.
+D.
+Việc chạy các đoạn script tự động kiểm thử để tìm lỗi trong hệ thống phần mềm.
+17
+Để xử lý hiệu quả một bên liên quan có tâm lý "Kháng cự" trở thành "Ủng hộ", hành động nào dưới đây của PM là đúng đắn?
+
+— Bỏ qua
+A.
+Loại bỏ hoàn toàn tên của họ ra khỏi danh sách gửi báo cáo trạng thái dự án.
+B.
+Chủ động gặp gỡ trực tiếp, lắng nghe lo ngại của họ, giải thích lợi ích dự án mang lại và lôi kéo họ tham gia vào một số khâu rà soát phù hợp.
+Đáp án đúng
+C.
+Sử dụng quyền lực cưỡng ép yêu cầu họ phải tuân thủ mệnh lệnh mà không giải thích.
+D.
+Chờ đợi đến cuối dự án để xem tâm lý của họ có tự động thay đổi hay không.
+18
+Trong quản lý các bên liên quan, công cụ "Kỹ năng giao tiếp" (Communication Skills) đóng vai trò sống còn như thế nào đối với PM?
+
+— Bỏ qua
+A.
+Giúp truyền tải thông tin rõ ràng, đàm phán thương lượng, giải quyết mâu thuẫn lợi ích và duy trì các mối quan hệ tích cực, tin tưởng lẫn nhau.
+Đáp án đúng
+B.
+Giúp phần mềm tự động không gặp phải bất kỳ một lỗi bảo mật nghiêm trọng nào.
+C.
+Thay thế hoàn toàn cho việc phân rã công việc thành cấu trúc cây WBS.
+D.
+Để PM có lý do từ chối không tiếp đón đại diện người dùng của phía khách hàng.
+19
+Việc sử dụng công cụ "Đánh giá của Chuyên gia" (Expert Judgment) giúp ích gì cho quy trình quản lý các bên liên quan?
+
+— Bỏ qua
+A.
+Cho phép chuyên gia tự ý thay đổi phạm vi dự án mà không cần thông qua CCB.
+B.
+Tận dụng kinh nghiệm, sự hiểu biết sâu sắc của các cá nhân lâu năm về chính trị, văn hóa tổ chức để định hình chiến lược lôi kéo các bên liên quan chính xác nhất.
+Đáp án đúng
+C.
+Giúp doanh nghiệp tiết kiệm 100% chi phí tài chính chi trả tiền lương nhân sự.
+D.
+Thay thế hoàn toàn cho việc tính toán các chỉ số tài chính CV và SV của EVM.
+20
+Tại sao việc quản lý tốt các bên liên quan lại có ảnh hưởng trực tiếp và quyết định đến sự thành bại tối cao của dự án CNTT?
+
+— Bỏ qua
+A.
+Vì sự không hài lòng hoặc thiếu đồng thuận của một bên liên quan chủ chốt (như Nhà tài trợ hoặc Khách hàng) có thể dẫn đến việc dự án bị cắt kinh phí hoặc từ chối nghiệm thu.
+Đáp án đúng
+B.
+Vì các bên liên quan là những người trực tiếp ngồi viết code phần mềm hằng ngày.
+C.
+Vì quản lý bên liên quan tốt giúp máy tính tự động tăng tốc hiệu năng lên gấp đôi.
+D.
+Nhằm giúp công ty trốn tránh hoàn toàn các nghĩa vụ nghĩa vụ thuế đối với nhà nước.
+21
+Những đối tượng nào dưới đây có tầm ảnh hưởng lớn nhất, trực tiếp định hình và phê duyệt nội dung của Điều lệ dự án (Project Charter)?
+
+— Bỏ qua
+A.
+Đội ngũ nhân viên kiểm thử phần mềm nội bộ (Testers).
+B.
+Nhà tài trợ dự án (Sponsor), Quản lý cấp cao (Executives) và Khách hàng cốt lõi.
+Đáp án đúng
+C.
+Nhân viên trực tổng đài hỗ trợ kỹ thuật IT Helpdesk của doanh nghiệp.
+D.
+Đại diện các công ty thầu phụ cung cấp thiết bị văn phòng đắt tiền.
+22
+Hoạt động nào dưới đây thuộc về tiến trình "Theo dõi sự gắn kết của các bên liên quan" (Monitor Stakeholder Engagement)?
+
+— Bỏ qua
+A.
+Tiến hành viết bản mô tả công việc dự án SOW từ giai đoạn sơ khai đầu tiên.
+B.
+Giám sát tổng thể các mối quan hệ và điều chỉnh các chiến lược, kế hoạch lôi kéo nhằm tối ưu hóa sự gắn kết của họ khi bối cảnh dự án thay đổi.
+Đáp án đúng
+C.
+Tổ chức khóa đào tạo viết code chuẩn bảo mật cho các kỹ sư phần mềm.
+D.
+Quyết toán toàn bộ ngân sách dòng tiền tài chính tổng thể với phòng kế toán.
+23
+Khi một dự án phần mềm có thêm một thành viên mới gia nhập vào ban quản lý cấp cao của phía khách hàng, hành động đầu tiên PM cần thực hiện là gì?
+
+— Bỏ qua
+A.
+Yêu cầu lập trình viên dừng toàn bộ công việc viết code lại để chờ lệnh mới.
+B.
+Cập nhật nhân sự mới này vào Bản đăng ký các bên liên quan và tiến hành phân tích mức độ quyền lực/lợi ích của họ.
+Đáp án đúng
+C.
+Đơn phương kéo dài thời gian hoàn thành dự án trên hệ thống thêm 1 tháng.
+D.
+Phớt lờ và tiếp tục làm việc với đại diện khách hàng cũ như bình thường.
+24
+Hệ thống thông tin quản lý dự án (PMIS) hỗ trợ quản lý các bên liên quan thông qua cơ chế nào dưới đây?
+
+— Bỏ qua
+A.
+Tự động viết toàn bộ các đoạn mã nguồn phức tạp thay cho lập trình viên.
+B.
+Cung cấp các công cụ lưu trữ dữ liệu, phân phối báo cáo hiệu suất và lịch trình tự động đến đúng các bên liên quan theo kế hoạch.
+Đáp án đúng
+C.
+Tự động phê duyệt mọi yêu cầu thay đổi phạm vi mà không cần qua hội đồng CCB.
+D.
+Thay thế hoàn toàn cho năng lực thấu cảm và lắng nghe của Giám đốc dự án.
+25
+"Kỹ năng liên cá nhân và đồng đội" (Interpersonal and Team Skills) nào dưới đây là bắt buộc phải có của PM khi làm việc với các bên liên quan bất đồng ý kiến?
+
+— Bỏ qua
+A.
+Năng lực quản lý xung đột, kỹ năng thuyết phục, năng lực chính trị và sự thấu hiểu văn hóa.
+Đáp án đúng
+B.
+Tốc độ gõ bàn phím máy tính nhanh và khả năng sửa lỗi phần cứng vật lý.
+C.
+Việc sở hữu nhiều bằng cấp chứng chỉ kỹ thuật lập trình chuyên sâu của nước ngoài.
+D.
+Sự lạnh lùng, xa cách và từ chối tham gia thảo luận trực tiếp hằng ngày.
+26
+Điều gì xảy ra nếu tại khâu rà soát, PM phát hiện ra một bên liên quan quan trọng đang ở trạng thái Kháng cự (Resistant) nhưng mong muốn của dự án là họ phải ở trạng thái Ủng hộ (Supportive)?
+
+— Bỏ qua
+A.
+Dự án tự động được coi là thất bại và phải làm thủ tục đóng ngay lập tức.
+B.
+PM phải thiết kế các hành động truyền thông và lôi kéo cụ thể trong Kế hoạch quản lý để từng bước dịch chuyển trạng thái gắn kết của họ.
+Đáp án đúng
+C.
+PM có quyền yêu cầu cơ quan công an can thiệp cưỡng ép họ phải ủng hộ dự án.
+D.
+Bản đăng ký các bên liên quan sẽ tự động xóa tên của đối tượng đó ra khỏi hệ thống.
+27
+Khái niệm "Quản lý kỳ vọng" (Expectation Management) của các bên liên quan được hiểu là gì?
+
+— Bỏ qua
+A.
+Việc liên tục giao tiếp, làm rõ những gì dự án SẼ bàn giao và những gì KHÔNG bàn giao, giúp các bên có góc nhìn thực tế, tránh ảo tưởng sai lệch.
+Đáp án đúng
+B.
+Việc hứa hẹn đáp ứng 100% tất cả các yêu cầu tự phát của khách hàng bằng mọi giá.
+C.
+Việc ép buộc đội ngũ phát triển phải cam kết sản phẩm phần mềm tuyệt đối không có bug.
+D.
+Việc tự ý tăng ngân sách dự toán chi phí lên mức vô hạn để làm hài lòng nhà tài trợ.
+28
+"Mô hình Tiêu điểm" (Salience Model) phân loại các bên liên quan dựa trên việc kết hợp 3 thuộc tính nào dưới đây?
+
+— Bỏ qua
+A.
+Chi phí, Thời gian và Phạm vi của gói công việc WBS.
+B.
+Quyền lực (Power), Tính hợp pháp (Legitimacy) và Tính khẩn cấp (Urgency).
+Đáp án đúng
+C.
+Trình độ học vấn, Mức thu nhập tài chính và Độ tuổi cá nhân.
+D.
+Số lượng lỗi phát hiện, Số giờ làm thêm giờ và Số dòng lệnh code viết được.
+29
+Tài liệu nào dưới đây cung cấp thông tin hướng dẫn chi tiết về quy trình leo thang giải quyết xung đột (Escalation Process) khi có tranh chấp lợi ích lớn giữa các bên liên quan mà PM không tự giải quyết được?
+
+— Bỏ qua
+A.
+Tài liệu đặc tả yêu cầu chức năng SRS.
+B.
+Kế hoạch quản lý truyền thông và Kế hoạch quản lý các bên liên quan.
+Đáp án đúng
+C.
+Sơ đồ cơ cấu tổ chức của phòng ban chức năng doanh nghiệp.
+D.
+Biên bản nghiệm thu sản phẩm mẫu chạy thử ban đầu.
+30
+Khi một yêu cầu thay đổi (Change Request) từ một bên liên quan được Hội đồng CCB phê duyệt, tiến trình nào trong quản lý các bên liên quan cần được thực hiện cập nhật?
+
+— Bỏ qua
+A.
+Tiến trình nhận diện các bên liên quan từ đầu.
+B.
+Cập nhật Bản đăng ký các bên liên quan và điều chỉnh Kế hoạch quản lý sự gắn kết cho phù hợp với bối cảnh mới.
+Đáp án đúng
+C.
+Tự động đóng toàn bộ các hợp đồng mua sắm với các nhà cung cấp bên ngoài.
+D.
+Sa thải toàn bộ đội ngũ nhân viên kiểm thử phần mềm để tuyển người mới.
+31
+Việc thu thập thông tin để phân tích các bên liên quan có thể sử dụng phương pháp khoa học nào dưới đây?
+
+— Bỏ qua
+A.
+Phỏng vấn sâu, động não nhóm (Brainstorming), bảng khảo sát và rà soát tài sản quy trình tổ chức (OPAs).
+Đáp án đúng
+B.
+Tự ý cài đặt phần mềm gián điệp để theo dõi lịch sử duyệt web của đối tác.
+C.
+Suy đoán cảm tính chủ quan một mình của PM mà không cần kiểm chứng dữ liệu.
+D.
+Lấy ngẫu nhiên dữ liệu từ bảng báo cáo tài chính của một công ty đối thủ cạnh tranh.
+32
+Sự khác biệt cốt lõi giữa "Khách hàng" (Customer) và "Người dùng cuối" (End-user) trong bối cảnh quản lý các bên liên quan là gì?
+
+— Bỏ qua
+A.
+Khách hàng là người viết code phần mềm, người dùng cuối là người chạy tester hệ thống.
+B.
+Khách hàng thường là người đại diện ký hợp đồng, trả tiền và nghiệm thu; Người dùng cuối là người trực tiếp sử dụng thao tác trên phần mềm hằng ngày.
+Đáp án đúng
+C.
+Khách hàng luôn có quyền lực thấp hơn rất nhiều so với người dùng cuối trong dự án.
+D.
+Hai đối tượng này bắt buộc phải là một người duy nhất và không bao giờ được tách rời.
+33
+Khi một dự án phần mềm phục vụ cộng đồng gặp phải rủi ro bị một nhóm người dùng tẩy chay do lo ngại về quyền riêng tư dữ liệu, đây là sự thất bại ở khâu nào?
+
+— Bỏ qua
+A.
+Khâu tính toán chỉ số hiệu suất chi phí CPI của phòng kế toán công ty.
+B.
+Thất bại trong việc nhận diện đầy đủ các bên liên quan và thiếu chiến lược quản lý truyền thông, gắn kết phù hợp để giải tỏa lo ngại.
+Đáp án đúng
+C.
+Do lập trình viên viết code bị sai cú pháp khiến phần mềm không thể biên dịch.
+D.
+Do nhà tài trợ ký ban hành bản Điều lệ dự án Project Charter quá muộn.
+34
+Công cụ "Họp mặt" (Meetings) trong quản lý các bên liên quan thường được sử dụng hiệu quả nhất nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Thảo luận, trao đổi thông tin, giải quyết các vấn đề tồn đọng, đạt được sự đồng thuận và duy trì mối quan hệ gắn kết bền vững.
+Đáp án đúng
+B.
+Để PM có không gian riêng tư khiển trách công khai các thành viên viết code chậm.
+C.
+Tự động tăng giá trị hợp đồng kinh tế lên gấp đôi mà không cần qua quy trình CCB.
+D.
+Thay thế hoàn toàn cho việc xây dựng tài liệu Thuyết minh công việc SOW mua sắm.
+35
+Yếu tố nào dưới đây thuộc về "Tài sản quy trình tổ chức" (OPAs) có thể hỗ trợ đắc lực cho PM khi lập kế hoạch quản lý các bên liên quan?
+
+— Bỏ qua
+A.
+Xu hướng lạm phát và biến động giá cả phần cứng trên thị trường toàn cầu.
+B.
+Các bài học kinh nghiệm được lưu trữ, biểu mẫu kế hoạch cũ và chính sách quản lý giao tiếp chuẩn của công ty.
+Đáp án đúng
+C.
+Quy định pháp luật về an toàn thông tin mạng của cơ quan nhà nước.
+D.
+Hệ thống máy chủ mạng hạ tầng đám mây đang sử dụng của doanh nghiệp.
+36
+Một chiến lược quản lý các bên liên quan được coi là thông minh và nhạy bén khi nào?
+
+— Bỏ qua
+A.
+Khi chiến lược đó tìm cách đáp ứng vô điều kiện tất cả mọi ý muốn của khách hàng.
+B.
+Khi PM giữ bí mật tuyệt đối toàn bộ kế hoạch và không cho bất kỳ ai biết nội dung.
+C.
+Khi nó nhận diện chính xác các mối quan hệ quyền lực ngầm, văn hóa ứng xử để đưa ra các biện pháp giao tiếp khéo léo, tinh tế bảo vệ dự án.
+Đáp án đúng
+D.
+Khi nó được viết dài trên 500 trang giấy và chứa đầy các thuật ngữ kỹ thuật phức tạp.
+37
+Khi có sự xung đột gay gắt về mặt lợi ích giữa Nhà tài trợ dự án (Sponsor) và Khách hàng (Customer), PM nên đóng vai trò gì?
+
+— Bỏ qua
+A.
+Người điều phối trung gian, phân tích tác động khách quan dựa trên bộ ba ràng buộc để giúp hai bên tìm ra giải pháp dung hòa tối ưu nhất.
+Đáp án đúng
+B.
+Đứng về phía khách hàng hoàn toàn và tìm cách phớt lờ, cắt đứt giao tiếp với nhà tài trợ.
+C.
+Đơn phương đưa ra quyết định kỹ thuật cá nhân mà không cần quan tâm đến ý kiến của cả hai bên.
+D.
+Xin từ chức ngay lập tức để né tránh việc phải giải quyết xung đột lợi ích này.
+38
+Kết quả đầu ra nào dưới đây của tiến trình Quản lý sự gắn kết của các bên liên quan sẽ làm thay đổi Kế hoạch quản lý dự án tổng thể?
+
+— Bỏ qua
+A.
+Bản cập nhật số điện thoại liên lạc của nhân viên kiểm thử phần mềm.
+B.
+Các yêu cầu thay đổi (Change Requests) đã qua rà soát tác động toàn diện và trình lên hội đồng CCB.
+Đáp án đúng
+C.
+Nhật ký bài học kinh nghiệm lịch sử của dự án mười năm trước.
+D.
+Biên bản ghi chép cuộc họp hằng ngày của nhóm kỹ sư lập trình.
+39
+Việc PM chủ động cập nhật "Nhật ký các vấn đề" (Issue Log) liên tục khi làm việc với các bên liên quan nhằm mục đích gì?
+
+— Bỏ qua
+A.
+Đảm bảo mọi thắc mắc, khiếu nại hoặc bất mãn của họ đều được ghi nhận, phân công người xử lý và theo dõi chặt chẽ cho đến khi giải quyết xong.
+Đáp án đúng
+B.
+Để PM có bằng chứng sa thải ngay lập tức các bên liên quan có thái độ tiêu cực.
+C.
+Giúp tự động miễn trừ toàn bộ trách nhiệm bảo hành sản phẩm phần mềm sau này.
+D.
+Để hệ thống máy chủ mạng tự động không gặp phải bất kỳ sự cố kỹ thuật nào.
+40
+Tư duy đúng đắn nhất của một nhà quản lý dự án CNTT chuyên nghiệp đối với lĩnh vực Quản lý các bên liên quan dự án là gì?
+
+— Bỏ qua
+A.
+Các bên liên quan là những thế lực phiền phức luôn tìm cách gây khó dễ, PM nên hạn chế tối đa việc giao tiếp với họ.
+B.
+Chỉ cần làm vừa lòng nhà tài trợ dự án, còn khách hàng hay người dùng cuối không có vai trò quan trọng gì.
+C.
+Sự đồng thuận, ủng hộ và gắn kết tích cực của các bên liên quan là chìa khóa quyết định sự thành công; quản lý họ là một nghệ thuật giao tiếp chủ động và liên tục.
+Đáp án đúng
+D.
+Để mặc cho các bên liên quan tự do can thiệp sâu vào các công việc kỹ thuật hằng ngày của lập trình viên mà không cần kiểm soát.
